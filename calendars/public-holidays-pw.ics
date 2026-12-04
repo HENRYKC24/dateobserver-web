@@ -1,0 +1,401 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Palau
+X-WR-CALDESC:Palau's public holidays\, 2026–2028. From DateObserver: http
+ s://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pw-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2026-03-15-youth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:Youth Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2026-05-05-senior-citizens-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:Senior Citizens' Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2026-06-01-president-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:President's Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2026-07-09-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2026-09-07-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2026-10-01-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2026-10-24-united-nations-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:United Nations Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2026-11-26-thanksgiving-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Thanksgiving Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2027-03-15-youth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Youth Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2027-05-05-senior-citizens-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Senior Citizens' Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2027-06-01-president-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:President's Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2027-07-09-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2027-09-06-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2027-10-01-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2027-10-24-united-nations-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:United Nations Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2027-11-25-thanksgiving-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Thanksgiving Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2028-03-15-youth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280316
+SUMMARY:Youth Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2028-05-05-senior-citizens-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Senior Citizens' Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2028-06-01-president-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280602
+SUMMARY:President's Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2028-07-09-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280709
+DTEND;VALUE=DATE:20280710
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2028-09-04-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280904
+DTEND;VALUE=DATE:20280905
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2028-10-01-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281001
+DTEND;VALUE=DATE:20281002
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2028-10-24-united-nations-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281024
+DTEND;VALUE=DATE:20281025
+SUMMARY:United Nations Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2028-11-23-thanksgiving-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281123
+DTEND;VALUE=DATE:20281124
+SUMMARY:Thanksgiving Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pw-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Palau.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

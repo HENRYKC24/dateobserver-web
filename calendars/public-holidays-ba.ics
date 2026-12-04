@@ -1,0 +1,870 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Bosnia and Herzegovina
+X-WR-CALDESC:Bosnia and Herzegovina's public holidays\, 2026–2028. From D
+ ateObserver: https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ba-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-01-02-2nd-day-of-the-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:2nd day of the New Year
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-01-06-epiphany@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:Epiphany
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-01-07-orthodox-christmas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:Orthodox Christmas
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-01-14-orthodox-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:Orthodox New Year
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260323
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
+ he date can move by a day. Check locally.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-04-05-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-04-06-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-04-12-orthodox-easter@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:Orthodox Easter
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-05-02-2nd-day-of-the-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:2nd day of the Labour Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260531
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
+ he date can move by a day. Check locally.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-06-04-corpus-christi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:Corpus Christi
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-06-16-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
+ he date can move by a day. Check locally.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-08-25-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
+ he date can move by a day. Check locally.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-08-28-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-11-02-all-souls-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:All Souls’ Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2026-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-01-02-2nd-day-of-the-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:2nd day of the New Year
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-01-06-epiphany@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Epiphany
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-01-07-orthodox-christmas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Orthodox Christmas
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-01-14-orthodox-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Orthodox New Year
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
+ he date can move by a day. Check locally.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-03-28-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-05-02-orthodox-easter@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Orthodox Easter
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-05-02-2nd-day-of-the-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:2nd day of the Labour Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-05-03-2nd-day-of-the-labour-day-substitute-day@henrykc24.github
+ .io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:2nd day of the Labour Day (substitute day)
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270520
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
+ he date can move by a day. Check locally.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-05-27-corpus-christi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Corpus Christi
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-06-06-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
+ he date can move by a day. Check locally.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-08-14-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
+ he date can move by a day. Check locally.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-08-28-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-11-02-all-souls-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:All Souls’ Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2027-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-01-02-2nd-day-of-the-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:2nd day of the New Year
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-01-03-2nd-day-of-the-new-year-substitute-day@henrykc24.github.i
+ o
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+SUMMARY:2nd day of the New Year (substitute day)
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-01-06-epiphany@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:Epiphany
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-01-07-orthodox-christmas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:Orthodox Christmas
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-01-14-orthodox-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:Orthodox New Year
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280229
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
+ he date can move by a day. Check locally.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-04-16-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-04-16-orthodox-easter@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Orthodox Easter
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-05-02-2nd-day-of-the-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280502
+DTEND;VALUE=DATE:20280503
+SUMMARY:2nd day of the Labour Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280509
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
+ he date can move by a day. Check locally.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-05-25-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
+ he date can move by a day. Check locally.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-06-15-corpus-christi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280615
+DTEND;VALUE=DATE:20280616
+SUMMARY:Corpus Christi
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-08-03-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
+ he date can move by a day. Check locally.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-08-28-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280828
+DTEND;VALUE=DATE:20280829
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-11-02-all-souls-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281102
+DTEND;VALUE=DATE:20281103
+SUMMARY:All Souls’ Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-2028-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
+ he public holidays of 200+ countries\, the long weekends ahead\, reminders
+  and a ready-made post for every day.\n\nGet DateObserver free: https://da
+ teobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

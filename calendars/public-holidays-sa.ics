@@ -1,0 +1,173 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Saudi Arabia
+X-WR-CALDESC:Saudi Arabia's public holidays\, 2026–2028. From DateObserve
+ r: https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sa-2026-02-22-founding-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:Founding Day
+DESCRIPTION:Public holiday in Saudi Arabia.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-2026-03-19-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260323
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Saudi Arabia.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-2026-05-26-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260530
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Saudi Arabia.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-2026-09-23-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Saudi Arabia.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-2027-02-22-founding-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Founding Day
+DESCRIPTION:Public holiday in Saudi Arabia.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270313
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Saudi Arabia.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-2027-05-15-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270519
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Saudi Arabia.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-2027-09-23-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Saudi Arabia.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-2028-02-22-founding-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280222
+DTEND;VALUE=DATE:20280223
+SUMMARY:Founding Day
+DESCRIPTION:Public holiday in Saudi Arabia.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280301
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Saudi Arabia.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-2028-05-04-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280504
+DTEND;VALUE=DATE:20280508
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Saudi Arabia.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-2028-09-23-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280923
+DTEND;VALUE=DATE:20280924
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Saudi Arabia.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

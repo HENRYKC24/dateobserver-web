@@ -1,0 +1,643 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Sri Lanka
+X-WR-CALDESC:Sri Lanka's public holidays\, 2026–2028. From DateObserver: 
+ https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lk-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-01-03-duruthu-full-moon-poya-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+SUMMARY:Duruthu Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-01-15-tamil-thai-pongal-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:Tamil Thai Pongal Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-02-01-navam-full-moon-poya-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:Navam Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-02-04-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-02-15-mahasivarathri-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:Mahasivarathri Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-03-02-madin-full-moon-poya-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Madin Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-03-21-id-ul-fitr-ramazan-festival-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:Id-Ul-Fitr (Ramazan Festival Day)
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-04-01-bak-full-moon-poya-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Bak Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-04-13-day-before-sinhala-and-tamil-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:Day before Sinhala and Tamil New Year
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-04-14-sinhala-and-tamil-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Sinhala and Tamil New Year
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-05-01-labour-day-and-vesak-full-moon-poya-day@henrykc24.github.
+ io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day and Vesak Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-05-02-day-following-vesak-full-moon-poya-day@henrykc24.github.i
+ o
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:Day following Vesak Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-05-28-id-ul-alha-hadji-festival-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:Id-Ul-Alha (Hadji Festival Day)
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-05-30-adhi-poson-full-moon-poya-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:Adhi Poson Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-06-29-poson-full-moon-poya-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:Poson Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-07-29-esala-full-moon-poya-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:Esala Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-08-26-milad-un-nabi-holy-prophet-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:Milad-Un-Nabi (Holy Prophet’s Birthday)
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-08-27-nikini-full-moon-poya-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:Nikini Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-09-26-binara-full-moon-poya-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:Binara Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-10-25-vap-full-moon-poya-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Vap Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-11-08-deepavali-festival-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Deepavali Festival Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-11-24-il-full-moon-poya-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Il Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-12-23-unduvap-full-moon-poya-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Unduvap Full Moon Poya Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2027-01-15-tamil-thai-pongal-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Tamil Thai Pongal Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2027-02-04-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Sri Lanka.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2027-04-13-day-before-sinhala-and-tamil-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Day before Sinhala and Tamil New Year
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2027-04-14-sinhala-and-tamil-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Sinhala and Tamil New Year
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Sri Lanka.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2027-08-14-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Sri Lanka.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2028-01-15-tamil-thai-pongal-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:Tamil Thai Pongal Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2028-02-04-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280204
+DTEND;VALUE=DATE:20280205
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Sri Lanka.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2028-04-13-day-before-sinhala-and-tamil-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280414
+SUMMARY:Day before Sinhala and Tamil New Year
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2028-04-14-sinhala-and-tamil-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Sinhala and Tamil New Year
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Sri Lanka.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2028-08-03-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Sri Lanka.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

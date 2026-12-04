@@ -1,0 +1,566 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Togo
+X-WR-CALDESC:Togo's public holidays\, 2026–2028. From DateObserver: https
+ ://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tg-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-01-13-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-03-21-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Togo.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-04-06-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-04-27-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260428
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-05-14-ascension-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:Ascension Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-05-25-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-05-28-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Togo.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-06-21-day-of-the-martyrs@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:Day of the Martyrs
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-08-26-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Togo.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-01-13-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-03-10-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Togo.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-04-27-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-05-06-ascension-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Ascension Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-05-17-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Togo.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-05-17-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-06-21-day-of-the-martyrs@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Day of the Martyrs
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-08-15-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Togo.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-01-13-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280114
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-02-27-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280228
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Togo.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-04-27-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280427
+DTEND;VALUE=DATE:20280428
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-05-06-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280506
+DTEND;VALUE=DATE:20280507
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Togo.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-05-25-ascension-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Ascension Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-06-05-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-06-21-day-of-the-martyrs@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280621
+DTEND;VALUE=DATE:20280622
+SUMMARY:Day of the Martyrs
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-08-04-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280804
+DTEND;VALUE=DATE:20280805
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Togo.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tg-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Togo.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

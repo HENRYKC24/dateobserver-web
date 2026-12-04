@@ -1,0 +1,783 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Kazakhstan
+X-WR-CALDESC:Kazakhstan's public holidays\, 2026–2028. From DateObserver:
+  https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kz-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-01-02-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-01-07-orthodox-christmas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:Orthodox Christmas
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-03-09-international-women-s-day-substitute-day@henrykc24.github
+ .io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:International Women’s Day (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-03-15-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-03-16-constitution-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:Constitution Day (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-03-21-nauryz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:Nauryz
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-03-22-nauryz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:Nauryz
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-03-23-nauryz-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Nauryz (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-03-23-nauryz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Nauryz
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-03-24-nauryz-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:Nauryz (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-05-01-people-s-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:People’s Unity Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-05-07-defender-of-the-fatherland-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:Defender of the Fatherland Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-05-09-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-05-11-victory-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:Victory Day (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-05-27-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Eid al-Adha
+DESCRIPTION:Public holiday in Kazakhstan.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-07-06-capital-city-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+SUMMARY:Capital City Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-10-25-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-10-26-republic-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Republic Day (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2026-12-16-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-01-02-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-01-04-new-year-s-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:New Year’s Day (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-01-07-orthodox-christmas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Orthodox Christmas
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-03-15-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-03-21-nauryz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Nauryz
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-03-22-nauryz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Nauryz
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-03-23-nauryz-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Nauryz (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-03-23-nauryz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Nauryz
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-05-01-people-s-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:People’s Unity Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-05-03-people-s-unity-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:People’s Unity Day (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-05-07-defender-of-the-fatherland-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Defender of the Fatherland Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-05-09-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-05-10-victory-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Victory Day (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-05-16-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Eid al-Adha
+DESCRIPTION:Public holiday in Kazakhstan.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-07-06-capital-city-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Capital City Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-10-25-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2027-12-16-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-01-02-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-01-03-new-year-s-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+SUMMARY:New Year’s Day (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-01-04-new-year-s-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:New Year’s Day (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-01-07-orthodox-christmas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:Orthodox Christmas
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-03-15-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280316
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-03-21-nauryz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280321
+DTEND;VALUE=DATE:20280322
+SUMMARY:Nauryz
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-03-22-nauryz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280322
+DTEND;VALUE=DATE:20280323
+SUMMARY:Nauryz
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-03-23-nauryz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280323
+DTEND;VALUE=DATE:20280324
+SUMMARY:Nauryz
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-05-01-people-s-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:People’s Unity Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-05-05-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Eid al-Adha
+DESCRIPTION:Public holiday in Kazakhstan.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-05-07-defender-of-the-fatherland-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280507
+DTEND;VALUE=DATE:20280508
+SUMMARY:Defender of the Fatherland Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-05-08-defender-of-the-fatherland-day-substitute-day@henrykc24.g
+ ithub.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Defender of the Fatherland Day (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-05-09-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280509
+DTEND;VALUE=DATE:20280510
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-07-06-capital-city-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:Capital City Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-10-25-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281025
+DTEND;VALUE=DATE:20281026
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-12-16-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281216
+DTEND;VALUE=DATE:20281217
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kz-2028-12-18-independence-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281218
+DTEND;VALUE=DATE:20281219
+SUMMARY:Independence Day (substitute day)
+DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

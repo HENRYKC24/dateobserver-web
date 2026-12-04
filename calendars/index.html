@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Igbo market days and Nigeria's holidays in your calendar · DateObserver</title>
+    <title>Market days and public holidays of 223 countries in your calendar · DateObserver</title>
     <meta
       name="description"
-      content="Add the Igbo market days (Eke, Orie, Afọ, Nkwọ) and Nigeria's public holidays to Google Calendar, iPhone or Outlook in one tap. Free, from DateObserver."
+      content="Add the Igbo and Yoruba market days and the public holidays of 223 countries to Google Calendar, iPhone or Outlook in one tap. Free, from DateObserver."
     />
-    <meta property="og:title" content="Igbo market days in your calendar" />
+    <meta property="og:title" content="Market days and holidays in your calendar" />
     <meta
       property="og:description"
-      content="Eke, Orie, Afọ and Nkwọ on every date of Google Calendar, iPhone or Outlook. Plus Nigeria's public holidays. Free, from DateObserver."
+      content="Eke, Orie, Afọ and Nkwọ, the Yoruba week, and the public holidays of 223 countries, in Google Calendar, iPhone or Outlook. Free, from DateObserver."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://dateobserver.app/calendars/" />
@@ -47,6 +47,8 @@
       .calendar-card p { margin: 0 0 1rem; }
       .calendar-card .buttons { gap: 0.6rem; }
       .calendar-card .button { font-size: 0.95rem; }
+      .country-pick { font: inherit; font-weight: 700; color: inherit; background: transparent; border: 1px solid rgba(127, 127, 127, 0.45); padding: 0.6rem 0.8rem; border-radius: 10px; max-width: 100%; }
+      .country-pick option { color: #111; }
       .sample {
         display: flex;
         gap: 0.4rem;
@@ -141,13 +143,31 @@
               <p><button class="copy-link" type="button">Copy the calendar link</button></p>
             </article>
 
-            <article class="feature-item calendar-card" data-file="nigeria-public-holidays.ics" data-name="Public holidays in Nigeria">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 22V4a1 1 0 0 1 1-1h11l-2 4 2 4H5"/></svg></div>
-              <h3>Public holidays in Nigeria</h3>
-              <ul class="sample" aria-label="For example">
-                <li>Democracy Day</li><li>Independence Day</li><li>Id el Fitr</li>
+            <article class="feature-item calendar-card" data-file="yoruba-market-days.ics" data-name="Yoruba market days">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+              <h3>Yoruba market days</h3>
+              <ul class="sample" aria-label="The four days of the Yoruba week">
+                <li>Ọjọ́ Ọbàtálá</li><li>Ọjọ́ Ifá</li><li>Ọjọ́ Ògún</li><li>Ọjọ́ Jàkúta</li>
               </ul>
-              <p>Every public holiday, with the moved days when one falls on a weekend. Kept up to date each year.</p>
+              <p>The four-day Yoruba week on every date, as in the Ifá calendar.</p>
+              <div class="buttons">
+                <a class="button button-primary google">Add to Google Calendar</a>
+                <a class="button button-ghost apple">Add to iPhone or Mac</a>
+                <a class="button button-ghost outlook">Add to Outlook</a>
+              </div>
+              <p><button class="copy-link" type="button">Copy the calendar link</button></p>
+            </article>
+
+            <!-- Any country: the picker fills the card from countries.json
+                 (scripts/calendars.js in the app writes it). -->
+            <article class="feature-item calendar-card holidays-card" data-file="public-holidays-ng.ics" data-name="Public holidays in Nigeria">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 22V4a1 1 0 0 1 1-1h11l-2 4 2 4H5"/></svg></div>
+              <h3>Public holidays <span class="country-name">in Nigeria</span></h3>
+              <p>
+                <label for="country" class="visually-hidden">Country</label>
+                <select id="country" class="country-pick"><option value="NG">Nigeria</option></select>
+              </p>
+              <p>Every public holiday of <span class="country-count">200+ countries</span>, with the moved days when one falls on a weekend. Kept up to date each year.</p>
               <div class="buttons">
                 <a class="button button-primary google">Add to Google Calendar</a>
                 <a class="button button-ghost apple">Add to iPhone or Mac</a>
@@ -264,7 +284,10 @@
     <script>
       // Each card's buttons, from its .ics file (beside this page).
       var BASE = 'dateobserver.app/calendars/';
-      document.querySelectorAll('.calendar-card').forEach(function (card) {
+      var link = function (card) {
+        return 'https://' + BASE + card.getAttribute('data-file');
+      };
+      var bind = function (card) {
         var file = card.getAttribute('data-file');
         var name = card.getAttribute('data-name');
         var https = 'https://' + BASE + file;
@@ -278,8 +301,12 @@
           encodeURIComponent(https) +
           '&name=' +
           encodeURIComponent(name);
+      };
+      document.querySelectorAll('.calendar-card').forEach(function (card) {
+        bind(card);
         var copy = card.querySelector('.copy-link');
         copy.addEventListener('click', function () {
+          var https = link(card);
           var done = function () {
             copy.textContent = 'Link copied';
             setTimeout(function () {
@@ -295,6 +322,40 @@
           }
         });
       });
+
+      // The holidays card: any country. First the visitor's own (from the
+      // browser's language, "en-GB" → GB), else Nigeria.
+      var card = document.querySelector('.holidays-card');
+      var pick = card.querySelector('.country-pick');
+      var region = ((navigator.language || '').split('-')[1] || '').toUpperCase();
+      var show = function (c) {
+        card.setAttribute('data-file', 'public-holidays-' + c.code.toLowerCase() + '.ics');
+        card.setAttribute('data-name', 'Public holidays ' + c.place);
+        card.querySelector('.country-name').textContent = c.place;
+        bind(card);
+      };
+      fetch('countries.json')
+        .then(function (r) { return r.json(); })
+        .then(function (list) {
+          pick.innerHTML = '';
+          list.forEach(function (c) {
+            var o = document.createElement('option');
+            o.value = c.code;
+            o.textContent = c.name;
+            pick.appendChild(o);
+          });
+          card.querySelector('.country-count').textContent = list.length + ' countries';
+          var first = list.filter(function (c) { return c.code === region; })[0] ||
+            list.filter(function (c) { return c.code === 'NG'; })[0];
+          if (first) {
+            pick.value = first.code;
+            show(first);
+          }
+          pick.addEventListener('change', function () {
+            show(list.filter(function (c) { return c.code === pick.value; })[0]);
+          });
+        })
+        .catch(function () {});
     </script>
   </body>
 </html>

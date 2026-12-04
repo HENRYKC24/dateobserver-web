@@ -1,0 +1,491 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Tunisia
+X-WR-CALDESC:Tunisia's public holidays\, 2026–2028. From DateObserver: ht
+ tps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tn-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2026-01-14-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:عيد الثورة و الشباب
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Tunisia.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2026-03-20-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:عيد الإستقلال
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2026-04-09-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:عيد الشهداء
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Tunisia.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2026-06-16-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Tunisia.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2026-07-25-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:عيد الجمهورية
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2026-08-13-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:عيد المرأة
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2026-08-25-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Tunisia.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2026-10-15-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:عيد الجلاء
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2027-01-14-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:عيد الثورة و الشباب
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Tunisia.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2027-03-20-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:عيد الإستقلال
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2027-04-09-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:عيد الشهداء
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Tunisia.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2027-06-06-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Tunisia.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2027-07-25-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:عيد الجمهورية
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2027-08-13-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:عيد المرأة
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2027-08-14-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Tunisia.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2027-10-15-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:عيد الجلاء
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2028-01-14-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:عيد الثورة و الشباب
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Tunisia.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2028-03-20-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+SUMMARY:عيد الإستقلال
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2028-04-09-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280410
+SUMMARY:عيد الشهداء
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Tunisia.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2028-05-25-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Tunisia.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2028-07-25-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280725
+DTEND;VALUE=DATE:20280726
+SUMMARY:عيد الجمهورية
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2028-08-03-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Tunisia.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2028-08-13-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:عيد المرأة
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tn-2028-10-15-@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281015
+DTEND;VALUE=DATE:20281016
+SUMMARY:عيد الجلاء
+DESCRIPTION:Public holiday in Tunisia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

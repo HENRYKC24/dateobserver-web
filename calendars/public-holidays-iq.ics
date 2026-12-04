@@ -1,0 +1,575 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Iraq
+X-WR-CALDESC:Iraq's public holidays\, 2026–2028. From DateObserver: https
+ ://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:iq-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-01-06-army-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:Army Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260323
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-03-21-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260531
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-06-04-eid-al-ghadir@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:Eid al-Ghadir
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-06-16-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-06-25-day-of-ashura@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:Day of Ashura
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-07-14-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-08-25-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-10-03-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-12-10-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-01-06-army-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Army Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-03-21-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270520
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-05-24-eid-al-ghadir@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Eid al-Ghadir
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-06-06-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-06-15-day-of-ashura@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Day of Ashura
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-07-14-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-08-14-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-10-03-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-12-10-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-01-06-army-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:Army Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280229
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-03-21-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280321
+DTEND;VALUE=DATE:20280322
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280509
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-05-13-eid-al-ghadir@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280513
+DTEND;VALUE=DATE:20280514
+SUMMARY:Eid al-Ghadir
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-05-25-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-06-03-day-of-ashura@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280603
+DTEND;VALUE=DATE:20280604
+SUMMARY:Day of Ashura
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-07-14-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280714
+DTEND;VALUE=DATE:20280715
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-08-03-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Iraq.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-10-03-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-12-10-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281210
+DTEND;VALUE=DATE:20281211
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iq-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Iraq.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

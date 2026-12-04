@@ -1,0 +1,206 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Laos
+X-WR-CALDESC:Laos's public holidays\, 2026–2028. From DateObserver: https
+ ://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:la-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2026-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2026-04-14-lao-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260417
+SUMMARY:Lao New Year
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2026-12-02-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-04-14-lao-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:Lao New Year
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2027-12-02-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2028-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2028-04-14-lao-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280417
+SUMMARY:Lao New Year
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-2028-12-02-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281202
+DTEND;VALUE=DATE:20281203
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Laos.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

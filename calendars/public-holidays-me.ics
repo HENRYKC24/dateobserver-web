@@ -1,0 +1,966 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Montenegro
+X-WR-CALDESC:Montenegro's public holidays\, 2026–2028. From DateObserver:
+  https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:me-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-01-02-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-01-06-christmas-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:Christmas Eve
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-01-07-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-01-08-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260108
+DTEND;VALUE=DATE:20260109
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260323
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Montenegro.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-04-02-pesach@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260404
+SUMMARY:Pesach
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-04-05-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-04-06-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-04-10-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-04-12-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-05-02-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-05-21-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-05-22-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260530
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Montenegro.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-07-13-statehood-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:Statehood Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-07-14-statehood-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:Statehood Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-09-21-yom-kippur@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260923
+SUMMARY:Yom Kippur
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-12-24-christmas-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Christmas Eve
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2026-12-26-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-01-02-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-01-06-christmas-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Christmas Eve
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-01-07-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-01-08-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Montenegro.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-03-28-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-03-29-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-04-22-pesach@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270424
+SUMMARY:Pesach
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-04-30-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-05-02-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-05-02-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-05-03-labour-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Labour Day (substitute day)
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270519
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Montenegro.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-05-21-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-05-22-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-07-13-statehood-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Statehood Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-07-14-statehood-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Statehood Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-10-11-yom-kippur@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271013
+SUMMARY:Yom Kippur
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-12-24-christmas-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Christmas Eve
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2027-12-26-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-01-02-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-01-03-new-year-s-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+SUMMARY:New Year’s Day (substitute day)
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-01-06-christmas-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:Christmas Eve
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-01-07-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-01-08-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280229
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Montenegro.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-04-11-pesach@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280411
+DTEND;VALUE=DATE:20280413
+SUMMARY:Pesach
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-04-16-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-04-17-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-05-02-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280502
+DTEND;VALUE=DATE:20280503
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280508
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Montenegro.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-05-21-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280521
+DTEND;VALUE=DATE:20280522
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-05-22-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280522
+DTEND;VALUE=DATE:20280523
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-05-23-independence-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280523
+DTEND;VALUE=DATE:20280524
+SUMMARY:Independence Day (substitute day)
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-07-13-statehood-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280713
+DTEND;VALUE=DATE:20280714
+SUMMARY:Statehood Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-07-14-statehood-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280714
+DTEND;VALUE=DATE:20280715
+SUMMARY:Statehood Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-09-30-yom-kippur@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280930
+DTEND;VALUE=DATE:20281002
+SUMMARY:Yom Kippur
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-12-24-christmas-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281224
+DTEND;VALUE=DATE:20281225
+SUMMARY:Christmas Eve
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:me-2028-12-26-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Montenegro.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

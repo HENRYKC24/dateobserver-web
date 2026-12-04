@@ -1,0 +1,520 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in the Cook Islands
+X-WR-CALDESC:Cook Islands's public holidays\, 2026–2028. From DateObserve
+ r: https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ck-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2026-01-02-day-after-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:Day after New Year’s Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2026-04-06-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2026-04-25-anzac-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+SUMMARY:Anzac Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2026-06-01-queen-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Queen’s Birthday
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2026-07-03-ra-o-te-ui-ariki-house-of-ariki@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:Ra o te Ui Ariki (House of Ariki)
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2026-08-04-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2026-10-26-national-gospel-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:National Gospel Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2026-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2026-12-28-boxing-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Boxing Day (substitute day)
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-01-02-day-after-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Day after New Year’s Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-01-04-day-after-new-year-s-day-substitute-day@henrykc24.github.
+ io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Day after New Year’s Day (substitute day)
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-04-25-anzac-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Anzac Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-06-07-queen-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Queen’s Birthday
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-07-02-ra-o-te-ui-ariki-house-of-ariki@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Ra o te Ui Ariki (House of Ariki)
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-08-04-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-10-26-national-gospel-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:National Gospel Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-12-27-christmas-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Christmas Day (substitute day)
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2027-12-28-boxing-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Boxing Day (substitute day)
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-01-02-day-after-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:Day after New Year’s Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-01-03-new-year-s-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+SUMMARY:New Year’s Day (substitute day)
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-01-04-day-after-new-year-s-day-substitute-day@henrykc24.github.
+ io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:Day after New Year’s Day (substitute day)
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-04-25-anzac-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280425
+DTEND;VALUE=DATE:20280426
+SUMMARY:Anzac Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-06-05-queen-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:Queen’s Birthday
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-07-07-ra-o-te-ui-ariki-house-of-ariki@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280707
+DTEND;VALUE=DATE:20280708
+SUMMARY:Ra o te Ui Ariki (House of Ariki)
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-08-04-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280804
+DTEND;VALUE=DATE:20280805
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-10-26-national-gospel-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281026
+DTEND;VALUE=DATE:20281027
+SUMMARY:National Gospel Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ck-2028-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in the Cook Islands.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

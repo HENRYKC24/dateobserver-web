@@ -1,0 +1,335 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Mauritania
+X-WR-CALDESC:Mauritania's public holidays\, 2026–2028. From DateObserver:
+  https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mr-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Mauritania.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Mauritania.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Mauritania.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2026-05-25-africa-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:Africa Day
+DESCRIPTION:Public holiday in Mauritania.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260530
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Mauritania.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2026-06-16-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Mauritania.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2026-08-25-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Mauritania.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2026-11-28-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Mauritania.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Mauritania.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Mauritania.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Mauritania.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270519
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Mauritania.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2027-05-25-africa-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Africa Day
+DESCRIPTION:Public holiday in Mauritania.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2027-06-06-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Mauritania.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2027-08-14-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Mauritania.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2027-11-28-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Mauritania.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Mauritania.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Mauritania.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Mauritania.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280508
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Mauritania.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2028-05-25-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Mauritania.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2028-05-25-africa-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Africa Day
+DESCRIPTION:Public holiday in Mauritania.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2028-08-03-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Mauritania.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mr-2028-11-28-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281128
+DTEND;VALUE=DATE:20281129
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Mauritania.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

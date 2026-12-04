@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yoruba market days
+X-WR-CALDESC:Ọjọ́ Ọbàtálá\, Ọjọ́ Ifá\, Ọjọ́ Ògún and
+  Ọjọ́ Jàkúta on every date. From DateObserver: https://dateobserver
+ .app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:yoruba-market-day-orie@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20200101
+DTEND;VALUE=DATE:20200102
+RRULE:FREQ=DAILY;INTERVAL=4
+SUMMARY:Ọjọ́ Ifá
+DESCRIPTION:Ọjọ́ Ifá: one of the four days of the Yoruba week (Ọj
+ ọ́ Ọbàtálá\, Ọjọ́ Ifá\, Ọjọ́ Ògún\, Ọjọ́ Jàkút
+ a)\, as in the Ifá calendar. They repeat every four days.\n\nDateObserver
+  shows the market day under every date\, and sets reminders for market day
+ s\, birthdays and every day that matters.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yoruba-market-day-afor@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20200102
+DTEND;VALUE=DATE:20200103
+RRULE:FREQ=DAILY;INTERVAL=4
+SUMMARY:Ọjọ́ Ògún
+DESCRIPTION:Ọjọ́ Ògún: one of the four days of the Yoruba week (Ọj
+ ọ́ Ọbàtálá\, Ọjọ́ Ifá\, Ọjọ́ Ògún\, Ọjọ́ Jàkút
+ a)\, as in the Ifá calendar. They repeat every four days.\n\nDateObserver
+  shows the market day under every date\, and sets reminders for market day
+ s\, birthdays and every day that matters.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yoruba-market-day-nkwo@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20200103
+DTEND;VALUE=DATE:20200104
+RRULE:FREQ=DAILY;INTERVAL=4
+SUMMARY:Ọjọ́ Jàkúta
+DESCRIPTION:Ọjọ́ Jàkúta: one of the four days of the Yoruba week (
+ Ọjọ́ Ọbàtálá\, Ọjọ́ Ifá\, Ọjọ́ Ògún\, Ọjọ́ Jà
+ kúta)\, as in the Ifá calendar. They repeat every four days.\n\nDateObse
+ rver shows the market day under every date\, and sets reminders for market
+  days\, birthdays and every day that matters.\n\nGet DateObserver free: ht
+ tps://dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yoruba-market-day-eke@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20200104
+DTEND;VALUE=DATE:20200105
+RRULE:FREQ=DAILY;INTERVAL=4
+SUMMARY:Ọjọ́ Ọbàtálá
+DESCRIPTION:Ọjọ́ Ọbàtálá: one of the four days of the Yoruba week
+  (Ọjọ́ Ọbàtálá\, Ọjọ́ Ifá\, Ọjọ́ Ògún\, Ọjọ́ J
+ àkúta)\, as in the Ifá calendar. They repeat every four days.\n\nDateOb
+ server shows the market day under every date\, and sets reminders for mark
+ et days\, birthdays and every day that matters.\n\nGet DateObserver free: 
+ https://dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

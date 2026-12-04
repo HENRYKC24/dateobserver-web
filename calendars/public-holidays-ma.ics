@@ -1,0 +1,608 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Morocco
+X-WR-CALDESC:Morocco's public holidays\, 2026–2028. From DateObserver: ht
+ tps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ma-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-01-11-proclamation-of-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:Proclamation of Independence Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-01-14-amazigh-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:Amazigh New Year
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Morocco.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Morocco.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-06-17-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Morocco.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-07-30-throne-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+SUMMARY:Throne Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-08-14-oued-ed-dahab-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:Oued Ed-Dahab Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-08-20-revolution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:Revolution Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-08-21-youth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:Youth Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-08-25-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Morocco.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-10-31-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Unity Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-11-06-green-march-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Green March Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2026-11-18-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-01-11-proclamation-of-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Proclamation of Independence Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-01-14-amazigh-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Amazigh New Year
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Morocco.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Morocco.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-06-06-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Morocco.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-07-30-throne-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Throne Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-08-14-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Morocco.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-08-14-oued-ed-dahab-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Oued Ed-Dahab Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-08-20-revolution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Revolution Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-08-21-youth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Youth Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-10-31-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Unity Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-11-06-green-march-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Green March Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2027-11-18-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-01-11-proclamation-of-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:Proclamation of Independence Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-01-14-amazigh-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:Amazigh New Year
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Morocco.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Morocco.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-05-25-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Morocco.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-07-30-throne-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280730
+DTEND;VALUE=DATE:20280731
+SUMMARY:Throne Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-08-03-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Morocco.\n\nSet by the moon: the date can mov
+ e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
+  countries\, the long weekends ahead\, reminders and a ready-made post for
+  every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
+ alendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-08-14-oued-ed-dahab-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280814
+DTEND;VALUE=DATE:20280815
+SUMMARY:Oued Ed-Dahab Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-08-20-revolution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280820
+DTEND;VALUE=DATE:20280821
+SUMMARY:Revolution Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-08-21-youth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280821
+DTEND;VALUE=DATE:20280822
+SUMMARY:Youth Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-10-31-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281101
+SUMMARY:Unity Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-11-06-green-march-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281106
+DTEND;VALUE=DATE:20281107
+SUMMARY:Green March Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ma-2028-11-18-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281118
+DTEND;VALUE=DATE:20281119
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Morocco.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

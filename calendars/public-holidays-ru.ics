@@ -1,0 +1,414 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Russia
+X-WR-CALDESC:Russia's public holidays\, 2026–2028. From DateObserver: htt
+ ps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ru-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2026-01-02-new-year-holiday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260107
+SUMMARY:New Year Holiday
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2026-01-07-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2026-01-08-new-year-holiday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260108
+DTEND;VALUE=DATE:20260109
+SUMMARY:New Year Holiday
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2026-02-23-defender-of-the-fatherland-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+SUMMARY:Defender of the Fatherland Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2026-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2026-03-09-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2026-05-01-spring-and-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Spring and Labour Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2026-05-09-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2026-06-12-russia-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:Russia Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2026-11-04-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Unity Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2027-01-02-new-year-holiday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270107
+SUMMARY:New Year Holiday
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2027-01-07-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2027-01-08-new-year-holiday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:New Year Holiday
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2027-02-23-defender-of-the-fatherland-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Defender of the Fatherland Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2027-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2027-05-01-spring-and-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Spring and Labour Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2027-05-09-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2027-06-12-russia-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Russia Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2027-11-04-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Unity Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2028-01-02-new-year-holiday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280107
+SUMMARY:New Year Holiday
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2028-01-07-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2028-01-08-new-year-holiday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:New Year Holiday
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2028-02-23-defender-of-the-fatherland-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280224
+SUMMARY:Defender of the Fatherland Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2028-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2028-05-01-spring-and-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Spring and Labour Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2028-05-09-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280509
+DTEND;VALUE=DATE:20280510
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2028-06-12-russia-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280612
+DTEND;VALUE=DATE:20280613
+SUMMARY:Russia Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ru-2028-11-04-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281104
+DTEND;VALUE=DATE:20281105
+SUMMARY:Unity Day
+DESCRIPTION:Public holiday in Russia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,401 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Honduras
+X-WR-CALDESC:Honduras's public holidays\, 2026–2028. From DateObserver: h
+ ttps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:hn-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2026-04-02-maundy-thursday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2026-04-14-di-a-de-las-ame-ricas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Día de las Américas
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2026-09-15-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2026-10-03-soldier-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:Soldier’s Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2026-10-12-columbus-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Columbus Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2026-10-21-armed-forces-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Armed forces Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2027-03-25-maundy-thursday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2027-04-14-di-a-de-las-ame-ricas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Día de las Américas
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2027-09-15-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2027-10-03-soldier-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Soldier’s Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2027-10-12-columbus-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Columbus Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2027-10-21-armed-forces-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Armed forces Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2028-04-13-maundy-thursday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280414
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2028-04-14-di-a-de-las-ame-ricas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Día de las Américas
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2028-09-15-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280915
+DTEND;VALUE=DATE:20280916
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2028-10-03-soldier-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:Soldier’s Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2028-10-12-columbus-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281012
+DTEND;VALUE=DATE:20281013
+SUMMARY:Columbus Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2028-10-21-armed-forces-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281021
+DTEND;VALUE=DATE:20281022
+SUMMARY:Armed forces Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hn-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Honduras.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

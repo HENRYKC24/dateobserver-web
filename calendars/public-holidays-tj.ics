@@ -1,0 +1,407 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Tajikistan
+X-WR-CALDESC:Tajikistan's public holidays\, 2026–2028. From DateObserver:
+  https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tj-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2026-03-08-mother-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:Mother's Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Tajikistan.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2026-03-21-navruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260325
+SUMMARY:Navruz
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2026-05-09-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Tajikistan.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2026-06-27-national-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:National Unity Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2026-09-09-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2026-11-06-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2027-03-08-mother-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Mother's Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Tajikistan.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2027-03-21-navruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270325
+SUMMARY:Navruz
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2027-05-09-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Tajikistan.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2027-06-27-national-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:National Unity Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2027-09-09-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2027-11-06-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Tajikistan.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2028-03-08-mother-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:Mother's Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2028-03-21-navruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280321
+DTEND;VALUE=DATE:20280325
+SUMMARY:Navruz
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Tajikistan.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2028-05-09-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280509
+DTEND;VALUE=DATE:20280510
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2028-06-27-national-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280627
+DTEND;VALUE=DATE:20280628
+SUMMARY:National Unity Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2028-09-09-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280909
+DTEND;VALUE=DATE:20280910
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tj-2028-11-06-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281106
+DTEND;VALUE=DATE:20281107
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Tajikistan.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

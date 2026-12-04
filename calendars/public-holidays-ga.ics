@@ -1,0 +1,446 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Gabon
+X-WR-CALDESC:Gabon's public holidays\, 2026–2028. From DateObserver: http
+ s://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ga-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Gabon.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2026-04-06-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2026-04-17-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:Women’s Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2026-05-25-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Gabon.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2026-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2026-08-16-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260818
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2026-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Gabon.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2027-04-17-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Women’s Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Gabon.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2027-05-17-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2027-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2027-08-16-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270818
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2027-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Gabon.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-04-17-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Women’s Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Gabon.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-06-05-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-08-16-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280816
+DTEND;VALUE=DATE:20280818
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ga-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Gabon.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

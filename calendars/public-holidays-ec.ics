@@ -1,0 +1,479 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Ecuador
+X-WR-CALDESC:Ecuador's public holidays\, 2026–2028. From DateObserver: ht
+ tps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ec-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2026-02-16-carnival@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:Carnival
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2026-02-17-shrove-tuesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Shrove Tuesday
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2026-04-02-maundy-thursday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2026-05-24-the-battle-of-pichincha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:The Battle of Pichincha
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2026-08-10-declaration-of-independence-of-quito@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:Declaration of Independence of Quito
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2026-10-09-independence-of-guayaquil@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Independence of Guayaquil
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2026-11-02-all-souls-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:All Souls’ Day
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2026-11-03-independence-of-cuenca@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Independence of Cuenca
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2027-02-08-carnival@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Carnival
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2027-02-09-shrove-tuesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Shrove Tuesday
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2027-03-25-maundy-thursday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2027-05-24-the-battle-of-pichincha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:The Battle of Pichincha
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2027-08-10-declaration-of-independence-of-quito@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Declaration of Independence of Quito
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2027-10-09-independence-of-guayaquil@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Independence of Guayaquil
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2027-11-02-all-souls-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:All Souls’ Day
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2027-11-03-independence-of-cuenca@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Independence of Cuenca
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2028-02-28-carnival@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280228
+DTEND;VALUE=DATE:20280229
+SUMMARY:Carnival
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2028-02-29-shrove-tuesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280229
+DTEND;VALUE=DATE:20280301
+SUMMARY:Shrove Tuesday
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2028-04-13-maundy-thursday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280414
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2028-05-24-the-battle-of-pichincha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280524
+DTEND;VALUE=DATE:20280525
+SUMMARY:The Battle of Pichincha
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2028-08-10-declaration-of-independence-of-quito@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280810
+DTEND;VALUE=DATE:20280811
+SUMMARY:Declaration of Independence of Quito
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2028-10-09-independence-of-guayaquil@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281009
+DTEND;VALUE=DATE:20281010
+SUMMARY:Independence of Guayaquil
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2028-11-02-all-souls-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281102
+DTEND;VALUE=DATE:20281103
+SUMMARY:All Souls’ Day
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2028-11-03-independence-of-cuenca@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281103
+DTEND;VALUE=DATE:20281104
+SUMMARY:Independence of Cuenca
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Ecuador.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

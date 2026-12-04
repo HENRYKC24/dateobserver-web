@@ -1,0 +1,599 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in the British Virgin Islands
+X-WR-CALDESC:British Virgin Islands's public holidays\, 2026–2028. From D
+ ateObserver: https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vg-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-03-02-the-anniversary-of-the-birth-of-hamilton-lavity-stoutt@he
+ nrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:The Anniversary of the Birth of Hamilton Lavity Stoutt
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-03-09-commonwealth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:Commonwealth Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-04-06-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-05-25-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-06-12-sovereign-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:Sovereign’s Birthday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-06-29-virgin-islands-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:Virgin Islands Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-08-03-emancipation-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Emancipation Monday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-08-04-emancipation-tuesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Emancipation Tuesday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-08-05-emancipation-wednesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:Emancipation Wednesday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-10-19-st-ursula-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:St. Ursula’s Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2026-12-28-boxing-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Boxing Day (substitute day)
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-03-01-the-anniversary-of-the-birth-of-hamilton-lavity-stoutt@he
+ nrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:The Anniversary of the Birth of Hamilton Lavity Stoutt
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-03-08-commonwealth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Commonwealth Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-05-17-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-06-11-sovereign-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Sovereign’s Birthday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-07-05-virgin-islands-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Virgin Islands Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-08-02-emancipation-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Emancipation Monday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-08-03-emancipation-tuesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Emancipation Tuesday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-08-04-emancipation-wednesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Emancipation Wednesday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-10-22-st-ursula-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:St. Ursula’s Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-12-27-christmas-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Christmas Day (substitute day)
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2027-12-28-boxing-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Boxing Day (substitute day)
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-03-06-the-anniversary-of-the-birth-of-hamilton-lavity-stoutt@he
+ nrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280306
+DTEND;VALUE=DATE:20280307
+SUMMARY:The Anniversary of the Birth of Hamilton Lavity Stoutt
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-03-13-commonwealth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280313
+DTEND;VALUE=DATE:20280314
+SUMMARY:Commonwealth Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-06-05-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-06-09-sovereign-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280609
+DTEND;VALUE=DATE:20280610
+SUMMARY:Sovereign’s Birthday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-06-30-virgin-islands-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280630
+DTEND;VALUE=DATE:20280701
+SUMMARY:Virgin Islands Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-08-07-emancipation-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:Emancipation Monday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-08-08-emancipation-tuesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280808
+DTEND;VALUE=DATE:20280809
+SUMMARY:Emancipation Tuesday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-08-09-emancipation-wednesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280809
+DTEND;VALUE=DATE:20280810
+SUMMARY:Emancipation Wednesday
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-10-20-st-ursula-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281020
+DTEND;VALUE=DATE:20281021
+SUMMARY:St. Ursula’s Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vg-2028-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in the British Virgin Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

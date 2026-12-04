@@ -1,0 +1,414 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Equatorial Guinea
+X-WR-CALDESC:Equatorial Guinea's public holidays\, 2026–2028. From DateOb
+ server: https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gq-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2026-06-04-corpus-christi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:Corpus Christi
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2026-06-05-president-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+SUMMARY:President’s Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2026-08-03-armed-forces-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Armed Forces Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2026-08-15-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2026-10-12-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2026-12-08-immaculate-conception@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Immaculate Conception
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2027-05-27-corpus-christi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Corpus Christi
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2027-06-05-president-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:President’s Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2027-08-03-armed-forces-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Armed Forces Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2027-08-15-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2027-08-16-constitution-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Constitution Day (substitute day)
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2027-10-12-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2027-12-08-immaculate-conception@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Immaculate Conception
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2028-06-05-president-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:President’s Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2028-06-15-corpus-christi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280615
+DTEND;VALUE=DATE:20280616
+SUMMARY:Corpus Christi
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2028-08-03-armed-forces-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Armed Forces Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2028-08-15-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2028-10-12-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281012
+DTEND;VALUE=DATE:20281013
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2028-12-08-immaculate-conception@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281208
+DTEND;VALUE=DATE:20281209
+SUMMARY:Immaculate Conception
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gq-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Equatorial Guinea.\n\nDateObserver has the pu
+ blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
+ a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
+ erver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

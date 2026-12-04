@@ -1,0 +1,490 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Sierra Leone
+X-WR-CALDESC:Sierra Leone's public holidays\, 2026–2028. From DateObserve
+ r: https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sl-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2026-02-18-armed-forces-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:Armed Forces Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2026-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2026-03-09-international-women-s-day-substitute-day@henrykc24.github
+ .io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:International Women’s Day (substitute day)
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2026-03-20-korite@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:Korité
+DESCRIPTION:Public holiday in Sierra Leone.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2026-04-06-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2026-04-27-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260428
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2026-05-27-tabaski@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Tabaski
+DESCRIPTION:Public holiday in Sierra Leone.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2026-08-25-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Mawlid
+DESCRIPTION:Public holiday in Sierra Leone.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2026-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-02-18-armed-forces-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Armed Forces Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-03-09-korite@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Korité
+DESCRIPTION:Public holiday in Sierra Leone.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-04-27-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-05-16-tabaski@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Tabaski
+DESCRIPTION:Public holiday in Sierra Leone.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-05-17-tabaski-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Tabaski (substitute day)
+DESCRIPTION:Public holiday in Sierra Leone.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-08-14-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Mawlid
+DESCRIPTION:Public holiday in Sierra Leone.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2027-12-27-boxing-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Boxing Day (substitute day)
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2028-02-18-armed-forces-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280218
+DTEND;VALUE=DATE:20280219
+SUMMARY:Armed Forces Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2028-02-26-korite@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:Korité
+DESCRIPTION:Public holiday in Sierra Leone.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2028-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2028-04-27-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280427
+DTEND;VALUE=DATE:20280428
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2028-05-05-tabaski@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Tabaski
+DESCRIPTION:Public holiday in Sierra Leone.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2028-08-03-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Mawlid
+DESCRIPTION:Public holiday in Sierra Leone.\n\nSet by the moon: the date ca
+ n move by a day. Check locally.\n\nDateObserver has the public holidays of
+  200+ countries\, the long weekends ahead\, reminders and a ready-made pos
+ t for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?f
+ rom=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sl-2028-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Sierra Leone.\n\nDateObserver has the public 
+ holidays of 200+ countries\, the long weekends ahead\, reminders and a rea
+ dy-made post for every day.\n\nGet DateObserver free: https://dateobserver
+ .app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

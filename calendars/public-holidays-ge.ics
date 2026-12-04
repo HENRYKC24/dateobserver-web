@@ -1,0 +1,674 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Georgia
+X-WR-CALDESC:Georgia's public holidays\, 2026–2028. From DateObserver: ht
+ tps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ge-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-01-02-bedoba@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:Bedoba
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-01-07-orthodox-christmas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:Orthodox Christmas
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-01-19-orthodox-epiphany@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260120
+SUMMARY:Orthodox Epiphany
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-03-03-mother-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Mother’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-04-09-national-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:National Unity Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-04-10-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-04-11-easter-saturday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:Easter Saturday
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-04-12-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-04-13-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-05-09-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-05-12-saint-andrew-the-first-called-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+SUMMARY:Saint Andrew the First-Called Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-05-26-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-08-28-saint-mary-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Saint Mary’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-10-14-svetitskhovloba@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Svetitskhovloba
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2026-11-23-saint-george-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Saint George’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-01-02-bedoba@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Bedoba
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-01-07-orthodox-christmas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Orthodox Christmas
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-01-19-orthodox-epiphany@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Orthodox Epiphany
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-03-03-mother-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Mother’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-04-09-national-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:National Unity Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-04-30-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-05-01-easter-saturday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Easter Saturday
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-05-02-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-05-03-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-05-09-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-05-12-saint-andrew-the-first-called-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Saint Andrew the First-Called Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-05-26-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-08-28-saint-mary-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Saint Mary’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-10-14-svetitskhovloba@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Svetitskhovloba
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2027-11-23-saint-george-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Saint George’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-01-02-bedoba@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:Bedoba
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-01-07-orthodox-christmas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:Orthodox Christmas
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-01-19-orthodox-epiphany@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280119
+DTEND;VALUE=DATE:20280120
+SUMMARY:Orthodox Epiphany
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-03-03-mother-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280303
+DTEND;VALUE=DATE:20280304
+SUMMARY:Mother’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-04-09-national-unity-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280410
+SUMMARY:National Unity Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-04-15-easter-saturday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280415
+DTEND;VALUE=DATE:20280416
+SUMMARY:Easter Saturday
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-04-16-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-05-09-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280509
+DTEND;VALUE=DATE:20280510
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-05-12-saint-andrew-the-first-called-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280512
+DTEND;VALUE=DATE:20280513
+SUMMARY:Saint Andrew the First-Called Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-05-26-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280526
+DTEND;VALUE=DATE:20280527
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-08-28-saint-mary-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280828
+DTEND;VALUE=DATE:20280829
+SUMMARY:Saint Mary’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-10-14-svetitskhovloba@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281014
+DTEND;VALUE=DATE:20281015
+SUMMARY:Svetitskhovloba
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-2028-11-23-saint-george-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281123
+DTEND;VALUE=DATE:20281124
+SUMMARY:Saint George’s Day
+DESCRIPTION:Public holiday in Georgia.\n\nDateObserver has the public holid
+ ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
+ de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
+ get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

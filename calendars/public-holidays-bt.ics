@@ -1,0 +1,290 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Bhutan
+X-WR-CALDESC:Bhutan's public holidays\, 2026–2028. From DateObserver: htt
+ ps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bt-2026-01-02-winter-solstice-nyilo@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:Winter Solstice (Nyilo)
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2026-02-18-losar-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:Losar (New Year)
+DESCRIPTION:Public holiday in Bhutan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2026-02-21-birth-anniversary-of-his-majesty-the-king@henrykc24.githu
+ b.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260224
+SUMMARY:Birth Anniversary of His Majesty the King
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2026-05-02-birth-anniversary-of-the-third-king@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:Birth Anniversary of the Third King
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2026-11-01-coronation-day-of-the-fifth-king@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Coronation Day of the Fifth King
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2026-11-11-birth-anniversary-of-the-fourth-king@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Birth Anniversary of the Fourth King
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2026-12-17-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2027-01-02-winter-solstice-nyilo@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Winter Solstice (Nyilo)
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2027-02-07-losar-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Losar (New Year)
+DESCRIPTION:Public holiday in Bhutan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2027-02-21-birth-anniversary-of-his-majesty-the-king@henrykc24.githu
+ b.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270224
+SUMMARY:Birth Anniversary of His Majesty the King
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2027-05-02-birth-anniversary-of-the-third-king@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Birth Anniversary of the Third King
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2027-11-01-coronation-day-of-the-fifth-king@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Coronation Day of the Fifth King
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2027-11-11-birth-anniversary-of-the-fourth-king@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Birth Anniversary of the Fourth King
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2027-12-17-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2028-01-02-winter-solstice-nyilo@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:Winter Solstice (Nyilo)
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2028-02-21-birth-anniversary-of-his-majesty-the-king@henrykc24.githu
+ b.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280221
+DTEND;VALUE=DATE:20280224
+SUMMARY:Birth Anniversary of His Majesty the King
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2028-02-26-losar-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:Losar (New Year)
+DESCRIPTION:Public holiday in Bhutan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2028-05-02-birth-anniversary-of-the-third-king@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280502
+DTEND;VALUE=DATE:20280503
+SUMMARY:Birth Anniversary of the Third King
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2028-11-01-coronation-day-of-the-fifth-king@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:Coronation Day of the Fifth King
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2028-11-11-birth-anniversary-of-the-fourth-king@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281111
+DTEND;VALUE=DATE:20281112
+SUMMARY:Birth Anniversary of the Fourth King
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bt-2028-12-17-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281217
+DTEND;VALUE=DATE:20281218
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Bhutan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

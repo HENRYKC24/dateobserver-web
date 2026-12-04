@@ -1,0 +1,687 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Chile
+X-WR-CALDESC:Chile's public holidays\, 2026–2028. From DateObserver: http
+ s://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cl-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-04-05-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-05-21-navy-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:Navy Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-06-21-indigenous-people-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:Indigenous People’s Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-06-29-saints-peter-and-paul@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:Saints Peter and Paul
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-07-16-our-lady-of-mount-carmel@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:Our Lady of Mount Carmel
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-09-18-national-holiday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:National holiday
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-09-19-army-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Army Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-10-12-columbus-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Columbus Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-10-31-reformation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Reformation Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-12-08-immaculate-conception@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Immaculate Conception
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2026-12-31-new-year-s-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year’s Eve
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-03-28-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-05-21-navy-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Navy Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-06-21-indigenous-people-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Indigenous People’s Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-06-28-saints-peter-and-paul@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Saints Peter and Paul
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-07-16-our-lady-of-mount-carmel@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Our Lady of Mount Carmel
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-09-17-national-holiday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:National holiday
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-09-18-national-holiday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:National holiday
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-09-19-army-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Army Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-10-11-columbus-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Columbus Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-10-31-reformation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Reformation Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-12-08-immaculate-conception@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Immaculate Conception
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2027-12-31-new-year-s-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year’s Eve
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-04-16-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-05-21-navy-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280521
+DTEND;VALUE=DATE:20280522
+SUMMARY:Navy Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-06-20-indigenous-people-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280620
+DTEND;VALUE=DATE:20280621
+SUMMARY:Indigenous People’s Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-06-26-saints-peter-and-paul@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280626
+DTEND;VALUE=DATE:20280627
+SUMMARY:Saints Peter and Paul
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-07-16-our-lady-of-mount-carmel@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280716
+DTEND;VALUE=DATE:20280717
+SUMMARY:Our Lady of Mount Carmel
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-09-18-national-holiday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280918
+DTEND;VALUE=DATE:20280919
+SUMMARY:National holiday
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-09-19-army-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280919
+DTEND;VALUE=DATE:20280920
+SUMMARY:Army Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-10-09-columbus-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281009
+DTEND;VALUE=DATE:20281010
+SUMMARY:Columbus Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-10-27-reformation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281027
+DTEND;VALUE=DATE:20281028
+SUMMARY:Reformation Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-12-08-immaculate-conception@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281208
+DTEND;VALUE=DATE:20281209
+SUMMARY:Immaculate Conception
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-2028-12-31-new-year-s-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:New Year’s Eve
+DESCRIPTION:Public holiday in Chile.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

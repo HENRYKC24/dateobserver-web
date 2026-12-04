@@ -1,0 +1,479 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in the Bahamas
+X-WR-CALDESC:Bahamas's public holidays\, 2026–2028. From DateObserver: ht
+ tps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bs-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2026-01-10-majority-rule-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:Majority Rule Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2026-01-12-majority-rule-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260112
+DTEND;VALUE=DATE:20260113
+SUMMARY:Majority Rule Day (substitute day)
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2026-04-06-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2026-05-25-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2026-06-05-randol-fawkes-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+SUMMARY:Randol Fawkes Labour Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2026-07-10-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2026-08-03-emancipation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Emancipation Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2026-10-12-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:National Heroes’ Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2026-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-01-10-majority-rule-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Majority Rule Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-01-11-majority-rule-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Majority Rule Day (substitute day)
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-05-17-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-06-04-randol-fawkes-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Randol Fawkes Labour Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-07-10-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-07-12-independence-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Independence Day (substitute day)
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-08-02-emancipation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Emancipation Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-10-12-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:National Heroes’ Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2027-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2028-01-10-majority-rule-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280111
+SUMMARY:Majority Rule Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2028-06-02-randol-fawkes-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280602
+DTEND;VALUE=DATE:20280603
+SUMMARY:Randol Fawkes Labour Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2028-06-05-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2028-07-10-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280710
+DTEND;VALUE=DATE:20280711
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2028-08-07-emancipation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:Emancipation Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2028-10-12-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281012
+DTEND;VALUE=DATE:20281013
+SUMMARY:National Heroes’ Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bs-2028-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in the Bahamas.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

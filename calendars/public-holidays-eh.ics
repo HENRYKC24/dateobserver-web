@@ -1,0 +1,374 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Western Sahara
+X-WR-CALDESC:Western Sahara's public holidays\, 2026–2028. From DateObser
+ ver: https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eh-2026-02-27-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2026-03-08-first-martyr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:First Martyr
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260322
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date 
+ can move by a day. Check locally.\n\nDateObserver has the public holidays 
+ of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
+ ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
+ ?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2026-05-10-may-20-revolution@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:May 20 Revolution
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260529
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date 
+ can move by a day. Check locally.\n\nDateObserver has the public holidays 
+ of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
+ ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
+ ?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2026-06-09-day-of-the-martyrs@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260610
+SUMMARY:Day of the Martyrs
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2026-06-16-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date 
+ can move by a day. Check locally.\n\nDateObserver has the public holidays 
+ of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
+ ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
+ ?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2026-06-17-day-of-national-unity@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:Day of National Unity
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2026-08-25-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date 
+ can move by a day. Check locally.\n\nDateObserver has the public holidays 
+ of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
+ ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
+ ?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2027-02-27-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2027-03-08-first-martyr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:First Martyr
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date 
+ can move by a day. Check locally.\n\nDateObserver has the public holidays 
+ of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
+ ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
+ ?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2027-05-10-may-20-revolution@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:May 20 Revolution
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270518
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date 
+ can move by a day. Check locally.\n\nDateObserver has the public holidays 
+ of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
+ ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
+ ?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2027-06-06-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date 
+ can move by a day. Check locally.\n\nDateObserver has the public holidays 
+ of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
+ ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
+ ?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2027-06-09-day-of-the-martyrs@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Day of the Martyrs
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2027-06-17-day-of-national-unity@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Day of National Unity
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2027-08-14-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date 
+ can move by a day. Check locally.\n\nDateObserver has the public holidays 
+ of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
+ ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
+ ?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280228
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date 
+ can move by a day. Check locally.\n\nDateObserver has the public holidays 
+ of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
+ ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
+ ?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2028-02-27-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280228
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2028-03-08-first-martyr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:First Martyr
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280507
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date 
+ can move by a day. Check locally.\n\nDateObserver has the public holidays 
+ of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
+ ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
+ ?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2028-05-10-may-20-revolution@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280510
+DTEND;VALUE=DATE:20280511
+SUMMARY:May 20 Revolution
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2028-05-25-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date 
+ can move by a day. Check locally.\n\nDateObserver has the public holidays 
+ of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
+ ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
+ ?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2028-06-09-day-of-the-martyrs@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280609
+DTEND;VALUE=DATE:20280610
+SUMMARY:Day of the Martyrs
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2028-06-17-day-of-national-unity@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280617
+DTEND;VALUE=DATE:20280618
+SUMMARY:Day of National Unity
+DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
+ c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
+ eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
+ er.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eh-2028-08-03-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date 
+ can move by a day. Check locally.\n\nDateObserver has the public holidays 
+ of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
+ ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
+ ?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

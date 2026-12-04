@@ -1,0 +1,1163 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Iran
+X-WR-CALDESC:Iran's public holidays\, 2026–2028. From DateObserver: https
+ ://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ir-2026-01-02-birthday-of-imam-ali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:Birthday of Imam Ali
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-01-16-mabaas-of-muhammad@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260116
+DTEND;VALUE=DATE:20260117
+SUMMARY:Mabaas of Muhammad
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-02-03-birthday-of-imam-mahdi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:Birthday of Imam Mahdi
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-02-11-anniversary-of-islamic-revolution@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:Anniversary of Islamic Revolution
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-03-10-martyrdom-of-imam-ali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:Martyrdom of Imam Ali
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-03-20-nationalization-of-the-iranian-oil-industry@henrykc24.git
+ hub.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:Nationalization of the Iranian oil industry
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-03-21-holyday-for-fetr-eeid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:Holyday for Fetr Eeid
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-03-21-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-03-22-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-03-23-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-03-24-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-04-01-islamic-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Islamic Republic Day
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-04-02-sizdah-bedar@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:Sizdah Bedar
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-04-13-martyrdom-of-imam-jafar@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:Martyrdom of Imam Jafar
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-06-04-eid-al-ghadeer@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:Eid al-Ghadeer
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-06-04-imam-khomeini-s-demise@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:Imam Khomeini’s Demise
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-06-05-revolt-of-khordad-15@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+SUMMARY:Revolt of Khordad 15
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-06-24-tasoua@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:Tasoua
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-06-25-ashoura@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:Ashoura
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-08-03-arbaeen-e-hosseini@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Arbaeen-e Hosseini
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-08-11-demise-of-prophet-muhammad-and-imam-hassan-mujtaba@henryk
+ c24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY:Demise of Prophet Muhammad and Imam Hassan (Mujtaba)
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-08-13-martyrdom-of-imam-reza@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:Martyrdom of Imam Reza
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-08-21-martyrdom-of-imam-hassan@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:Martyrdom of Imam Hassan
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-08-30-birthday-of-muhammad-prophet@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:Birthday of Muhammad Prophet
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-11-13-martyrdom-of-fatima-zahara@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Martyrdom of Fatima-Zahara
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2026-12-22-birthday-of-imam-ali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Birthday of Imam Ali
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-01-05-mabaas-of-muhammad@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Mabaas of Muhammad
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-01-23-birthday-of-imam-mahdi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Birthday of Imam Mahdi
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-02-11-anniversary-of-islamic-revolution@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Anniversary of Islamic Revolution
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-02-28-martyrdom-of-imam-ali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Martyrdom of Imam Ali
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-03-10-holyday-for-fetr-eeid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Holyday for Fetr Eeid
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-03-20-nationalization-of-the-iranian-oil-industry@henrykc24.git
+ hub.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Nationalization of the Iranian oil industry
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-03-21-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-03-22-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-03-23-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-03-24-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-04-01-islamic-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Islamic Republic Day
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-04-02-martyrdom-of-imam-jafar@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Martyrdom of Imam Jafar
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-04-02-sizdah-bedar@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Sizdah Bedar
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-05-24-eid-al-ghadeer@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Eid al-Ghadeer
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-06-04-imam-khomeini-s-demise@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Imam Khomeini’s Demise
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-06-05-revolt-of-khordad-15@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Revolt of Khordad 15
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-06-14-tasoua@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Tasoua
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-06-15-ashoura@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Ashoura
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-07-24-arbaeen-e-hosseini@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Arbaeen-e Hosseini
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-08-01-demise-of-prophet-muhammad-and-imam-hassan-mujtaba@henryk
+ c24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Demise of Prophet Muhammad and Imam Hassan (Mujtaba)
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-08-03-martyrdom-of-imam-reza@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Martyrdom of Imam Reza
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-08-10-martyrdom-of-imam-hassan@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Martyrdom of Imam Hassan
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-08-19-birthday-of-muhammad-prophet@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Birthday of Muhammad Prophet
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-11-02-martyrdom-of-fatima-zahara@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Martyrdom of Fatima-Zahara
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-12-11-birthday-of-imam-ali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Birthday of Imam Ali
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2027-12-25-mabaas-of-muhammad@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Mabaas of Muhammad
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-01-12-birthday-of-imam-mahdi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:Birthday of Imam Mahdi
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-02-11-anniversary-of-islamic-revolution@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280211
+DTEND;VALUE=DATE:20280212
+SUMMARY:Anniversary of Islamic Revolution
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-02-17-martyrdom-of-imam-ali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280217
+DTEND;VALUE=DATE:20280218
+SUMMARY:Martyrdom of Imam Ali
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-02-27-holyday-for-fetr-eeid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280228
+SUMMARY:Holyday for Fetr Eeid
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-03-19-nationalization-of-the-iranian-oil-industry@henrykc24.git
+ hub.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280319
+DTEND;VALUE=DATE:20280320
+SUMMARY:Nationalization of the Iranian oil industry
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-03-20-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-03-21-martyrdom-of-imam-jafar@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280321
+DTEND;VALUE=DATE:20280322
+SUMMARY:Martyrdom of Imam Jafar
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-03-21-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280321
+DTEND;VALUE=DATE:20280322
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-03-22-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280322
+DTEND;VALUE=DATE:20280323
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-03-23-nowruz@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280323
+DTEND;VALUE=DATE:20280324
+SUMMARY:Nowruz
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-03-31-islamic-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280331
+DTEND;VALUE=DATE:20280401
+SUMMARY:Islamic Republic Day
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-04-01-sizdah-bedar@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:Sizdah Bedar
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-05-13-eid-al-ghadeer@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280513
+DTEND;VALUE=DATE:20280514
+SUMMARY:Eid al-Ghadeer
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-06-02-tasoua@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280602
+DTEND;VALUE=DATE:20280603
+SUMMARY:Tasoua
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-06-03-ashoura@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280603
+DTEND;VALUE=DATE:20280604
+SUMMARY:Ashoura
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-06-03-imam-khomeini-s-demise@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280603
+DTEND;VALUE=DATE:20280604
+SUMMARY:Imam Khomeini’s Demise
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-06-04-revolt-of-khordad-15@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280604
+DTEND;VALUE=DATE:20280605
+SUMMARY:Revolt of Khordad 15
+DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-07-13-arbaeen-e-hosseini@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280713
+DTEND;VALUE=DATE:20280714
+SUMMARY:Arbaeen-e Hosseini
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-07-21-demise-of-prophet-muhammad-and-imam-hassan-mujtaba@henryk
+ c24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280721
+DTEND;VALUE=DATE:20280722
+SUMMARY:Demise of Prophet Muhammad and Imam Hassan (Mujtaba)
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-07-23-martyrdom-of-imam-reza@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280723
+DTEND;VALUE=DATE:20280724
+SUMMARY:Martyrdom of Imam Reza
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-07-30-martyrdom-of-imam-hassan@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280730
+DTEND;VALUE=DATE:20280731
+SUMMARY:Martyrdom of Imam Hassan
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-08-08-birthday-of-muhammad-prophet@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280808
+DTEND;VALUE=DATE:20280809
+SUMMARY:Birthday of Muhammad Prophet
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-10-21-martyrdom-of-fatima-zahara@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281021
+DTEND;VALUE=DATE:20281022
+SUMMARY:Martyrdom of Fatima-Zahara
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-11-30-birthday-of-imam-ali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281130
+DTEND;VALUE=DATE:20281201
+SUMMARY:Birthday of Imam Ali
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-12-14-mabaas-of-muhammad@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281214
+DTEND;VALUE=DATE:20281215
+SUMMARY:Mabaas of Muhammad
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ir-2028-12-31-birthday-of-imam-mahdi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:Birthday of Imam Mahdi
+DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
+ y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
+ untries\, the long weekends ahead\, reminders and a ready-made post for ev
+ ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
+ ndar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,461 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Afghanistan
+X-WR-CALDESC:Afghanistan's public holidays\, 2026–2028. From DateObserver
+ : https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:af-2026-02-15-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in Afghanistan.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2026-02-18-first-day-of-ramadan@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:First day of Ramadan
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260323
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2026-04-28-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Afghanistan.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2026-05-26-arafat-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:Arafat Day
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260530
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2026-06-16-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2026-06-25-day-of-ashura@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:Day of Ashura
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2026-08-15-victory-day-2021@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Victory Day (2021)
+DESCRIPTION:Public holiday in Afghanistan.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2026-08-19-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Afghanistan.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2026-08-25-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2027-02-08-first-day-of-ramadan@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:First day of Ramadan
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2027-02-15-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in Afghanistan.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2027-04-28-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Afghanistan.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2027-05-15-arafat-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Arafat Day
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270519
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2027-06-06-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2027-06-15-day-of-ashura@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Day of Ashura
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2027-08-14-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2027-08-15-victory-day-2021@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Victory Day (2021)
+DESCRIPTION:Public holiday in Afghanistan.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2027-08-19-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Afghanistan.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2028-01-28-first-day-of-ramadan@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280128
+DTEND;VALUE=DATE:20280129
+SUMMARY:First day of Ramadan
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2028-02-15-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280215
+DTEND;VALUE=DATE:20280216
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in Afghanistan.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280229
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2028-04-28-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280428
+DTEND;VALUE=DATE:20280429
+SUMMARY:Victory Day
+DESCRIPTION:Public holiday in Afghanistan.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2028-05-04-arafat-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280504
+DTEND;VALUE=DATE:20280505
+SUMMARY:Arafat Day
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280508
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2028-05-25-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2028-06-03-day-of-ashura@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280603
+DTEND;VALUE=DATE:20280604
+SUMMARY:Day of Ashura
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2028-08-03-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Afghanistan.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2028-08-15-victory-day-2021@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:Victory Day (2021)
+DESCRIPTION:Public holiday in Afghanistan.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af-2028-08-19-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280819
+DTEND;VALUE=DATE:20280820
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Afghanistan.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

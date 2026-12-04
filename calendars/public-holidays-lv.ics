@@ -1,0 +1,531 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Latvia
+X-WR-CALDESC:Latvia's public holidays\, 2026–2028. From DateObserver: htt
+ ps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lv-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2026-04-05-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2026-04-06-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2026-05-04-restoration-of-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:Restoration of Independence day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2026-06-23-midsummer-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
+SUMMARY:Midsummer Eve
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2026-06-24-midsummer@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:Midsummer
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2026-11-18-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2026-12-24-christmas-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Christmas Eve
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2026-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2026-12-31-new-year-s-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year’s Eve
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-03-28-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-05-04-restoration-of-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Restoration of Independence day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-06-23-midsummer-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Midsummer Eve
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-06-24-midsummer@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Midsummer
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-11-18-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-12-24-christmas-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Christmas Eve
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2027-12-31-new-year-s-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year’s Eve
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-04-16-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-05-04-restoration-of-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280504
+DTEND;VALUE=DATE:20280505
+SUMMARY:Restoration of Independence day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-06-23-midsummer-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280623
+DTEND;VALUE=DATE:20280624
+SUMMARY:Midsummer Eve
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-06-24-midsummer@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280624
+DTEND;VALUE=DATE:20280625
+SUMMARY:Midsummer
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-11-18-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281118
+DTEND;VALUE=DATE:20281119
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-11-20-republic-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281120
+DTEND;VALUE=DATE:20281121
+SUMMARY:Republic Day (substitute day)
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-12-24-christmas-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281224
+DTEND;VALUE=DATE:20281225
+SUMMARY:Christmas Eve
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lv-2028-12-31-new-year-s-eve@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:New Year’s Eve
+DESCRIPTION:Public holiday in Latvia.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,362 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Tuvalu
+X-WR-CALDESC:Tuvalu's public holidays\, 2026–2028. From DateObserver: htt
+ ps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tv-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2026-03-09-commonwealth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:Commonwealth Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2026-04-06-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2026-05-11-gospel-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:Gospel Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2026-08-03-national-children-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:National Children's Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2026-10-01-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261003
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2026-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2027-03-08-commonwealth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Commonwealth Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2027-05-10-gospel-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Gospel Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2027-08-02-national-children-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:National Children's Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2027-10-01-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271003
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2027-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2028-03-13-commonwealth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280313
+DTEND;VALUE=DATE:20280314
+SUMMARY:Commonwealth Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2028-05-08-gospel-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Gospel Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2028-08-07-national-children-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:National Children's Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2028-10-01-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281001
+DTEND;VALUE=DATE:20281003
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tv-2028-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Tuvalu.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

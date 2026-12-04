@@ -1,0 +1,440 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Angola
+X-WR-CALDESC:Angola's public holidays\, 2026–2028. From DateObserver: htt
+ ps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ao-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2026-02-04-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2026-02-17-shrove-tuesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Shrove Tuesday
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2026-03-08-international-woman-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:International Woman’s Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2026-04-04-peace-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:Peace Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2026-09-17-national-hero-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:National Hero Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2026-11-02-all-souls-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:All Souls’ Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2026-11-11-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2027-02-04-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2027-02-09-shrove-tuesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Shrove Tuesday
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2027-03-08-international-woman-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:International Woman’s Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2027-04-04-peace-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Peace Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2027-09-17-national-hero-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:National Hero Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2027-11-02-all-souls-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:All Souls’ Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2027-11-11-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2028-02-04-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280204
+DTEND;VALUE=DATE:20280205
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2028-02-29-shrove-tuesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280229
+DTEND;VALUE=DATE:20280301
+SUMMARY:Shrove Tuesday
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2028-03-08-international-woman-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:International Woman’s Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2028-04-04-peace-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280404
+DTEND;VALUE=DATE:20280405
+SUMMARY:Peace Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2028-09-17-national-hero-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280917
+DTEND;VALUE=DATE:20280918
+SUMMARY:National Hero Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2028-11-02-all-souls-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281102
+DTEND;VALUE=DATE:20281103
+SUMMARY:All Souls’ Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2028-11-11-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281111
+DTEND;VALUE=DATE:20281112
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ao-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Angola.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,518 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Cabo Verde
+X-WR-CALDESC:Cabo Verde's public holidays\, 2026–2028. From DateObserver:
+  https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cv-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2026-01-13-democracy-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:Democracy Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2026-01-20-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:Heroes’ Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2026-02-17-shrove-tuesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Shrove Tuesday
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2026-02-18-ash-wednesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:Ash Wednesday
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2026-06-01-children-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Children’s Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2026-07-05-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2026-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2026-09-12-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2026-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-01-13-democracy-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Democracy Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-01-20-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Heroes’ Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-02-09-shrove-tuesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Shrove Tuesday
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-02-10-ash-wednesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Ash Wednesday
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-06-01-children-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Children’s Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-07-05-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-09-12-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-01-13-democracy-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280114
+SUMMARY:Democracy Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-01-20-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Heroes’ Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-02-29-shrove-tuesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280229
+DTEND;VALUE=DATE:20280301
+SUMMARY:Shrove Tuesday
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-03-01-ash-wednesday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:Ash Wednesday
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-06-01-children-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280602
+SUMMARY:Children’s Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-07-05-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280705
+DTEND;VALUE=DATE:20280706
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-08-15-assumption@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:Assumption
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-09-12-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280912
+DTEND;VALUE=DATE:20280913
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cv-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Cabo Verde.\n\nDateObserver has the public ho
+ lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
+ -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
+ pp/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

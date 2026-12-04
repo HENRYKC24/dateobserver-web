@@ -1,0 +1,492 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Saint Kitts and Nevis
+X-WR-CALDESC:Saint Kitts and Nevis's public holidays\, 2026–2028. From Da
+ teObserver: https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kn-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2026-01-02-carnival-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:Carnival Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2026-04-06-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2026-05-04-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2026-05-25-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2026-08-03-emancipation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Emancipation Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2026-08-04-culturama-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Culturama Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2026-09-16-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:National Heroes’ Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2026-09-19-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2026-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2027-01-02-carnival-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Carnival Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2027-05-03-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2027-05-17-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2027-08-02-emancipation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Emancipation Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2027-08-03-culturama-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Culturama Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2027-09-16-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:National Heroes’ Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2027-09-20-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2027-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-01-02-carnival-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+SUMMARY:Carnival Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-01-03-new-year-s-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+SUMMARY:New Year’s Day (substitute day)
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-06-05-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-08-01-culturama-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:Culturama Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-08-07-emancipation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:Emancipation Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-09-16-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280916
+DTEND;VALUE=DATE:20280917
+SUMMARY:National Heroes’ Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-09-19-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280919
+DTEND;VALUE=DATE:20280920
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kn-2028-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Saint Kitts and Nevis.\n\nDateObserver has th
+ e public holidays of 200+ countries\, the long weekends ahead\, reminders 
+ and a ready-made post for every day.\n\nGet DateObserver free: https://dat
+ eobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

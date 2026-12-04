@@ -1,0 +1,443 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Cambodia
+X-WR-CALDESC:Cambodia's public holidays\, 2026–2028. From DateObserver: h
+ ttps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kh-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2026-01-07-victory-over-genocide-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:Victory over Genocide Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2026-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2026-04-14-khmer-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260417
+SUMMARY:Khmer New Year
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2026-05-14-king-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:King's Birthday
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2026-06-18-queen-mother-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:Queen Mother's Birthday
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2026-09-24-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2026-10-15-commemoration-day-of-king-norodom-sihanouk@henrykc24.gith
+ ub.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Commemoration Day of King Norodom Sihanouk
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2026-10-29-king-s-coronation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:King's Coronation Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2026-11-09-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2027-01-07-victory-over-genocide-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Victory over Genocide Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2027-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2027-04-14-khmer-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:Khmer New Year
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2027-05-14-king-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:King's Birthday
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2027-06-18-queen-mother-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Queen Mother's Birthday
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2027-09-24-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2027-10-15-commemoration-day-of-king-norodom-sihanouk@henrykc24.gith
+ ub.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Commemoration Day of King Norodom Sihanouk
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2027-10-29-king-s-coronation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:King's Coronation Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2027-11-09-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2028-01-07-victory-over-genocide-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:Victory over Genocide Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2028-03-08-international-women-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280308
+DTEND;VALUE=DATE:20280309
+SUMMARY:International Women’s Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2028-04-14-khmer-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280417
+SUMMARY:Khmer New Year
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2028-05-14-king-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:King's Birthday
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2028-06-18-queen-mother-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280618
+DTEND;VALUE=DATE:20280619
+SUMMARY:Queen Mother's Birthday
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2028-09-24-constitution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280924
+DTEND;VALUE=DATE:20280925
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2028-10-15-commemoration-day-of-king-norodom-sihanouk@henrykc24.gith
+ ub.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281015
+DTEND;VALUE=DATE:20281016
+SUMMARY:Commemoration Day of King Norodom Sihanouk
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2028-10-29-king-s-coronation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281029
+DTEND;VALUE=DATE:20281030
+SUMMARY:King's Coronation Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kh-2028-11-09-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281109
+DTEND;VALUE=DATE:20281110
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Cambodia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

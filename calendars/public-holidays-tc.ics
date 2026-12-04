@@ -1,0 +1,531 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in the Turks & Caicos Islands
+X-WR-CALDESC:Turks & Caicos Islands's public holidays\, 2026–2028. From D
+ ateObserver: https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tc-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2026-03-09-commonwealth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:Commonwealth Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2026-04-06-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2026-05-25-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:National Heroes’ Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2026-06-15-queen-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:Queen’s Birthday
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2026-08-03-emancipation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Emancipation Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2026-09-25-national-youth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:National Youth Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2026-10-12-national-heritage-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:National Heritage Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2026-11-27-national-day-of-thanksgiving@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:National Day of Thanksgiving
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2026-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2026-12-28-boxing-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Boxing Day (substitute day)
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-03-08-commonwealth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Commonwealth Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-05-31-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:National Heroes’ Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-06-14-queen-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Queen’s Birthday
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-08-02-emancipation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Emancipation Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-09-24-national-youth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:National Youth Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-10-11-national-heritage-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:National Heritage Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-11-26-national-day-of-thanksgiving@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:National Day of Thanksgiving
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-12-27-christmas-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Christmas Day (substitute day)
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2027-12-28-boxing-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Boxing Day (substitute day)
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-01-03-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-03-13-commonwealth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280313
+DTEND;VALUE=DATE:20280314
+SUMMARY:Commonwealth Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-05-29-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280529
+DTEND;VALUE=DATE:20280530
+SUMMARY:National Heroes’ Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-06-12-queen-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280612
+DTEND;VALUE=DATE:20280613
+SUMMARY:Queen’s Birthday
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-08-07-emancipation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:Emancipation Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-09-29-national-youth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280929
+DTEND;VALUE=DATE:20280930
+SUMMARY:National Youth Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-10-09-national-heritage-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281009
+DTEND;VALUE=DATE:20281010
+SUMMARY:National Heritage Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-11-24-national-day-of-thanksgiving@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281124
+DTEND;VALUE=DATE:20281125
+SUMMARY:National Day of Thanksgiving
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tc-2028-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in the Turks & Caicos Islands.\n\nDateObserver h
+ as the public holidays of 200+ countries\, the long weekends ahead\, remin
+ ders and a ready-made post for every day.\n\nGet DateObserver free: https:
+ //dateobserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

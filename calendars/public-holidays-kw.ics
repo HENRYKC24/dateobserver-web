@@ -1,0 +1,394 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Kuwait
+X-WR-CALDESC:Kuwait's public holidays\, 2026–2028. From DateObserver: htt
+ ps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kw-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Kuwait.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2026-01-16-laylat-al-mi-raj@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260116
+DTEND;VALUE=DATE:20260117
+SUMMARY:Laylat al-Miʿraj
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2026-02-25-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Kuwait.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2026-02-26-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in Kuwait.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260323
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2026-05-26-arafat-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:Arafat Day
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260530
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2026-06-16-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2026-08-25-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Kuwait.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2027-01-05-laylat-al-mi-raj@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Laylat al-Miʿraj
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2027-02-25-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Kuwait.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2027-02-26-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in Kuwait.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2027-05-15-arafat-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Arafat Day
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270519
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2027-06-06-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2027-08-14-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2027-12-25-laylat-al-mi-raj@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Laylat al-Miʿraj
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Kuwait.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2028-02-25-national-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280225
+DTEND;VALUE=DATE:20280226
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Kuwait.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280229
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2028-02-26-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in Kuwait.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2028-05-04-arafat-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280504
+DTEND;VALUE=DATE:20280505
+SUMMARY:Arafat Day
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280508
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2028-05-25-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2028-08-03-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kw-2028-12-14-laylat-al-mi-raj@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281214
+DTEND;VALUE=DATE:20281215
+SUMMARY:Laylat al-Miʿraj
+DESCRIPTION:Public holiday in Kuwait.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

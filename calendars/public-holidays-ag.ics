@@ -1,0 +1,466 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Antigua and Barbuda
+X-WR-CALDESC:Antigua and Barbuda's public holidays\, 2026–2028. From Date
+ Observer: https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ag-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2026-04-06-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2026-05-25-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2026-08-01-j-ouvert-morning@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:J’Ouvert Morning
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2026-08-02-last-lap@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:Last Lap
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2026-11-02-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2026-12-09-v-c-bird-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:V.C Bird Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2026-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-05-17-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-08-01-j-ouvert-morning@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:J’Ouvert Morning
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-08-02-last-lap@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Last Lap
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-11-01-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-12-09-v-c-bird-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:V.C Bird Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-12-27-boxing-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Boxing Day (substitute day)
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2027-12-27-christmas-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Christmas Day (substitute day)
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2028-06-05-whit-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:Whit Monday
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2028-08-01-j-ouvert-morning@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:J’Ouvert Morning
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2028-08-02-last-lap@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280802
+DTEND;VALUE=DATE:20280803
+SUMMARY:Last Lap
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2028-11-01-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2028-12-09-v-c-bird-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281209
+DTEND;VALUE=DATE:20281210
+SUMMARY:V.C Bird Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ag-2028-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Antigua and Barbuda.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

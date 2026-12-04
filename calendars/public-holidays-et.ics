@@ -1,0 +1,530 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Ethiopia
+X-WR-CALDESC:Ethiopia's public holidays\, 2026–2028. From DateObserver: h
+ ttps://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:et-2026-01-07-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2026-01-19-epiphany@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260120
+SUMMARY:Epiphany
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2026-02-18-first-day-of-ramadan@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:First day of Ramadan
+DESCRIPTION:Public holiday in Ethiopia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2026-03-02-victory-at-adwa-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Victory at Adwa Day
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Ethiopia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2026-03-28-day-of-lament@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:Day of Lament
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2026-04-10-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2026-04-12-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Ethiopia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2026-05-28-derg-downfall-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:Derg Downfall Day
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2026-08-25-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Ethiopia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2026-09-11-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2026-09-27-finding-of-the-true-cross@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:Finding of the True Cross
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-01-07-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-01-19-epiphany@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Epiphany
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-02-08-first-day-of-ramadan@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:First day of Ramadan
+DESCRIPTION:Public holiday in Ethiopia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-03-02-victory-at-adwa-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Victory at Adwa Day
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Ethiopia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-03-28-day-of-lament@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Day of Lament
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-04-30-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-05-02-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Ethiopia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-05-28-derg-downfall-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Derg Downfall Day
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-08-14-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Ethiopia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-09-12-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2027-09-28-finding-of-the-true-cross@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Finding of the True Cross
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-01-07-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-01-20-epiphany@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Epiphany
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-01-28-first-day-of-ramadan@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280128
+DTEND;VALUE=DATE:20280129
+SUMMARY:First day of Ramadan
+DESCRIPTION:Public holiday in Ethiopia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Ethiopia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-03-02-victory-at-adwa-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280302
+DTEND;VALUE=DATE:20280303
+SUMMARY:Victory at Adwa Day
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-03-28-day-of-lament@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280328
+DTEND;VALUE=DATE:20280329
+SUMMARY:Day of Lament
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-04-16-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Ethiopia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-05-28-derg-downfall-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280528
+DTEND;VALUE=DATE:20280529
+SUMMARY:Derg Downfall Day
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-08-03-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Ethiopia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-09-11-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280911
+DTEND;VALUE=DATE:20280912
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:et-2028-09-27-finding-of-the-true-cross@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280927
+DTEND;VALUE=DATE:20280928
+SUMMARY:Finding of the True Cross
+DESCRIPTION:Public holiday in Ethiopia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

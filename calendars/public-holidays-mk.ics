@@ -1,0 +1,525 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in North Macedonia
+X-WR-CALDESC:North Macedonia's public holidays\, 2026–2028. From DateObse
+ rver: https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mk-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-01-07-orthodox-christmas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:Orthodox Christmas
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in North Macedonia.\n\nSet by the moon: the date
+  can move by a day. Check locally.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-04-12-orthodox-easter@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:Orthodox Easter
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-04-13-orthodox-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:Orthodox Easter Monday
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-05-24-saints-cyril-and-methodius-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:Saints Cyril and Methodius Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-05-25-saints-cyril-and-methodius-day-substitute-day@henrykc24.g
+ ithub.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:Saints Cyril and Methodius Day (substitute day)
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-08-02-day-of-the-republic@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:Day of the Republic
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-08-03-day-of-the-republic-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Day of the Republic (substitute day)
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-09-08-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-10-11-revolution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Revolution Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-10-12-revolution-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Revolution Day (substitute day)
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-10-23-day-of-the-macedonian-revolutionary-struggle@henrykc24.gi
+ thub.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Day of the Macedonian Revolutionary Struggle
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2026-12-08-saint-clement-of-ohrid-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Saint Clement of Ohrid Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2027-01-07-orthodox-christmas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Orthodox Christmas
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in North Macedonia.\n\nSet by the moon: the date
+  can move by a day. Check locally.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2027-05-02-orthodox-easter@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Orthodox Easter
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2027-05-03-orthodox-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Orthodox Easter Monday
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2027-05-24-saints-cyril-and-methodius-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Saints Cyril and Methodius Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2027-08-02-day-of-the-republic@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Day of the Republic
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2027-09-08-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2027-10-11-revolution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Revolution Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2027-10-23-day-of-the-macedonian-revolutionary-struggle@henrykc24.gi
+ thub.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:Day of the Macedonian Revolutionary Struggle
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2027-12-08-saint-clement-of-ohrid-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Saint Clement of Ohrid Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2028-01-07-orthodox-christmas@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:Orthodox Christmas
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in North Macedonia.\n\nSet by the moon: the date
+  can move by a day. Check locally.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2028-04-16-orthodox-easter@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Orthodox Easter
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2028-04-17-orthodox-easter-monday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Orthodox Easter Monday
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2028-05-24-saints-cyril-and-methodius-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280524
+DTEND;VALUE=DATE:20280525
+SUMMARY:Saints Cyril and Methodius Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2028-08-02-day-of-the-republic@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280802
+DTEND;VALUE=DATE:20280803
+SUMMARY:Day of the Republic
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2028-09-08-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280908
+DTEND;VALUE=DATE:20280909
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2028-10-11-revolution-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281011
+DTEND;VALUE=DATE:20281012
+SUMMARY:Revolution Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2028-10-23-day-of-the-macedonian-revolutionary-struggle@henrykc24.gi
+ thub.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281023
+DTEND;VALUE=DATE:20281024
+SUMMARY:Day of the Macedonian Revolutionary Struggle
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mk-2028-12-08-saint-clement-of-ohrid-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281208
+DTEND;VALUE=DATE:20281209
+SUMMARY:Saint Clement of Ohrid Day
+DESCRIPTION:Public holiday in North Macedonia.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,625 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Trinidad and Tobago
+X-WR-CALDESC:Trinidad and Tobago's public holidays\, 2026–2028. From Date
+ Observer: https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tt-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nSet by the moon: the 
+ date can move by a day. Check locally.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-03-30-spiritual-baptist-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
+SUMMARY:Spiritual Baptist Liberation Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-04-05-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-05-30-indian-arrival-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:Indian Arrival Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-06-04-corpus-christi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:Corpus Christi
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-06-19-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-08-01-emancipation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:Emancipation Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-08-31-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-09-24-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-11-08-deepavali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Deepavali
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-11-09-deepavali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Deepavali
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2026-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nSet by the moon: the 
+ date can move by a day. Check locally.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-03-28-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-03-30-spiritual-baptist-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Spiritual Baptist Liberation Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-05-27-corpus-christi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Corpus Christi
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-05-30-indian-arrival-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Indian Arrival Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-05-31-indian-arrival-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Indian Arrival Day (substitute day)
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-06-19-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-08-01-emancipation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Emancipation Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-08-02-emancipation-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Emancipation Day (substitute day)
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-08-31-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-09-24-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-10-28-deepavali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Deepavali
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2027-12-27-boxing-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Boxing Day (substitute day)
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nSet by the moon: the 
+ date can move by a day. Check locally.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-03-30-spiritual-baptist-liberation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280330
+DTEND;VALUE=DATE:20280331
+SUMMARY:Spiritual Baptist Liberation Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-04-16-easter-sunday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-05-30-indian-arrival-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280530
+DTEND;VALUE=DATE:20280531
+SUMMARY:Indian Arrival Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-06-15-corpus-christi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280615
+DTEND;VALUE=DATE:20280616
+SUMMARY:Corpus Christi
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-06-19-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280619
+DTEND;VALUE=DATE:20280620
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-08-01-emancipation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280801
+DTEND;VALUE=DATE:20280802
+SUMMARY:Emancipation Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-08-31-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280831
+DTEND;VALUE=DATE:20280901
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-09-24-republic-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280924
+DTEND;VALUE=DATE:20280925
+SUMMARY:Republic Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-09-25-republic-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280925
+DTEND;VALUE=DATE:20280926
+SUMMARY:Republic Day (substitute day)
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-10-17-deepavali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:Deepavali
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tt-2028-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Trinidad and Tobago.\n\nDateObserver has the 
+ public holidays of 200+ countries\, the long weekends ahead\, reminders an
+ d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
+ bserver.app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

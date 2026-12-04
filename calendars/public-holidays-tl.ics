@@ -1,0 +1,602 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Timor-Leste
+X-WR-CALDESC:Timor-Leste's public holidays\, 2026–2028. From DateObserver
+ : https://dateobserver.app/get/?from=calendar
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tl-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Timor-Leste.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-05-20-restoration-of-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:Restoration of Independence Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Timor-Leste.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-06-04-corpus-christi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:Corpus Christi
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-08-30-popular-consultation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:Popular Consultation Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-11-02-all-souls-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:All Souls’ Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-11-12-national-youth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:National Youth Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-11-28-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-12-08-immaculate-conception@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Immaculate Conception
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2026-12-31-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:National Heroes Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Timor-Leste.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Timor-Leste.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-05-20-restoration-of-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Restoration of Independence Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-05-27-corpus-christi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Corpus Christi
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-08-30-popular-consultation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Popular Consultation Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-11-02-all-souls-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:All Souls’ Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-11-12-national-youth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:National Youth Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-11-28-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-12-08-immaculate-conception@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Immaculate Conception
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2027-12-31-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:National Heroes Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Timor-Leste.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Timor-Leste.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-05-20-restoration-of-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280520
+DTEND;VALUE=DATE:20280521
+SUMMARY:Restoration of Independence Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-06-15-corpus-christi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280615
+DTEND;VALUE=DATE:20280616
+SUMMARY:Corpus Christi
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-08-30-popular-consultation-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280830
+DTEND;VALUE=DATE:20280831
+SUMMARY:Popular Consultation Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-11-01-all-saints-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:All Saints’ Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-11-02-all-souls-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281102
+DTEND;VALUE=DATE:20281103
+SUMMARY:All Souls’ Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-11-12-national-youth-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281112
+DTEND;VALUE=DATE:20281113
+SUMMARY:National Youth Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-11-28-independence-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281128
+DTEND;VALUE=DATE:20281129
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-12-08-immaculate-conception@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281208
+DTEND;VALUE=DATE:20281209
+SUMMARY:Immaculate Conception
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tl-2028-12-31-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:National Heroes Day
+DESCRIPTION:Public holiday in Timor-Leste.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
