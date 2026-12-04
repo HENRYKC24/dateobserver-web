@@ -27,6 +27,69 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:in-2026-03-04-holi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:Holi
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2026-03-21-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2026-03-26-ram-navami@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:Ram Navami
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2026-03-31-mahavir-jayanti@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:Mahavir Jayanti
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:in-2026-04-03-good-friday@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20260403
@@ -57,6 +120,52 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:in-2026-05-01-buddha-purnima-vesak@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Buddha Purnima / Vesak
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2026-06-26-day-of-ashura@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260627
+SUMMARY:Day of Ashura
+DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:in-2026-08-15-independence-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20260815
@@ -72,6 +181,37 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:in-2026-08-26-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2026-09-04-krishna-janmashtami@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Krishna Janmashtami
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:in-2026-10-02-gandhi-jayanti@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261002
@@ -83,6 +223,54 @@ DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
  thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
   licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2026-10-20-dussehra-vijayadashami@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Dussehra / Vijayadashami
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2026-11-08-diwali-deepavali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Diwali / Deepavali
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2026-11-24-guru-nanak-jayanti@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Guru Nanak Jayanti
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -117,6 +305,37 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:in-2027-03-10-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2027-03-23-holi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Holi
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:in-2027-03-26-good-friday@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270326
@@ -147,6 +366,84 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:in-2027-04-15-ram-navami@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ram Navami
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2027-04-19-mahavir-jayanti@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Mahavir Jayanti
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2027-05-17-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2027-05-20-buddha-purnima-vesak@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha Purnima / Vesak
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2027-06-16-day-of-ashura@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Day of Ashura
+DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:in-2027-08-15-independence-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270815
@@ -162,6 +459,37 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:in-2027-08-15-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2027-08-25-krishna-janmashtami@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Krishna Janmashtami
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:in-2027-10-02-gandhi-jayanti@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20271002
@@ -173,6 +501,54 @@ DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
  thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
   licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2027-10-09-dussehra-vijayadashami@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Dussehra / Vijayadashami
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2027-10-29-diwali-deepavali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Diwali / Deepavali
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2027-11-14-guru-nanak-jayanti@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Guru Nanak Jayanti
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -207,6 +583,70 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:in-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2028-03-11-holi@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280311
+DTEND;VALUE=DATE:20280312
+SUMMARY:Holi
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2028-04-03-ram-navami@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280403
+DTEND;VALUE=DATE:20280404
+SUMMARY:Ram Navami
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2028-04-07-mahavir-jayanti@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280407
+DTEND;VALUE=DATE:20280408
+SUMMARY:Mahavir Jayanti
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:in-2028-04-14-ambedkar-jayanti@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20280414
@@ -237,6 +677,86 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:in-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2028-05-08-buddha-purnima-vesak@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Buddha Purnima / Vesak
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2028-06-03-day-of-ashura@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280603
+DTEND;VALUE=DATE:20280604
+SUMMARY:Day of Ashura
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2028-08-03-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2028-08-13-krishna-janmashtami@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:Krishna Janmashtami
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:in-2028-08-15-independence-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20280815
@@ -252,6 +772,22 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:in-2028-09-27-dussehra-vijayadashami@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280927
+DTEND;VALUE=DATE:20280928
+SUMMARY:Dussehra / Vijayadashami
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:in-2028-10-02-gandhi-jayanti@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20281002
@@ -263,6 +799,38 @@ DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
  thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
   licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2028-10-17-diwali-deepavali@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:Diwali / Deepavali
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-2028-11-02-guru-nanak-jayanti@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20281102
+DTEND;VALUE=DATE:20281103
+SUMMARY:Guru Nanak Jayanti
+DESCRIPTION:Public holiday in India.\n\nSet by the moon: the date can move 
+ by a day. Check locally.\n\nDateObserver has the public holidays of 200+ c
+ ountries\, the long weekends ahead\, reminders and a ready-made post for e
+ very day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cal
+ endar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-h
+ olidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: h
+ ttps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

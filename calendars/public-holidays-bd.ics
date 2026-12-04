@@ -12,10 +12,10 @@ X-WR-CALDESC:Bangladesh's public holidays\, 2026–2028. From DateObserver:
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:bd-2026-02-22-language-martyrs-day@henrykc24.github.io
+UID:bd-2026-02-21-language-martyrs-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20260222
-DTEND;VALUE=DATE:20260223
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
 SUMMARY:Language Martyrs’ Day
 DESCRIPTION:Public holiday in Bangladesh.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
@@ -88,11 +88,11 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bd-2026-05-01-buddha-s-birthday@henrykc24.github.io
+UID:bd-2026-05-01-may-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
-SUMMARY:Buddha’s Birthday
+SUMMARY:May Day
 DESCRIPTION:Public holiday in Bangladesh.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
@@ -103,11 +103,11 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bd-2026-05-01-may-day@henrykc24.github.io
+UID:bd-2026-05-01-buddha-s-birthday@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
-SUMMARY:May Day
+SUMMARY:Buddha’s Birthday
 DESCRIPTION:Public holiday in Bangladesh.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
@@ -211,10 +211,10 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bd-2026-12-17-victory-day@henrykc24.github.io
+UID:bd-2026-12-16-victory-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
 SUMMARY:Victory Day
 DESCRIPTION:Public holiday in Bangladesh.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
@@ -226,10 +226,10 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bd-2026-12-26-christmas-day@henrykc24.github.io
+UID:bd-2026-12-25-christmas-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
 SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Bangladesh.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
@@ -241,10 +241,10 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bd-2027-02-22-language-martyrs-day@henrykc24.github.io
+UID:bd-2027-02-21-language-martyrs-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20270222
-DTEND;VALUE=DATE:20270223
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
 SUMMARY:Language Martyrs’ Day
 DESCRIPTION:Public holiday in Bangladesh.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
@@ -348,6 +348,22 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bd-2027-05-20-buddha-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha’s Birthday
+DESCRIPTION:Public holiday in Bangladesh.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/d
+ ate-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licen
+ ce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bd-2027-06-15-day-of-ashura@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270615
@@ -395,10 +411,26 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bd-2027-12-17-victory-day@henrykc24.github.io
+UID:bd-2027-08-25-krishna-janmashtami@henrykc24.github.io
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20271217
-DTEND;VALUE=DATE:20271218
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Krishna Janmashtami
+DESCRIPTION:Public holiday in Bangladesh.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/d
+ ate-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licen
+ ce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd-2027-12-16-victory-day@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
 SUMMARY:Victory Day
 DESCRIPTION:Public holiday in Bangladesh.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
@@ -410,10 +442,10 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bd-2027-12-26-christmas-day@henrykc24.github.io
+UID:bd-2027-12-25-christmas-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20271226
-DTEND;VALUE=DATE:20271227
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
 SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Bangladesh.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
@@ -425,10 +457,10 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bd-2028-02-22-language-martyrs-day@henrykc24.github.io
+UID:bd-2028-02-21-language-martyrs-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20280222
-DTEND;VALUE=DATE:20280223
+DTSTART;VALUE=DATE:20280221
+DTEND;VALUE=DATE:20280222
 SUMMARY:Language Martyrs’ Day
 DESCRIPTION:Public holiday in Bangladesh.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
@@ -532,6 +564,22 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bd-2028-05-08-buddha-s-birthday@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Buddha’s Birthday
+DESCRIPTION:Public holiday in Bangladesh.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/d
+ ate-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licen
+ ce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bd-2028-06-03-day-of-ashura@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20280603
@@ -564,6 +612,22 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bd-2028-08-13-krishna-janmashtami@henrykc24.github.io
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:Krishna Janmashtami
+DESCRIPTION:Public holiday in Bangladesh.\n\nSet by the moon: the date can 
+ move by a day. Check locally.\n\nDateObserver has the public holidays of 2
+ 00+ countries\, the long weekends ahead\, reminders and a ready-made post 
+ for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
+ m=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/d
+ ate-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licen
+ ce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bd-2028-08-15-national-mourning-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20280815
@@ -579,10 +643,10 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bd-2028-12-17-victory-day@henrykc24.github.io
+UID:bd-2028-12-16-victory-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20281217
-DTEND;VALUE=DATE:20281218
+DTSTART;VALUE=DATE:20281216
+DTEND;VALUE=DATE:20281217
 SUMMARY:Victory Day
 DESCRIPTION:Public holiday in Bangladesh.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
@@ -594,10 +658,10 @@ URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bd-2028-12-26-christmas-day@henrykc24.github.io
+UID:bd-2028-12-25-christmas-day@henrykc24.github.io
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20281226
-DTEND;VALUE=DATE:20281227
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
 SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Bangladesh.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
