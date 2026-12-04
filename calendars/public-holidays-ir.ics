@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in Iran
 X-WR-CALDESC:Iran's public holidays\, 2026–2028. From DateObserver: https
- ://dateobserver.app/get/?from=calendar
+ ://dateobserver.app/get/?from=calendar Holiday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -18,7 +21,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -32,7 +37,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -46,7 +53,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -59,7 +68,9 @@ SUMMARY:Anniversary of Islamic Revolution
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -73,7 +84,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -87,7 +100,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -101,7 +116,9 @@ SUMMARY:Nationalization of the Iranian oil industry
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -115,7 +132,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -128,7 +147,9 @@ SUMMARY:Nowruz
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -141,7 +162,9 @@ SUMMARY:Nowruz
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -154,7 +177,9 @@ SUMMARY:Nowruz
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -167,7 +192,9 @@ SUMMARY:Nowruz
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -180,7 +207,9 @@ SUMMARY:Islamic Republic Day
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -193,7 +222,9 @@ SUMMARY:Sizdah Bedar
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -207,7 +238,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -221,7 +254,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -235,7 +270,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -248,7 +285,9 @@ SUMMARY:Imam Khomeini’s Demise
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -261,7 +300,9 @@ SUMMARY:Revolt of Khordad 15
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -275,7 +316,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -289,7 +332,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -303,7 +348,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -318,7 +365,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -332,7 +381,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -346,7 +397,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -360,7 +413,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -374,7 +429,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -388,7 +445,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -402,7 +461,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -416,7 +477,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -429,7 +492,9 @@ SUMMARY:Anniversary of Islamic Revolution
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -443,7 +508,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -457,7 +524,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -471,7 +540,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -485,7 +556,9 @@ SUMMARY:Nationalization of the Iranian oil industry
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -498,7 +571,9 @@ SUMMARY:Nowruz
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -511,7 +586,9 @@ SUMMARY:Nowruz
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -524,7 +601,9 @@ SUMMARY:Nowruz
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -537,7 +616,9 @@ SUMMARY:Nowruz
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -550,7 +631,9 @@ SUMMARY:Islamic Republic Day
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -564,7 +647,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -577,7 +662,9 @@ SUMMARY:Sizdah Bedar
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -591,7 +678,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -605,7 +694,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -618,7 +709,9 @@ SUMMARY:Imam Khomeini’s Demise
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -631,7 +724,9 @@ SUMMARY:Revolt of Khordad 15
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -645,7 +740,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -659,7 +756,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -673,7 +772,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -688,7 +789,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -702,7 +805,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -716,7 +821,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -730,7 +837,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -744,7 +853,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -758,7 +869,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -772,7 +885,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -786,7 +901,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -799,7 +916,9 @@ SUMMARY:Anniversary of Islamic Revolution
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -813,7 +932,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -827,7 +948,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -841,7 +964,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -855,7 +980,9 @@ SUMMARY:Nationalization of the Iranian oil industry
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -868,7 +995,9 @@ SUMMARY:Nowruz
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -882,7 +1011,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -895,7 +1026,9 @@ SUMMARY:Nowruz
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -908,7 +1041,9 @@ SUMMARY:Nowruz
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -921,7 +1056,9 @@ SUMMARY:Nowruz
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -934,7 +1071,9 @@ SUMMARY:Islamic Republic Day
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -947,7 +1086,9 @@ SUMMARY:Sizdah Bedar
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -961,7 +1102,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -975,7 +1118,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -989,7 +1134,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1003,7 +1150,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1016,7 +1165,9 @@ SUMMARY:Imam Khomeini’s Demise
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1029,7 +1180,9 @@ SUMMARY:Revolt of Khordad 15
 DESCRIPTION:Public holiday in Iran.\n\nDateObserver has the public holidays
   of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
  post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
- /?from=calendar
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1043,7 +1196,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1058,7 +1213,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1072,7 +1229,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1086,7 +1245,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1100,7 +1261,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1114,7 +1277,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1128,7 +1293,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1142,7 +1309,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1156,7 +1325,9 @@ DESCRIPTION:Public holiday in Iran.\n\nSet by the moon: the date can move b
  y a day. Check locally.\n\nDateObserver has the public holidays of 200+ co
  untries\, the long weekends ahead\, reminders and a ready-made post for ev
  ery day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=cale
- ndar
+ ndar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-ho
+ lidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: ht
+ tps://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in the Marshall Islands
 X-WR-CALDESC:Marshall Islands's public holidays\, 2026–2028. From DateObs
- erver: https://dateobserver.app/get/?from=calendar
+ erver: https://dateobserver.app/get/?from=calendar Holiday data: date-holi
+ days (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This ca
+ lendar is shared under the same licence: https://creativecommons.org/licen
+ ses/by-sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:Nuclear Victims Remembrance Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +50,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -56,7 +65,9 @@ SUMMARY:Constitution Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -69,7 +80,9 @@ SUMMARY:Fishermen's Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -82,7 +95,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -95,7 +110,9 @@ SUMMARY:Manit (Culture) Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -108,7 +125,9 @@ SUMMARY:President's Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -121,7 +140,9 @@ SUMMARY:Gospel Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -134,7 +155,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -147,7 +170,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -160,7 +185,9 @@ SUMMARY:Nuclear Victims Remembrance Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -173,7 +200,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -186,7 +215,9 @@ SUMMARY:Constitution Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -199,7 +230,9 @@ SUMMARY:Fishermen's Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -212,7 +245,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -225,7 +260,9 @@ SUMMARY:Manit (Culture) Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -238,7 +275,9 @@ SUMMARY:President's Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -251,7 +290,9 @@ SUMMARY:Gospel Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -264,7 +305,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -277,7 +320,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -290,7 +335,9 @@ SUMMARY:Nuclear Victims Remembrance Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -303,7 +350,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -316,7 +365,9 @@ SUMMARY:Constitution Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -329,7 +380,9 @@ SUMMARY:Fishermen's Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -342,7 +395,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -355,7 +410,9 @@ SUMMARY:Manit (Culture) Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -368,7 +425,9 @@ SUMMARY:President's Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -381,7 +440,9 @@ SUMMARY:Gospel Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -394,7 +455,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in the Marshall Islands.\n\nDateObserver has the
   public holidays of 200+ countries\, the long weekends ahead\, reminders a
  nd a ready-made post for every day.\n\nGet DateObserver free: https://date
- observer.app/get/?from=calendar
+ observer.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gi
+ thub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared
+  under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

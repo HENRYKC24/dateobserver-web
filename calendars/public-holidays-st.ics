@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in São Tomé and Príncipe
 X-WR-CALDESC:São Tomé and Príncipe's public holidays\, 2026–2028. From
-  DateObserver: https://dateobserver.app/get/?from=calendar
+  DateObserver: https://dateobserver.app/get/?from=calendar Holiday data: d
+ ate-holidays (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0.
+  This calendar is shared under the same licence: https://creativecommons.o
+ rg/licenses/by-sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,10 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +36,10 @@ SUMMARY:Martyrs’ Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +52,10 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -56,7 +68,10 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -69,7 +84,10 @@ SUMMARY:Independence Day (substitute day)
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -82,7 +100,10 @@ SUMMARY:Armed Forces Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -95,7 +116,10 @@ SUMMARY:Armed Forces Day (substitute day)
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -108,7 +132,10 @@ SUMMARY:Agricultural Reform Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -121,7 +148,10 @@ SUMMARY:São Tomé Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -134,7 +164,10 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -147,7 +180,10 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -160,7 +196,10 @@ SUMMARY:Martyrs’ Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -173,7 +212,10 @@ SUMMARY:Labour Day (substitute day)
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -186,7 +228,10 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -199,7 +244,10 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -212,7 +260,10 @@ SUMMARY:Armed Forces Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -225,7 +276,10 @@ SUMMARY:Agricultural Reform Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -238,7 +292,10 @@ SUMMARY:São Tomé Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -251,7 +308,10 @@ SUMMARY:Christmas Day (substitute day)
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -264,7 +324,10 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -277,7 +340,10 @@ SUMMARY:New Year’s Day (substitute day)
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -290,7 +356,10 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -303,7 +372,10 @@ SUMMARY:Martyrs’ Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -316,7 +388,10 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -329,7 +404,10 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -342,7 +420,10 @@ SUMMARY:Armed Forces Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -356,7 +437,10 @@ SUMMARY:Agricultural Reform Day (substitute day)
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -369,7 +453,10 @@ SUMMARY:Agricultural Reform Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -382,7 +469,10 @@ SUMMARY:São Tomé Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -395,7 +485,10 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in São Tomé and Príncipe.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

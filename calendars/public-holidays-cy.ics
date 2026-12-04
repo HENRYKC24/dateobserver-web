@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in Cyprus
 X-WR-CALDESC:Cyprus's public holidays\, 2026–2028. From DateObserver: htt
- ps://dateobserver.app/get/?from=calendar
+ ps://dateobserver.app/get/?from=calendar Holiday data: date-holidays (http
+ s://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is 
+ shared under the same licence: https://creativecommons.org/licenses/by-sa/
+ 4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:Epiphany
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +50,9 @@ SUMMARY:Clean Monday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -57,7 +66,9 @@ SUMMARY:Annunciation\, Anniversary of 1821 Revolution
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -70,7 +81,9 @@ SUMMARY:Cyprus National Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -83,7 +96,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -96,7 +111,9 @@ SUMMARY:Easter Sunday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -109,7 +126,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -122,7 +141,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -135,7 +156,9 @@ SUMMARY:Pentecost
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -148,7 +171,9 @@ SUMMARY:Kataklysmos
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -161,7 +186,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -174,7 +201,9 @@ SUMMARY:Cyprus Independence Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -187,7 +216,9 @@ SUMMARY:National Holiday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -200,7 +231,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -213,7 +246,9 @@ SUMMARY:Boxing Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -226,7 +261,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -239,7 +276,9 @@ SUMMARY:Epiphany
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -252,7 +291,9 @@ SUMMARY:Clean Monday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -266,7 +307,9 @@ SUMMARY:Annunciation\, Anniversary of 1821 Revolution
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -279,7 +322,9 @@ SUMMARY:Cyprus National Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -292,7 +337,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -305,7 +352,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -318,7 +367,9 @@ SUMMARY:Easter Sunday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -331,7 +382,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -344,7 +397,9 @@ SUMMARY:Pentecost
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -357,7 +412,9 @@ SUMMARY:Kataklysmos
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -370,7 +427,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -383,7 +442,9 @@ SUMMARY:Cyprus Independence Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -396,7 +457,9 @@ SUMMARY:National Holiday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -409,7 +472,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -422,7 +487,9 @@ SUMMARY:Boxing Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -435,7 +502,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -448,7 +517,9 @@ SUMMARY:Epiphany
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -461,7 +532,9 @@ SUMMARY:Clean Monday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -475,7 +548,9 @@ SUMMARY:Annunciation\, Anniversary of 1821 Revolution
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -488,7 +563,9 @@ SUMMARY:Cyprus National Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -501,7 +578,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -514,7 +593,9 @@ SUMMARY:Easter Sunday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -527,7 +608,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -540,7 +623,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -553,7 +638,9 @@ SUMMARY:Pentecost
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -566,7 +653,9 @@ SUMMARY:Kataklysmos
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -579,7 +668,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -592,7 +683,9 @@ SUMMARY:Cyprus Independence Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -605,7 +698,9 @@ SUMMARY:National Holiday
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -618,7 +713,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -631,7 +728,9 @@ SUMMARY:Boxing Day
 DESCRIPTION:Public holiday in Cyprus.\n\nDateObserver has the public holida
  ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
  e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
- et/?from=calendar
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

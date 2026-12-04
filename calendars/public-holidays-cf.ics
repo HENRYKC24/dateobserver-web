@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in the Central African Republic
 X-WR-CALDESC:Central African Republic's public holidays\, 2026–2028. From
-  DateObserver: https://dateobserver.app/get/?from=calendar
+  DateObserver: https://dateobserver.app/get/?from=calendar Holiday data: d
+ ate-holidays (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0.
+  This calendar is shared under the same licence: https://creativecommons.o
+ rg/licenses/by-sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,10 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -31,7 +37,9 @@ DESCRIPTION:Public holiday in the Central African Republic.\n\nSet by the m
  oon: the date can move by a day. Check locally.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -44,7 +52,10 @@ SUMMARY:Boganda Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -57,7 +68,10 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -70,7 +84,10 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -83,7 +100,10 @@ SUMMARY:Ascension Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -96,7 +116,10 @@ SUMMARY:Whit Monday
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -110,7 +133,9 @@ DESCRIPTION:Public holiday in the Central African Republic.\n\nSet by the m
  oon: the date can move by a day. Check locally.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -123,7 +148,10 @@ SUMMARY:General Prayer Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -136,7 +164,10 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -149,7 +180,10 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -162,7 +196,10 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -175,7 +212,10 @@ SUMMARY:Republic Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -188,7 +228,10 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -201,7 +244,10 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -215,7 +261,9 @@ DESCRIPTION:Public holiday in the Central African Republic.\n\nSet by the m
  oon: the date can move by a day. Check locally.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -228,7 +276,10 @@ SUMMARY:Boganda Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -241,7 +292,10 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -254,7 +308,10 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -267,7 +324,10 @@ SUMMARY:Ascension Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -281,7 +341,9 @@ DESCRIPTION:Public holiday in the Central African Republic.\n\nSet by the m
  oon: the date can move by a day. Check locally.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -294,7 +356,10 @@ SUMMARY:Whit Monday
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -307,7 +372,10 @@ SUMMARY:General Prayer Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -320,7 +388,10 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -333,7 +404,10 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -346,7 +420,10 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -359,7 +436,10 @@ SUMMARY:Republic Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -372,7 +452,10 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -385,7 +468,10 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -399,7 +485,9 @@ DESCRIPTION:Public holiday in the Central African Republic.\n\nSet by the m
  oon: the date can move by a day. Check locally.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -412,7 +500,10 @@ SUMMARY:Boganda Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -425,7 +516,10 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -438,7 +532,10 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -452,7 +549,9 @@ DESCRIPTION:Public holiday in the Central African Republic.\n\nSet by the m
  oon: the date can move by a day. Check locally.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -465,7 +564,10 @@ SUMMARY:Ascension Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -478,7 +580,10 @@ SUMMARY:Whit Monday
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -491,7 +596,10 @@ SUMMARY:General Prayer Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -504,7 +612,10 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -517,7 +628,10 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -530,7 +644,10 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -543,7 +660,10 @@ SUMMARY:Republic Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -556,7 +676,10 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in the Central African Republic.\n\nDateObserver
   has the public holidays of 200+ countries\, the long weekends ahead\, rem
  inders and a ready-made post for every day.\n\nGet DateObserver free: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

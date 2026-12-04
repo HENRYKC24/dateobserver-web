@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in Western Sahara
 X-WR-CALDESC:Western Sahara's public holidays\, 2026–2028. From DateObser
- ver: https://dateobserver.app/get/?from=calendar
+ ver: https://dateobserver.app/get/?from=calendar Holiday data: date-holida
+ ys (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This cale
+ ndar is shared under the same licence: https://creativecommons.org/license
+ s/by-sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:First Martyr
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -44,7 +51,9 @@ DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date
  can move by a day. Check locally.\n\nDateObserver has the public holidays 
  of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
  ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
- ?from=calendar
+ ?from=calendar\n\nHoliday data: date-holidays (https://github.com/commenth
+ ol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same l
+ icence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -57,7 +66,9 @@ SUMMARY:May 20 Revolution
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -71,7 +82,9 @@ DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date
  can move by a day. Check locally.\n\nDateObserver has the public holidays 
  of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
  ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
- ?from=calendar
+ ?from=calendar\n\nHoliday data: date-holidays (https://github.com/commenth
+ ol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same l
+ icence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -84,7 +97,9 @@ SUMMARY:Day of the Martyrs
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -98,7 +113,9 @@ DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date
  can move by a day. Check locally.\n\nDateObserver has the public holidays 
  of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
  ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
- ?from=calendar
+ ?from=calendar\n\nHoliday data: date-holidays (https://github.com/commenth
+ ol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same l
+ icence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -111,7 +128,9 @@ SUMMARY:Day of National Unity
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -125,7 +144,9 @@ DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date
  can move by a day. Check locally.\n\nDateObserver has the public holidays 
  of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
  ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
- ?from=calendar
+ ?from=calendar\n\nHoliday data: date-holidays (https://github.com/commenth
+ ol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same l
+ icence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -138,7 +159,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -151,7 +174,9 @@ SUMMARY:First Martyr
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -165,7 +190,9 @@ DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date
  can move by a day. Check locally.\n\nDateObserver has the public holidays 
  of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
  ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
- ?from=calendar
+ ?from=calendar\n\nHoliday data: date-holidays (https://github.com/commenth
+ ol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same l
+ icence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -178,7 +205,9 @@ SUMMARY:May 20 Revolution
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -192,7 +221,9 @@ DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date
  can move by a day. Check locally.\n\nDateObserver has the public holidays 
  of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
  ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
- ?from=calendar
+ ?from=calendar\n\nHoliday data: date-holidays (https://github.com/commenth
+ ol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same l
+ icence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -206,7 +237,9 @@ DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date
  can move by a day. Check locally.\n\nDateObserver has the public holidays 
  of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
  ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
- ?from=calendar
+ ?from=calendar\n\nHoliday data: date-holidays (https://github.com/commenth
+ ol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same l
+ icence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -219,7 +252,9 @@ SUMMARY:Day of the Martyrs
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -232,7 +267,9 @@ SUMMARY:Day of National Unity
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -246,7 +283,9 @@ DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date
  can move by a day. Check locally.\n\nDateObserver has the public holidays 
  of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
  ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
- ?from=calendar
+ ?from=calendar\n\nHoliday data: date-holidays (https://github.com/commenth
+ ol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same l
+ icence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -260,7 +299,9 @@ DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date
  can move by a day. Check locally.\n\nDateObserver has the public holidays 
  of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
  ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
- ?from=calendar
+ ?from=calendar\n\nHoliday data: date-holidays (https://github.com/commenth
+ ol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same l
+ icence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -273,7 +314,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -286,7 +329,9 @@ SUMMARY:First Martyr
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -300,7 +345,9 @@ DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date
  can move by a day. Check locally.\n\nDateObserver has the public holidays 
  of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
  ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
- ?from=calendar
+ ?from=calendar\n\nHoliday data: date-holidays (https://github.com/commenth
+ ol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same l
+ icence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -313,7 +360,9 @@ SUMMARY:May 20 Revolution
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -327,7 +376,9 @@ DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date
  can move by a day. Check locally.\n\nDateObserver has the public holidays 
  of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
  ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
- ?from=calendar
+ ?from=calendar\n\nHoliday data: date-holidays (https://github.com/commenth
+ ol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same l
+ icence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -340,7 +391,9 @@ SUMMARY:Day of the Martyrs
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -353,7 +406,9 @@ SUMMARY:Day of National Unity
 DESCRIPTION:Public holiday in Western Sahara.\n\nDateObserver has the publi
  c holidays of 200+ countries\, the long weekends ahead\, reminders and a r
  eady-made post for every day.\n\nGet DateObserver free: https://dateobserv
- er.app/get/?from=calendar
+ er.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.c
+ om/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under
+  the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -367,7 +422,9 @@ DESCRIPTION:Public holiday in Western Sahara.\n\nSet by the moon: the date
  can move by a day. Check locally.\n\nDateObserver has the public holidays 
  of 200+ countries\, the long weekends ahead\, reminders and a ready-made p
  ost for every day.\n\nGet DateObserver free: https://dateobserver.app/get/
- ?from=calendar
+ ?from=calendar\n\nHoliday data: date-holidays (https://github.com/commenth
+ ol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same l
+ icence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in Bosnia and Herzegovina
 X-WR-CALDESC:Bosnia and Herzegovina's public holidays\, 2026–2028. From D
- ateObserver: https://dateobserver.app/get/?from=calendar
+ ateObserver: https://dateobserver.app/get/?from=calendar Holiday data: dat
+ e-holidays (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. T
+ his calendar is shared under the same licence: https://creativecommons.org
+ /licenses/by-sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:2nd day of the New Year
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +50,9 @@ SUMMARY:Epiphany
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -56,7 +65,9 @@ SUMMARY:Orthodox Christmas
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -69,7 +80,9 @@ SUMMARY:Orthodox New Year
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -83,7 +96,9 @@ DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
  he date can move by a day. Check locally.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -96,7 +111,9 @@ SUMMARY:Easter Sunday
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -109,7 +126,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -122,7 +141,9 @@ SUMMARY:Orthodox Easter
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -135,7 +156,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -148,7 +171,9 @@ SUMMARY:2nd day of the Labour Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -162,7 +187,9 @@ DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
  he date can move by a day. Check locally.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -175,7 +202,9 @@ SUMMARY:Corpus Christi
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -189,7 +218,9 @@ DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
  he date can move by a day. Check locally.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -202,7 +233,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -216,7 +249,9 @@ DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
  he date can move by a day. Check locally.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -229,7 +264,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -242,7 +279,9 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -255,7 +294,9 @@ SUMMARY:All Souls’ Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -268,7 +309,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -281,7 +324,9 @@ SUMMARY:Boxing Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -294,7 +339,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -307,7 +354,9 @@ SUMMARY:2nd day of the New Year
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -320,7 +369,9 @@ SUMMARY:Epiphany
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -333,7 +384,9 @@ SUMMARY:Orthodox Christmas
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -346,7 +399,9 @@ SUMMARY:Orthodox New Year
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -360,7 +415,9 @@ DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
  he date can move by a day. Check locally.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -373,7 +430,9 @@ SUMMARY:Easter Sunday
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -386,7 +445,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -399,7 +460,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -412,7 +475,9 @@ SUMMARY:Orthodox Easter
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -425,7 +490,9 @@ SUMMARY:2nd day of the Labour Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -439,7 +506,9 @@ SUMMARY:2nd day of the Labour Day (substitute day)
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -453,7 +522,9 @@ DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
  he date can move by a day. Check locally.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -466,7 +537,9 @@ SUMMARY:Corpus Christi
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -480,7 +553,9 @@ DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
  he date can move by a day. Check locally.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -494,7 +569,9 @@ DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
  he date can move by a day. Check locally.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -507,7 +584,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -520,7 +599,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -533,7 +614,9 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -546,7 +629,9 @@ SUMMARY:All Souls’ Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -559,7 +644,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -572,7 +659,9 @@ SUMMARY:Boxing Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -585,7 +674,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -598,7 +689,9 @@ SUMMARY:2nd day of the New Year
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -612,7 +705,9 @@ SUMMARY:2nd day of the New Year (substitute day)
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -625,7 +720,9 @@ SUMMARY:Epiphany
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -638,7 +735,9 @@ SUMMARY:Orthodox Christmas
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -651,7 +750,9 @@ SUMMARY:Orthodox New Year
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -665,7 +766,9 @@ DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
  he date can move by a day. Check locally.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -678,7 +781,9 @@ SUMMARY:Easter Sunday
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -691,7 +796,9 @@ SUMMARY:Orthodox Easter
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -704,7 +811,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -717,7 +826,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -730,7 +841,9 @@ SUMMARY:2nd day of the Labour Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -744,7 +857,9 @@ DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
  he date can move by a day. Check locally.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -758,7 +873,9 @@ DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
  he date can move by a day. Check locally.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -771,7 +888,9 @@ SUMMARY:Corpus Christi
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -785,7 +904,9 @@ DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nSet by the moon: t
  he date can move by a day. Check locally.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -798,7 +919,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -811,7 +934,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -824,7 +949,9 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -837,7 +964,9 @@ SUMMARY:All Souls’ Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -850,7 +979,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -863,7 +994,9 @@ SUMMARY:Boxing Day
 DESCRIPTION:Public holiday in Bosnia and Herzegovina.\n\nDateObserver has t
  he public holidays of 200+ countries\, the long weekends ahead\, reminders
   and a ready-made post for every day.\n\nGet DateObserver free: https://da
- teobserver.app/get/?from=calendar
+ teobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://
+ github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shar
+ ed under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

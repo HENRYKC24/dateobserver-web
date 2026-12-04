@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in U.S. Virgin Islands
 X-WR-CALDESC:U.S. Virgin Islands's public holidays\, 2026–2028. From Date
- Observer: https://dateobserver.app/get/?from=calendar
+ Observer: https://dateobserver.app/get/?from=calendar Holiday data: date-h
+ olidays (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This
+  calendar is shared under the same licence: https://creativecommons.org/li
+ censes/by-sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:Three Kings Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +50,9 @@ SUMMARY:Martin Luther King Jr. Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -56,7 +65,9 @@ SUMMARY:President’s Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -69,7 +80,9 @@ SUMMARY:Transfer Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -82,7 +95,9 @@ SUMMARY:Maundy Thursday
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -95,7 +110,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -108,7 +125,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -121,7 +140,9 @@ SUMMARY:Memorial Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -134,7 +155,9 @@ SUMMARY:Juneteenth
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -147,7 +170,9 @@ SUMMARY:Emancipation Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -160,7 +185,9 @@ SUMMARY:Independence Day (substitute day)
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -173,7 +200,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -186,7 +215,9 @@ SUMMARY:Hurricane Supplication Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -199,7 +230,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -213,7 +246,9 @@ SUMMARY:Virgin Islands–Puerto Rico Friendship Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -226,7 +261,9 @@ SUMMARY:Veterans Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -239,7 +276,9 @@ SUMMARY:Thanksgiving Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -252,7 +291,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -265,7 +306,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -278,7 +321,9 @@ SUMMARY:Three Kings Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -291,7 +336,9 @@ SUMMARY:Martin Luther King Jr. Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -304,7 +351,9 @@ SUMMARY:President’s Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -317,7 +366,9 @@ SUMMARY:Maundy Thursday
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -330,7 +381,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -343,7 +396,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -356,7 +411,9 @@ SUMMARY:Transfer Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -369,7 +426,9 @@ SUMMARY:Memorial Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -382,7 +441,9 @@ SUMMARY:Juneteenth (substitute day)
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -395,7 +456,9 @@ SUMMARY:Juneteenth
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -408,7 +471,9 @@ SUMMARY:Emancipation Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -421,7 +486,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -434,7 +501,9 @@ SUMMARY:Independence Day (substitute day)
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -447,7 +516,9 @@ SUMMARY:Hurricane Supplication Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -460,7 +531,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -474,7 +547,9 @@ SUMMARY:Virgin Islands–Puerto Rico Friendship Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -487,7 +562,9 @@ SUMMARY:Veterans Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -500,7 +577,9 @@ SUMMARY:Thanksgiving Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -513,7 +592,9 @@ SUMMARY:Christmas Day (substitute day)
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -526,7 +607,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -539,7 +622,9 @@ SUMMARY:New Year’s Day (substitute day)
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -552,7 +637,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -565,7 +652,9 @@ SUMMARY:Three Kings Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -578,7 +667,9 @@ SUMMARY:Martin Luther King Jr. Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -591,7 +682,9 @@ SUMMARY:President’s Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -604,7 +697,9 @@ SUMMARY:Transfer Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -617,7 +712,9 @@ SUMMARY:Maundy Thursday
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -630,7 +727,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -643,7 +742,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -656,7 +757,9 @@ SUMMARY:Memorial Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -669,7 +772,9 @@ SUMMARY:Juneteenth
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -682,7 +787,9 @@ SUMMARY:Emancipation Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -695,7 +802,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -708,7 +817,9 @@ SUMMARY:Hurricane Supplication Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -721,7 +832,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -735,7 +848,9 @@ SUMMARY:Virgin Islands–Puerto Rico Friendship Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -748,7 +863,9 @@ SUMMARY:Veterans Day (substitute day)
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -761,7 +878,9 @@ SUMMARY:Veterans Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -774,7 +893,9 @@ SUMMARY:Thanksgiving Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -787,7 +908,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in U.S. Virgin Islands.\n\nDateObserver has the 
  public holidays of 200+ countries\, the long weekends ahead\, reminders an
  d a ready-made post for every day.\n\nGet DateObserver free: https://dateo
- bserver.app/get/?from=calendar
+ bserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://git
+ hub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared 
+ under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

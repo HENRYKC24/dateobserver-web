@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in Kazakhstan
 X-WR-CALDESC:Kazakhstan's public holidays\, 2026–2028. From DateObserver:
-  https://dateobserver.app/get/?from=calendar
+  https://dateobserver.app/get/?from=calendar Holiday data: date-holidays (
+ https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar
+  is shared under the same licence: https://creativecommons.org/licenses/by
+ -sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +50,9 @@ SUMMARY:Orthodox Christmas
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -56,7 +65,9 @@ SUMMARY:International Women’s Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -70,7 +81,9 @@ SUMMARY:International Women’s Day (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -83,7 +96,9 @@ SUMMARY:Constitution Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -96,7 +111,9 @@ SUMMARY:Constitution Day (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -109,7 +126,9 @@ SUMMARY:Nauryz
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -122,7 +141,9 @@ SUMMARY:Nauryz
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -135,7 +156,9 @@ SUMMARY:Nauryz (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -148,7 +171,9 @@ SUMMARY:Nauryz
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -161,7 +186,9 @@ SUMMARY:Nauryz (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -174,7 +201,9 @@ SUMMARY:People’s Unity Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -187,7 +216,9 @@ SUMMARY:Defender of the Fatherland Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -200,7 +231,9 @@ SUMMARY:Victory Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -213,7 +246,9 @@ SUMMARY:Victory Day (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -227,7 +262,9 @@ DESCRIPTION:Public holiday in Kazakhstan.\n\nSet by the moon: the date can
  move by a day. Check locally.\n\nDateObserver has the public holidays of 2
  00+ countries\, the long weekends ahead\, reminders and a ready-made post 
  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
- m=calendar
+ m=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/d
+ ate-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licen
+ ce: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -240,7 +277,9 @@ SUMMARY:Capital City Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -253,7 +292,9 @@ SUMMARY:Republic Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -266,7 +307,9 @@ SUMMARY:Republic Day (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -279,7 +322,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -292,7 +337,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -305,7 +352,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -318,7 +367,9 @@ SUMMARY:New Year’s Day (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -331,7 +382,9 @@ SUMMARY:Orthodox Christmas
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -344,7 +397,9 @@ SUMMARY:International Women’s Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -357,7 +412,9 @@ SUMMARY:Constitution Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -370,7 +427,9 @@ SUMMARY:Nauryz
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -383,7 +442,9 @@ SUMMARY:Nauryz
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -396,7 +457,9 @@ SUMMARY:Nauryz (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -409,7 +472,9 @@ SUMMARY:Nauryz
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -422,7 +487,9 @@ SUMMARY:People’s Unity Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -435,7 +502,9 @@ SUMMARY:People’s Unity Day (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -448,7 +517,9 @@ SUMMARY:Defender of the Fatherland Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -461,7 +532,9 @@ SUMMARY:Victory Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -474,7 +547,9 @@ SUMMARY:Victory Day (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -488,7 +563,9 @@ DESCRIPTION:Public holiday in Kazakhstan.\n\nSet by the moon: the date can
  move by a day. Check locally.\n\nDateObserver has the public holidays of 2
  00+ countries\, the long weekends ahead\, reminders and a ready-made post 
  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
- m=calendar
+ m=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/d
+ ate-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licen
+ ce: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -501,7 +578,9 @@ SUMMARY:Capital City Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -514,7 +593,9 @@ SUMMARY:Republic Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -527,7 +608,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -540,7 +623,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -553,7 +638,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -566,7 +653,9 @@ SUMMARY:New Year’s Day (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -579,7 +668,9 @@ SUMMARY:New Year’s Day (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -592,7 +683,9 @@ SUMMARY:Orthodox Christmas
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -605,7 +698,9 @@ SUMMARY:International Women’s Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -618,7 +713,9 @@ SUMMARY:Constitution Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -631,7 +728,9 @@ SUMMARY:Nauryz
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -644,7 +743,9 @@ SUMMARY:Nauryz
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -657,7 +758,9 @@ SUMMARY:Nauryz
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -670,7 +773,9 @@ SUMMARY:People’s Unity Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -684,7 +789,9 @@ DESCRIPTION:Public holiday in Kazakhstan.\n\nSet by the moon: the date can
  move by a day. Check locally.\n\nDateObserver has the public holidays of 2
  00+ countries\, the long weekends ahead\, reminders and a ready-made post 
  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fro
- m=calendar
+ m=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/d
+ ate-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licen
+ ce: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -697,7 +804,9 @@ SUMMARY:Defender of the Fatherland Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -711,7 +820,9 @@ SUMMARY:Defender of the Fatherland Day (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -724,7 +835,9 @@ SUMMARY:Victory Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -737,7 +850,9 @@ SUMMARY:Capital City Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -750,7 +865,9 @@ SUMMARY:Republic Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -763,7 +880,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -776,7 +895,9 @@ SUMMARY:Independence Day (substitute day)
 DESCRIPTION:Public holiday in Kazakhstan.\n\nDateObserver has the public ho
  lidays of 200+ countries\, the long weekends ahead\, reminders and a ready
  -made post for every day.\n\nGet DateObserver free: https://dateobserver.a
- pp/get/?from=calendar
+ pp/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/c
+ ommenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the
+  same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

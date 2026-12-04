@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in the United Arab Emirates
 X-WR-CALDESC:United Arab Emirates's public holidays\, 2026–2028. From Dat
- eObserver: https://dateobserver.app/get/?from=calendar
+ eObserver: https://dateobserver.app/get/?from=calendar Holiday data: date-
+ holidays (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. Thi
+ s calendar is shared under the same licence: https://creativecommons.org/l
+ icenses/by-sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,10 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in the United Arab Emirates.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -31,7 +37,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -45,7 +53,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -59,7 +69,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -73,7 +85,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -87,7 +101,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -101,7 +117,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -114,7 +132,10 @@ SUMMARY:National Day
 DESCRIPTION:Public holiday in the United Arab Emirates.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -127,7 +148,10 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in the United Arab Emirates.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -141,7 +165,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -155,7 +181,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -169,7 +197,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -183,7 +213,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -197,7 +229,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -211,7 +245,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -224,7 +260,10 @@ SUMMARY:National Day
 DESCRIPTION:Public holiday in the United Arab Emirates.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -238,7 +277,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -251,7 +292,10 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in the United Arab Emirates.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -265,7 +309,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -279,7 +325,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -293,7 +341,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -307,7 +357,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -321,7 +373,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -334,7 +388,10 @@ SUMMARY:National Day
 DESCRIPTION:Public holiday in the United Arab Emirates.\n\nDateObserver has
   the public holidays of 200+ countries\, the long weekends ahead\, reminde
  rs and a ready-made post for every day.\n\nGet DateObserver free: https://
- dateobserver.app/get/?from=calendar
+ dateobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https:
+ //github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is sh
+ ared under the same licence: https://creativecommons.org/licenses/by-sa/4.
+ 0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -348,7 +405,9 @@ DESCRIPTION:Public holiday in the United Arab Emirates.\n\nSet by the moon:
   the date can move by a day. Check locally.\n\nDateObserver has the public
   holidays of 200+ countries\, the long weekends ahead\, reminders and a re
  ady-made post for every day.\n\nGet DateObserver free: https://dateobserve
- r.app/get/?from=calendar
+ r.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.co
+ m/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under 
+ the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

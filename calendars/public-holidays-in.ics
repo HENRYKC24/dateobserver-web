@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in India
 X-WR-CALDESC:India's public holidays\, 2026–2028. From DateObserver: http
- s://dateobserver.app/get/?from=calendar
+ s://dateobserver.app/get/?from=calendar Holiday data: date-holidays (https
+ ://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is s
+ hared under the same licence: https://creativecommons.org/licenses/by-sa/4
+ .0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:Republic Day
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +50,9 @@ SUMMARY:Ambedkar Jayanti
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -56,7 +65,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -69,7 +80,9 @@ SUMMARY:Gandhi Jayanti
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -82,7 +95,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -95,7 +110,9 @@ SUMMARY:Republic Day
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -108,7 +125,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -121,7 +140,9 @@ SUMMARY:Ambedkar Jayanti
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -134,7 +155,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -147,7 +170,9 @@ SUMMARY:Gandhi Jayanti
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -160,7 +185,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -173,7 +200,9 @@ SUMMARY:Republic Day
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -186,7 +215,9 @@ SUMMARY:Ambedkar Jayanti
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -199,7 +230,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -212,7 +245,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -225,7 +260,9 @@ SUMMARY:Gandhi Jayanti
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -238,7 +275,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in India.\n\nDateObserver has the public holiday
  s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
   post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
- t/?from=calendar
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

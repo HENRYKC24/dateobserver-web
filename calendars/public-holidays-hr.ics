@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in Croatia
 X-WR-CALDESC:Croatia's public holidays\, 2026–2028. From DateObserver: ht
- tps://dateobserver.app/get/?from=calendar
+ tps://dateobserver.app/get/?from=calendar Holiday data: date-holidays (htt
+ ps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is
+  shared under the same licence: https://creativecommons.org/licenses/by-sa
+ /4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:Epiphany
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +50,9 @@ SUMMARY:Easter Sunday
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -56,7 +65,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -69,7 +80,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -82,7 +95,9 @@ SUMMARY:National Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -95,7 +110,9 @@ SUMMARY:Corpus Christi
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -108,7 +125,9 @@ SUMMARY:Anti-Fascist Struggle Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -123,7 +142,9 @@ SUMMARY:Victory and Homeland Thanksgiving Day and the Day of Croatian defen
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -136,7 +157,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -149,7 +172,9 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -162,7 +187,9 @@ SUMMARY:Remembrance Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -175,7 +202,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -188,7 +217,9 @@ SUMMARY:Boxing Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -201,7 +232,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -214,7 +247,9 @@ SUMMARY:Epiphany
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -227,7 +262,9 @@ SUMMARY:Easter Sunday
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -240,7 +277,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -253,7 +292,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -266,7 +307,9 @@ SUMMARY:Corpus Christi
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -279,7 +322,9 @@ SUMMARY:National Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -292,7 +337,9 @@ SUMMARY:Anti-Fascist Struggle Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -307,7 +354,9 @@ SUMMARY:Victory and Homeland Thanksgiving Day and the Day of Croatian defen
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -320,7 +369,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -333,7 +384,9 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -346,7 +399,9 @@ SUMMARY:Remembrance Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -359,7 +414,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -372,7 +429,9 @@ SUMMARY:Boxing Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -385,7 +444,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -398,7 +459,9 @@ SUMMARY:Epiphany
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -411,7 +474,9 @@ SUMMARY:Easter Sunday
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -424,7 +489,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -437,7 +504,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -450,7 +519,9 @@ SUMMARY:National Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -463,7 +534,9 @@ SUMMARY:Corpus Christi
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -476,7 +549,9 @@ SUMMARY:Anti-Fascist Struggle Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -491,7 +566,9 @@ SUMMARY:Victory and Homeland Thanksgiving Day and the Day of Croatian defen
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -504,7 +581,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -517,7 +596,9 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -530,7 +611,9 @@ SUMMARY:Remembrance Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -543,7 +626,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -556,7 +641,9 @@ SUMMARY:Boxing Day
 DESCRIPTION:Public holiday in Croatia.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in the Czech Republic
 X-WR-CALDESC:Czech Republic's public holidays\, 2026–2028. From DateObser
- ver: https://dateobserver.app/get/?from=calendar
+ ver: https://dateobserver.app/get/?from=calendar Holiday data: date-holida
+ ys (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This cale
+ ndar is shared under the same licence: https://creativecommons.org/license
+ s/by-sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +50,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -56,7 +65,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -69,7 +80,9 @@ SUMMARY:Liberation Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -82,7 +95,9 @@ SUMMARY:Saints Cyril and Methodius Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -95,7 +110,9 @@ SUMMARY:Jan Hus Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -108,7 +125,9 @@ SUMMARY:St. Wenceslas Day (Czech Statehood Day)
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -121,7 +140,9 @@ SUMMARY:Independent Czechoslovak State Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -135,7 +156,9 @@ SUMMARY:Struggle for Freedom and Democracy Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -148,7 +171,9 @@ SUMMARY:Christmas Eve
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -161,7 +186,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -174,7 +201,9 @@ SUMMARY:Boxing Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -187,7 +216,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -200,7 +231,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -213,7 +246,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -226,7 +261,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -239,7 +276,9 @@ SUMMARY:Liberation Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -252,7 +291,9 @@ SUMMARY:Saints Cyril and Methodius Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -265,7 +306,9 @@ SUMMARY:Jan Hus Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -278,7 +321,9 @@ SUMMARY:St. Wenceslas Day (Czech Statehood Day)
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -291,7 +336,9 @@ SUMMARY:Independent Czechoslovak State Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -305,7 +352,9 @@ SUMMARY:Struggle for Freedom and Democracy Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -318,7 +367,9 @@ SUMMARY:Christmas Eve
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -331,7 +382,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -344,7 +397,9 @@ SUMMARY:Boxing Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -357,7 +412,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -370,7 +427,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -383,7 +442,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -396,7 +457,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -409,7 +472,9 @@ SUMMARY:Liberation Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -422,7 +487,9 @@ SUMMARY:Saints Cyril and Methodius Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -435,7 +502,9 @@ SUMMARY:Jan Hus Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -448,7 +517,9 @@ SUMMARY:St. Wenceslas Day (Czech Statehood Day)
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -461,7 +532,9 @@ SUMMARY:Independent Czechoslovak State Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -475,7 +548,9 @@ SUMMARY:Struggle for Freedom and Democracy Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -488,7 +563,9 @@ SUMMARY:Christmas Eve
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -501,7 +578,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -514,7 +593,9 @@ SUMMARY:Boxing Day
 DESCRIPTION:Public holiday in the Czech Republic.\n\nDateObserver has the p
  ublic holidays of 200+ countries\, the long weekends ahead\, reminders and
   a ready-made post for every day.\n\nGet DateObserver free: https://dateob
- server.app/get/?from=calendar
+ server.app/get/?from=calendar\n\nHoliday data: date-holidays (https://gith
+ ub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared u
+ nder the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

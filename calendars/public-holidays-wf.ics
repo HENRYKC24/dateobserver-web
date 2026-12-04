@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in Wallis and Futuna
 X-WR-CALDESC:Wallis and Futuna's public holidays\, 2026–2028. From DateOb
- server: https://dateobserver.app/get/?from=calendar
+ server: https://dateobserver.app/get/?from=calendar Holiday data: date-hol
+ idays (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This c
+ alendar is shared under the same licence: https://creativecommons.org/lice
+ nses/by-sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +50,9 @@ SUMMARY:Saint Pierre Chanel Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -56,7 +65,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -69,7 +80,9 @@ SUMMARY:Victory Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -82,7 +95,9 @@ SUMMARY:Ascension Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -95,7 +110,9 @@ SUMMARY:Whit Monday
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -108,7 +125,9 @@ SUMMARY:Saints Peter and Paul Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -121,7 +140,9 @@ SUMMARY:Bastille Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -134,7 +155,9 @@ SUMMARY:Territory Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -147,7 +170,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -160,7 +185,9 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -173,7 +200,9 @@ SUMMARY:Armistice Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -186,7 +215,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -199,7 +230,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -212,7 +245,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -225,7 +260,9 @@ SUMMARY:Saint Pierre Chanel Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -238,7 +275,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -251,7 +290,9 @@ SUMMARY:Ascension Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -264,7 +305,9 @@ SUMMARY:Victory Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -277,7 +320,9 @@ SUMMARY:Whit Monday
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -290,7 +335,9 @@ SUMMARY:Saints Peter and Paul Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -303,7 +350,9 @@ SUMMARY:Bastille Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -316,7 +365,9 @@ SUMMARY:Territory Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -329,7 +380,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -342,7 +395,9 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -355,7 +410,9 @@ SUMMARY:Armistice Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -368,7 +425,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -381,7 +440,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -394,7 +455,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -407,7 +470,9 @@ SUMMARY:Saint Pierre Chanel Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -420,7 +485,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -433,7 +500,9 @@ SUMMARY:Victory Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -446,7 +515,9 @@ SUMMARY:Ascension Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -459,7 +530,9 @@ SUMMARY:Whit Monday
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -472,7 +545,9 @@ SUMMARY:Saints Peter and Paul Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -485,7 +560,9 @@ SUMMARY:Bastille Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -498,7 +575,9 @@ SUMMARY:Territory Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -511,7 +590,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -524,7 +605,9 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -537,7 +620,9 @@ SUMMARY:Armistice Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -550,7 +635,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Wallis and Futuna.\n\nDateObserver has the pu
  blic holidays of 200+ countries\, the long weekends ahead\, reminders and 
  a ready-made post for every day.\n\nGet DateObserver free: https://dateobs
- erver.app/get/?from=calendar
+ erver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://githu
+ b.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared un
+ der the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

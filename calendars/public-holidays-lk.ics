@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in Sri Lanka
 X-WR-CALDESC:Sri Lanka's public holidays\, 2026–2028. From DateObserver: 
- https://dateobserver.app/get/?from=calendar
+ https://dateobserver.app/get/?from=calendar Holiday data: date-holidays (h
+ ttps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar 
+ is shared under the same licence: https://creativecommons.org/licenses/by-
+ sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:Duruthu Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +50,9 @@ SUMMARY:Tamil Thai Pongal Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -56,7 +65,9 @@ SUMMARY:Navam Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -69,7 +80,9 @@ SUMMARY:National Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -82,7 +95,9 @@ SUMMARY:Mahasivarathri Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -95,7 +110,9 @@ SUMMARY:Madin Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -108,7 +125,9 @@ SUMMARY:Id-Ul-Fitr (Ramazan Festival Day)
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -121,7 +140,9 @@ SUMMARY:Bak Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -134,7 +155,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -147,7 +170,9 @@ SUMMARY:Day before Sinhala and Tamil New Year
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -160,7 +185,9 @@ SUMMARY:Sinhala and Tamil New Year
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -174,7 +201,9 @@ SUMMARY:Labour Day and Vesak Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -188,7 +217,9 @@ SUMMARY:Day following Vesak Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -201,7 +232,9 @@ SUMMARY:Id-Ul-Alha (Hadji Festival Day)
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -214,7 +247,9 @@ SUMMARY:Adhi Poson Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -227,7 +262,9 @@ SUMMARY:Poson Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -240,7 +277,9 @@ SUMMARY:Esala Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -253,7 +292,9 @@ SUMMARY:Milad-Un-Nabi (Holy Prophet’s Birthday)
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -266,7 +307,9 @@ SUMMARY:Nikini Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -279,7 +322,9 @@ SUMMARY:Binara Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -292,7 +337,9 @@ SUMMARY:Vap Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -305,7 +352,9 @@ SUMMARY:Deepavali Festival Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -318,7 +367,9 @@ SUMMARY:Il Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -331,7 +382,9 @@ SUMMARY:Unduvap Full Moon Poya Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -344,7 +397,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -357,7 +412,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -370,7 +427,9 @@ SUMMARY:Tamil Thai Pongal Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -383,7 +442,9 @@ SUMMARY:National Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -397,7 +458,9 @@ DESCRIPTION:Public holiday in Sri Lanka.\n\nSet by the moon: the date can m
  ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
  0+ countries\, the long weekends ahead\, reminders and a ready-made post f
  or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
- =calendar
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -410,7 +473,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -423,7 +488,9 @@ SUMMARY:Day before Sinhala and Tamil New Year
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -436,7 +503,9 @@ SUMMARY:Sinhala and Tamil New Year
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -449,7 +518,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -463,7 +534,9 @@ DESCRIPTION:Public holiday in Sri Lanka.\n\nSet by the moon: the date can m
  ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
  0+ countries\, the long weekends ahead\, reminders and a ready-made post f
  or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
- =calendar
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -477,7 +550,9 @@ DESCRIPTION:Public holiday in Sri Lanka.\n\nSet by the moon: the date can m
  ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
  0+ countries\, the long weekends ahead\, reminders and a ready-made post f
  or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
- =calendar
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -490,7 +565,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -503,7 +580,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -516,7 +595,9 @@ SUMMARY:Tamil Thai Pongal Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -529,7 +610,9 @@ SUMMARY:National Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -543,7 +626,9 @@ DESCRIPTION:Public holiday in Sri Lanka.\n\nSet by the moon: the date can m
  ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
  0+ countries\, the long weekends ahead\, reminders and a ready-made post f
  or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
- =calendar
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -556,7 +641,9 @@ SUMMARY:Day before Sinhala and Tamil New Year
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -569,7 +656,9 @@ SUMMARY:Sinhala and Tamil New Year
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -582,7 +671,9 @@ SUMMARY:Good Friday
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -595,7 +686,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -609,7 +702,9 @@ DESCRIPTION:Public holiday in Sri Lanka.\n\nSet by the moon: the date can m
  ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
  0+ countries\, the long weekends ahead\, reminders and a ready-made post f
  or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
- =calendar
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -623,7 +718,9 @@ DESCRIPTION:Public holiday in Sri Lanka.\n\nSet by the moon: the date can m
  ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
  0+ countries\, the long weekends ahead\, reminders and a ready-made post f
  or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
- =calendar
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -636,7 +733,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Sri Lanka.\n\nDateObserver has the public hol
  idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
  made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
- p/get/?from=calendar
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

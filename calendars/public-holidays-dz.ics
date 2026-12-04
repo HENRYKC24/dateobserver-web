@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in Algeria
 X-WR-CALDESC:Algeria's public holidays\, 2026–2028. From DateObserver: ht
- tps://dateobserver.app/get/?from=calendar
+ tps://dateobserver.app/get/?from=calendar Holiday data: date-holidays (htt
+ ps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is
+  shared under the same licence: https://creativecommons.org/licenses/by-sa
+ /4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:Amazigh New Year
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -44,7 +51,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -57,7 +66,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -71,7 +82,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -85,7 +98,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -99,7 +114,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -112,7 +129,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -126,7 +145,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -139,7 +160,9 @@ SUMMARY:Revolution Day
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -152,7 +175,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -165,7 +190,9 @@ SUMMARY:Amazigh New Year
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -179,7 +206,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -192,7 +221,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -206,7 +237,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -220,7 +253,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -234,7 +269,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -247,7 +284,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -261,7 +300,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -274,7 +315,9 @@ SUMMARY:Revolution Day
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -287,7 +330,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -300,7 +345,9 @@ SUMMARY:Amazigh New Year
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -314,7 +361,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -327,7 +376,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -341,7 +392,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -355,7 +408,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -369,7 +424,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -382,7 +439,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -396,7 +455,9 @@ DESCRIPTION:Public holiday in Algeria.\n\nSet by the moon: the date can mov
  e by a day. Check locally.\n\nDateObserver has the public holidays of 200+
   countries\, the long weekends ahead\, reminders and a ready-made post for
   every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=c
- alendar
+ alendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date
+ -holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence:
+  https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -409,7 +470,9 @@ SUMMARY:Revolution Day
 DESCRIPTION:Public holiday in Algeria.\n\nDateObserver has the public holid
  ays of 200+ countries\, the long weekends ahead\, reminders and a ready-ma
  de post for every day.\n\nGet DateObserver free: https://dateobserver.app/
- get/?from=calendar
+ get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comm
+ enthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sa
+ me licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

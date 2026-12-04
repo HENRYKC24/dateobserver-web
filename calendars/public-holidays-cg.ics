@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in Republic of the Congo
 X-WR-CALDESC:Republic of the Congo's public holidays\, 2026–2028. From Da
- teObserver: https://dateobserver.app/get/?from=calendar
+ teObserver: https://dateobserver.app/get/?from=calendar Holiday data: date
+ -holidays (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. Th
+ is calendar is shared under the same licence: https://creativecommons.org/
+ licenses/by-sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +50,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -56,7 +65,9 @@ SUMMARY:Ascension Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -69,7 +80,9 @@ SUMMARY:Pentecost
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -82,7 +95,9 @@ SUMMARY:Whit Monday
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -96,7 +111,9 @@ SUMMARY:Fête de la commémoration de la conférence nationale souveraine
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -109,7 +126,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -122,7 +141,9 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -135,7 +156,9 @@ SUMMARY:Journée nationale de la République
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -148,7 +171,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -161,7 +186,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -174,7 +201,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -187,7 +216,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -200,7 +231,9 @@ SUMMARY:Ascension Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -213,7 +246,9 @@ SUMMARY:Pentecost
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -226,7 +261,9 @@ SUMMARY:Whit Monday
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -240,7 +277,9 @@ SUMMARY:Fête de la commémoration de la conférence nationale souveraine
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -253,7 +292,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -266,7 +307,9 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -279,7 +322,9 @@ SUMMARY:Journée nationale de la République
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -292,7 +337,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -305,7 +352,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -318,7 +367,9 @@ SUMMARY:Easter Monday
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -331,7 +382,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -344,7 +397,9 @@ SUMMARY:Ascension Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -357,7 +412,9 @@ SUMMARY:Pentecost
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -370,7 +427,9 @@ SUMMARY:Whit Monday
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -384,7 +443,9 @@ SUMMARY:Fête de la commémoration de la conférence nationale souveraine
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -397,7 +458,9 @@ SUMMARY:Assumption
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -410,7 +473,9 @@ SUMMARY:All Saints’ Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -423,7 +488,9 @@ SUMMARY:Journée nationale de la République
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -436,7 +503,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Republic of the Congo.\n\nDateObserver has th
  e public holidays of 200+ countries\, the long weekends ahead\, reminders 
  and a ready-made post for every day.\n\nGet DateObserver free: https://dat
- eobserver.app/get/?from=calendar
+ eobserver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://g
+ ithub.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is share
+ d under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -5,7 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Public holidays in Puerto Rico
 X-WR-CALDESC:Puerto Rico's public holidays\, 2026–2028. From DateObserver
- : https://dateobserver.app/get/?from=calendar
+ : https://dateobserver.app/get/?from=calendar Holiday data: date-holidays 
+ (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calenda
+ r is shared under the same licence: https://creativecommons.org/licenses/b
+ y-sa/4.0/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +20,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -30,7 +35,9 @@ SUMMARY:Epiphany
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -43,7 +50,9 @@ SUMMARY:Birthday of Eugenio María de Hostos
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -56,7 +65,9 @@ SUMMARY:Martin Luther King Jr. Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -69,7 +80,9 @@ SUMMARY:Washington’s Birthday
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -82,7 +95,9 @@ SUMMARY:Birthday of Luis Muñoz Marín
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -95,7 +110,9 @@ SUMMARY:American Citizenship Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -108,7 +125,9 @@ SUMMARY:Emancipation Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -121,7 +140,9 @@ SUMMARY:Birthday of José de Diego
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -134,7 +155,9 @@ SUMMARY:Memorial Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -147,7 +170,9 @@ SUMMARY:Juneteenth
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -160,7 +185,9 @@ SUMMARY:Independence Day (substitute day)
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -173,7 +200,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -186,7 +215,9 @@ SUMMARY:Birthday of Don Luis Muñoz Rivera
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -199,7 +230,9 @@ SUMMARY:Puerto Rico Constitution Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -212,7 +245,9 @@ SUMMARY:Birthday of Dr. José Celso Barbosa
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -225,7 +260,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -238,7 +275,9 @@ SUMMARY:Columbus Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -251,7 +290,9 @@ SUMMARY:Veterans Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -264,7 +305,9 @@ SUMMARY:Discovery of Puerto Rico
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -277,7 +320,9 @@ SUMMARY:Thanksgiving Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -290,7 +335,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -303,7 +350,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -316,7 +365,9 @@ SUMMARY:Epiphany
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -329,7 +380,9 @@ SUMMARY:Birthday of Eugenio María de Hostos
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -342,7 +395,9 @@ SUMMARY:Martin Luther King Jr. Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -355,7 +410,9 @@ SUMMARY:Washington’s Birthday
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -368,7 +425,9 @@ SUMMARY:Birthday of Luis Muñoz Marín
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -381,7 +440,9 @@ SUMMARY:American Citizenship Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -394,7 +455,9 @@ SUMMARY:Emancipation Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -407,7 +470,9 @@ SUMMARY:Birthday of José de Diego
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -420,7 +485,9 @@ SUMMARY:Memorial Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -433,7 +500,9 @@ SUMMARY:Juneteenth (substitute day)
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -446,7 +515,9 @@ SUMMARY:Juneteenth
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -459,7 +530,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -472,7 +545,9 @@ SUMMARY:Independence Day (substitute day)
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -485,7 +560,9 @@ SUMMARY:Birthday of Don Luis Muñoz Rivera
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -498,7 +575,9 @@ SUMMARY:Puerto Rico Constitution Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -511,7 +590,9 @@ SUMMARY:Birthday of Dr. José Celso Barbosa
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -524,7 +605,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -537,7 +620,9 @@ SUMMARY:Columbus Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -550,7 +635,9 @@ SUMMARY:Veterans Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -563,7 +650,9 @@ SUMMARY:Discovery of Puerto Rico
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -576,7 +665,9 @@ SUMMARY:Thanksgiving Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -589,7 +680,9 @@ SUMMARY:Christmas Day (substitute day)
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -602,7 +695,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -615,7 +710,9 @@ SUMMARY:New Year’s Day (substitute day)
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -628,7 +725,9 @@ SUMMARY:New Year’s Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -641,7 +740,9 @@ SUMMARY:Epiphany
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -654,7 +755,9 @@ SUMMARY:Birthday of Eugenio María de Hostos
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -667,7 +770,9 @@ SUMMARY:Martin Luther King Jr. Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -680,7 +785,9 @@ SUMMARY:Birthday of Luis Muñoz Marín
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -693,7 +800,9 @@ SUMMARY:Washington’s Birthday
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -706,7 +815,9 @@ SUMMARY:American Citizenship Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -719,7 +830,9 @@ SUMMARY:Emancipation Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -732,7 +845,9 @@ SUMMARY:Birthday of José de Diego
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -745,7 +860,9 @@ SUMMARY:Memorial Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -758,7 +875,9 @@ SUMMARY:Juneteenth
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -771,7 +890,9 @@ SUMMARY:Independence Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -784,7 +905,9 @@ SUMMARY:Birthday of Don Luis Muñoz Rivera
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -797,7 +920,9 @@ SUMMARY:Puerto Rico Constitution Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -810,7 +935,9 @@ SUMMARY:Birthday of Dr. José Celso Barbosa
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -823,7 +950,9 @@ SUMMARY:Labour Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -836,7 +965,9 @@ SUMMARY:Columbus Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -849,7 +980,9 @@ SUMMARY:Veterans Day (substitute day)
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -862,7 +995,9 @@ SUMMARY:Veterans Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -875,7 +1010,9 @@ SUMMARY:Discovery of Puerto Rico
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -888,7 +1025,9 @@ SUMMARY:Thanksgiving Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -901,7 +1040,9 @@ SUMMARY:Christmas Day
 DESCRIPTION:Public holiday in Puerto Rico.\n\nDateObserver has the public h
  olidays of 200+ countries\, the long weekends ahead\, reminders and a read
  y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
- app/get/?from=calendar
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
 URL:https://dateobserver.app/get/?from=calendar
 TRANSP:TRANSPARENT
 END:VEVENT
