@@ -1,0 +1,605 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in the Philippines
+X-WR-CALDESC:Philippines's public holidays\, 2026–2028. From DateObserver
+ : https://dateobserver.app/get/?from=calendar Holiday data: date-holidays 
+ (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calenda
+ r is shared under the same licence: https://creativecommons.org/licenses/b
+ y-sa/4.0/
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ph-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in the Philippines.\n\nSet by the moon: the date
+  can move by a day. Check locally.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2026-04-02-maundy-thursday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2026-04-05-easter-sunday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2026-04-09-day-of-valor@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:Day of Valor
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in the Philippines.\n\nSet by the moon: the date
+  can move by a day. Check locally.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2026-06-12-independence-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2026-08-31-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:National Heroes’ Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2026-11-30-bonifacio-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Bonifacio Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2026-12-30-rizal-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Rizal Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in the Philippines.\n\nSet by the moon: the date
+  can move by a day. Check locally.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-03-25-maundy-thursday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-03-28-easter-sunday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-04-09-day-of-valor@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Day of Valor
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in the Philippines.\n\nSet by the moon: the date
+  can move by a day. Check locally.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-06-12-independence-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-08-30-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:National Heroes’ Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-11-30-bonifacio-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Bonifacio Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2027-12-30-rizal-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Rizal Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in the Philippines.\n\nSet by the moon: the date
+  can move by a day. Check locally.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-04-09-day-of-valor@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280410
+SUMMARY:Day of Valor
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-04-13-maundy-thursday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280414
+SUMMARY:Maundy Thursday
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-04-16-easter-sunday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Easter Sunday
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in the Philippines.\n\nSet by the moon: the date
+  can move by a day. Check locally.\n\nDateObserver has the public holidays
+  of 200+ countries\, the long weekends ahead\, reminders and a ready-made 
+ post for every day.\n\nGet DateObserver free: https://dateobserver.app/get
+ /?from=calendar\n\nHoliday data: date-holidays (https://github.com/comment
+ hol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same 
+ licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-06-12-independence-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280612
+DTEND;VALUE=DATE:20280613
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-08-28-national-heroes-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280828
+DTEND;VALUE=DATE:20280829
+SUMMARY:National Heroes’ Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-11-30-bonifacio-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281130
+DTEND;VALUE=DATE:20281201
+SUMMARY:Bonifacio Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ph-2028-12-30-rizal-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281230
+DTEND;VALUE=DATE:20281231
+SUMMARY:Rizal Day
+DESCRIPTION:Public holiday in the Philippines.\n\nDateObserver has the publ
+ ic holidays of 200+ countries\, the long weekends ahead\, reminders and a 
+ ready-made post for every day.\n\nGet DateObserver free: https://dateobser
+ ver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.
+ com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared unde
+ r the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

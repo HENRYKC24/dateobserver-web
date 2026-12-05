@@ -1,0 +1,518 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Christmas Island
+X-WR-CALDESC:Christmas Island's public holidays\, 2026–2028. From DateObs
+ erver: https://dateobserver.app/get/?from=calendar Holiday data: date-holi
+ days (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This ca
+ lendar is shared under the same licence: https://creativecommons.org/licen
+ ses/by-sa/4.0/
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cx-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2026-01-26-australia-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+SUMMARY:Australia Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2026-02-17-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260219
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Christmas Island.\n\nSet by the moon: the dat
+ e can move by a day. Check locally.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2026-03-20-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Christmas Island.\n\nSet by the moon: the dat
+ e can move by a day. Check locally.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2026-03-23-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2026-04-25-anzac-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+SUMMARY:Anzac Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Christmas Island.\n\nSet by the moon: the dat
+ e can move by a day. Check locally.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2026-10-06-territory-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Territory Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2026-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2027-01-26-australia-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Australia Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2027-02-06-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Christmas Island.\n\nSet by the moon: the dat
+ e can move by a day. Check locally.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Christmas Island.\n\nSet by the moon: the dat
+ e can move by a day. Check locally.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2027-03-22-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2027-04-25-anzac-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Anzac Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Christmas Island.\n\nSet by the moon: the dat
+ e can move by a day. Check locally.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2027-10-06-territory-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Territory Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2027-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2028-01-26-australia-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Australia Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2028-01-26-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280128
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Christmas Island.\n\nSet by the moon: the dat
+ e can move by a day. Check locally.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Christmas Island.\n\nSet by the moon: the dat
+ e can move by a day. Check locally.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2028-03-27-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280327
+DTEND;VALUE=DATE:20280328
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2028-04-25-anzac-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280425
+DTEND;VALUE=DATE:20280426
+SUMMARY:Anzac Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Christmas Island.\n\nSet by the moon: the dat
+ e can move by a day. Check locally.\n\nDateObserver has the public holiday
+ s of 200+ countries\, the long weekends ahead\, reminders and a ready-made
+  post for every day.\n\nGet DateObserver free: https://dateobserver.app/ge
+ t/?from=calendar\n\nHoliday data: date-holidays (https://github.com/commen
+ thol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same
+  licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2028-10-06-territory-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281006
+DTEND;VALUE=DATE:20281007
+SUMMARY:Territory Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-2028-12-26-boxing-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
+DESCRIPTION:Public holiday in Christmas Island.\n\nDateObserver has the pub
+ lic holidays of 200+ countries\, the long weekends ahead\, reminders and a
+  ready-made post for every day.\n\nGet DateObserver free: https://dateobse
+ rver.app/get/?from=calendar\n\nHoliday data: date-holidays (https://github
+ .com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared und
+ er the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

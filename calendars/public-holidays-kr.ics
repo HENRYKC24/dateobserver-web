@@ -1,0 +1,748 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in South Korea
+X-WR-CALDESC:South Korea's public holidays\, 2026–2028. From DateObserver
+ : https://dateobserver.app/get/?from=calendar Holiday data: date-holidays 
+ (https://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calenda
+ r is shared under the same licence: https://creativecommons.org/licenses/b
+ y-sa/4.0/
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kr-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-02-16-korean-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260219
+SUMMARY:Korean New Year
+DESCRIPTION:Public holiday in South Korea.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/
+ date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same lice
+ nce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-03-01-independence-movement-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:Independence Movement Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-03-02-independence-movement-day-substitute-day@henrykc24.github
+ .io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Independence Movement Day (substitute day)
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-05-05-children-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:Children’s Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-05-24-buddha-s-birthday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:Buddha’s Birthday
+DESCRIPTION:Public holiday in South Korea.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/
+ date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same lice
+ nce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-05-25-buddha-s-birthday-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:Buddha’s Birthday (substitute day)
+DESCRIPTION:Public holiday in South Korea.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/
+ date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same lice
+ nce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-06-06-memorial-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260607
+SUMMARY:Memorial Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-07-17-constitution-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-08-15-liberation-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-08-17-liberation-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:Liberation Day (substitute day)
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-09-24-korean-thanksgiving@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260927
+SUMMARY:Korean Thanksgiving
+DESCRIPTION:Public holiday in South Korea.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/
+ date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same lice
+ nce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-10-03-national-foundation-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:National Foundation Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-10-05-national-foundation-day-substitute-day@henrykc24.github.i
+ o
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:National Foundation Day (substitute day)
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-10-09-hangul-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Hangul Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-02-06-korean-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270209
+SUMMARY:Korean New Year
+DESCRIPTION:Public holiday in South Korea.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/
+ date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same lice
+ nce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-02-09-korean-new-year-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Korean New Year (substitute day)
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-03-01-independence-movement-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Independence Movement Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-05-05-children-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Children’s Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-05-13-buddha-s-birthday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Buddha’s Birthday
+DESCRIPTION:Public holiday in South Korea.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/
+ date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same lice
+ nce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-06-06-memorial-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Memorial Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-07-17-constitution-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-07-19-constitution-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Constitution Day (substitute day)
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-08-15-liberation-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-08-16-liberation-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Liberation Day (substitute day)
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-09-14-korean-thanksgiving@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:Korean Thanksgiving
+DESCRIPTION:Public holiday in South Korea.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/
+ date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same lice
+ nce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-10-03-national-foundation-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:National Foundation Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-10-04-national-foundation-day-substitute-day@henrykc24.github.i
+ o
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:National Foundation Day (substitute day)
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-10-09-hangul-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Hangul Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-10-11-hangul-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Hangul Day (substitute day)
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2027-12-27-christmas-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Christmas Day (substitute day)
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-01-26-korean-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280129
+SUMMARY:Korean New Year
+DESCRIPTION:Public holiday in South Korea.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/
+ date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same lice
+ nce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-03-01-independence-movement-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:Independence Movement Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-05-02-buddha-s-birthday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280502
+DTEND;VALUE=DATE:20280503
+SUMMARY:Buddha’s Birthday
+DESCRIPTION:Public holiday in South Korea.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/
+ date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same lice
+ nce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-05-05-children-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Children’s Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-06-06-memorial-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280606
+DTEND;VALUE=DATE:20280607
+SUMMARY:Memorial Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-07-17-constitution-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280717
+DTEND;VALUE=DATE:20280718
+SUMMARY:Constitution Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-08-15-liberation-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:Liberation Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-10-02-korean-thanksgiving@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281002
+DTEND;VALUE=DATE:20281005
+SUMMARY:Korean Thanksgiving
+DESCRIPTION:Public holiday in South Korea.\n\nSet by the moon: the date can
+  move by a day. Check locally.\n\nDateObserver has the public holidays of 
+ 200+ countries\, the long weekends ahead\, reminders and a ready-made post
+  for every day.\n\nGet DateObserver free: https://dateobserver.app/get/?fr
+ om=calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/
+ date-holidays)\, CC BY-SA 4.0. This calendar is shared under the same lice
+ nce: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-10-03-national-foundation-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:National Foundation Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-10-05-national-foundation-day-substitute-day@henrykc24.github.i
+ o
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281005
+DTEND;VALUE=DATE:20281006
+SUMMARY:National Foundation Day (substitute day)
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-10-05-korean-thanksgiving-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281005
+DTEND;VALUE=DATE:20281006
+SUMMARY:Korean Thanksgiving (substitute day)
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-10-09-hangul-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281009
+DTEND;VALUE=DATE:20281010
+SUMMARY:Hangul Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in South Korea.\n\nDateObserver has the public h
+ olidays of 200+ countries\, the long weekends ahead\, reminders and a read
+ y-made post for every day.\n\nGet DateObserver free: https://dateobserver.
+ app/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/
+ commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under th
+ e same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

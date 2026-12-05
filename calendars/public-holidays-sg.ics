@@ -1,0 +1,552 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Singapore
+X-WR-CALDESC:Singapore's public holidays\, 2026–2028. From DateObserver: 
+ https://dateobserver.app/get/?from=calendar Holiday data: date-holidays (h
+ ttps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar 
+ is shared under the same licence: https://creativecommons.org/licenses/by-
+ sa/4.0/
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sg-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-02-17-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-02-18-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-03-21-hari-raya-puasa@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:Hari Raya Puasa
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-05-27-hari-raya-haji@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Hari Raya Haji
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-05-31-vesak-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+SUMMARY:Vesak Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-06-01-vesak-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Vesak Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-08-09-national-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-08-10-national-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:National Day (substitute day)
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-11-08-deepavali@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Deepavali
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-11-09-deepavali@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Deepavali
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2027-02-06-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2027-02-07-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2027-02-08-chinese-new-year-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Chinese New Year (substitute day)
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2027-03-09-hari-raya-puasa@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Hari Raya Puasa
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2027-05-16-hari-raya-haji@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Hari Raya Haji
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2027-08-09-national-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2027-10-28-deepavali@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Deepavali
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2028-01-26-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2028-01-27-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2028-02-26-hari-raya-puasa@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:Hari Raya Puasa
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2028-05-05-hari-raya-haji@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Hari Raya Haji
+DESCRIPTION:Public holiday in Singapore.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2028-08-09-national-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280809
+DTEND;VALUE=DATE:20280810
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2028-11-15-deepavali@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281115
+DTEND;VALUE=DATE:20281116
+SUMMARY:Deepavali
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Singapore.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

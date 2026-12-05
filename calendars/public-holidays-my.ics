@@ -1,0 +1,759 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Malaysia
+X-WR-CALDESC:Malaysia's public holidays\, 2026–2028. From DateObserver: h
+ ttps://dateobserver.app/get/?from=calendar Holiday data: date-holidays (ht
+ tps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar i
+ s shared under the same licence: https://creativecommons.org/licenses/by-s
+ a/4.0/
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:my-2026-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-02-17-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-02-18-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-03-07-day-of-nuzul-al-quran@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:Day of Nuzul Al-Quran
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-03-21-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-03-22-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-05-27-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-05-31-vesak-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+SUMMARY:Vesak Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-06-01-yang-di-pertuan-agong-s-birthday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Yang di-Pertuan Agong’s Birthday
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-06-17-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-08-25-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-08-31-independence-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-09-16-malaysia-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:Malaysia Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-11-08-deepavali@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Deepavali
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-11-09-deepavali@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Deepavali
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-02-06-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-02-07-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-02-08-chinese-new-year-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Chinese New Year (substitute day)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-02-24-day-of-nuzul-al-quran@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Day of Nuzul Al-Quran
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-03-09-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-03-10-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-05-16-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-06-06-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-06-07-yang-di-pertuan-agong-s-birthday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Yang di-Pertuan Agong’s Birthday
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-08-14-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-08-31-independence-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-09-16-malaysia-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Malaysia Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-10-28-deepavali@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Deepavali
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-01-01-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:New Year’s Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-01-26-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-01-27-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-02-13-day-of-nuzul-al-quran@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280213
+DTEND;VALUE=DATE:20280214
+SUMMARY:Day of Nuzul Al-Quran
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-02-26-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-02-27-end-of-ramadan-eid-al-fitr@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280228
+SUMMARY:End of Ramadan (Eid al-Fitr)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-05-05-feast-of-the-sacrifice-eid-al-adha@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:Feast of the Sacrifice (Eid al-Adha)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-05-25-islamic-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Islamic New Year
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-06-05-yang-di-pertuan-agong-s-birthday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:Yang di-Pertuan Agong’s Birthday
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-08-03-birthday-of-muhammad-mawlid@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280803
+DTEND;VALUE=DATE:20280804
+SUMMARY:Birthday of Muhammad (Mawlid)
+DESCRIPTION:Public holiday in Malaysia.\n\nSet by the moon: the date can mo
+ ve by a day. Check locally.\n\nDateObserver has the public holidays of 200
+ + countries\, the long weekends ahead\, reminders and a ready-made post fo
+ r every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=
+ calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/dat
+ e-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence
+ : https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-08-31-independence-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280831
+DTEND;VALUE=DATE:20280901
+SUMMARY:Independence Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-09-16-malaysia-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280916
+DTEND;VALUE=DATE:20280917
+SUMMARY:Malaysia Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-11-15-deepavali@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281115
+DTEND;VALUE=DATE:20281116
+SUMMARY:Deepavali
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Malaysia.\n\nDateObserver has the public holi
+ days of 200+ countries\, the long weekends ahead\, reminders and a ready-m
+ ade post for every day.\n\nGet DateObserver free: https://dateobserver.app
+ /get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/com
+ menthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the s
+ ame licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

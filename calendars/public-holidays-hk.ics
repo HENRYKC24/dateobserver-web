@@ -1,0 +1,811 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Hong Kong
+X-WR-CALDESC:Hong Kong's public holidays\, 2026–2028. From DateObserver: 
+ https://dateobserver.app/get/?from=calendar Holiday data: date-holidays (h
+ ttps://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar 
+ is shared under the same licence: https://creativecommons.org/licenses/by-
+ sa/4.0/
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:hk-2026-01-01-the-first-day-of-january@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:The first day of January
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-02-17-lunar-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Lunar New Year’s Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-02-18-the-second-day-of-lunar-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:The second day of Lunar New Year
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-02-19-the-third-day-of-lunar-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:The third day of Lunar New Year
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-04-03-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-04-04-the-day-following-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:The day following Good Friday
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-04-06-the-day-following-ching-ming-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:The day following Ching Ming Festival
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-04-07-the-day-following-easter-monday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:The day following Easter Monday
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-05-25-the-day-following-birthday-of-the-buddha@henrykc24.github
+ .io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:The day following Birthday of the Buddha
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-06-19-tuen-ng-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:Tuen Ng Festival
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-07-01-hong-kong-special-administrative-region-establishment-day
+ @henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Hong Kong Special Administrative Region Establishment Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-09-26-the-day-following-the-chinese-mid-autumn-festival@henrykc
+ 24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:The day following the Chinese Mid-Autumn Festival
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-10-01-national-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-10-19-the-day-following-chung-yeung-festival@henrykc24.github.i
+ o
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:The day following Chung Yeung Festival
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2026-12-26-the-first-weekday-after-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:The first weekday after Christmas Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-01-01-the-first-day-of-january@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:The first day of January
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-02-06-lunar-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Lunar New Year’s Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-02-08-the-third-day-of-lunar-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:The third day of Lunar New Year
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-02-09-the-fourth-day-of-lunar-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:The fourth day of Lunar New Year
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-03-26-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-03-27-the-day-following-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:The day following Good Friday
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-03-29-easter-monday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-04-05-ching-ming-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Ching Ming Festival
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-05-13-birthday-of-the-buddha@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Birthday of the Buddha
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-06-09-tuen-ng-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Tuen Ng Festival
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-07-01-hong-kong-special-administrative-region-establishment-day
+ @henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Hong Kong Special Administrative Region Establishment Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-09-16-the-day-following-the-chinese-mid-autumn-festival@henrykc
+ 24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:The day following the Chinese Mid-Autumn Festival
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-10-01-national-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:National Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-10-08-chung-yeung-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Chung Yeung Festival
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2027-12-27-the-first-weekday-after-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:The first weekday after Christmas Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-01-01-the-first-day-of-january@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:The first day of January
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-01-26-lunar-new-year-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Lunar New Year’s Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-01-27-the-second-day-of-lunar-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:The second day of Lunar New Year
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-01-28-the-third-day-of-lunar-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280128
+DTEND;VALUE=DATE:20280129
+SUMMARY:The third day of Lunar New Year
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-04-04-ching-ming-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280404
+DTEND;VALUE=DATE:20280405
+SUMMARY:Ching Ming Festival
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-04-14-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-04-15-the-day-following-good-friday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280415
+DTEND;VALUE=DATE:20280416
+SUMMARY:The day following Good Friday
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-04-17-easter-monday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-05-01-labour-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Labour Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-05-02-birthday-of-the-buddha@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280502
+DTEND;VALUE=DATE:20280503
+SUMMARY:Birthday of the Buddha
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-05-29-the-day-following-tuen-ng-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280529
+DTEND;VALUE=DATE:20280530
+SUMMARY:The day following Tuen Ng Festival
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-07-01-hong-kong-special-administrative-region-establishment-day
+ @henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280702
+SUMMARY:Hong Kong Special Administrative Region Establishment Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-10-02-the-day-following-national-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281002
+DTEND;VALUE=DATE:20281003
+SUMMARY:The day following National Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-10-04-the-day-following-the-chinese-mid-autumn-festival@henrykc
+ 24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281004
+DTEND;VALUE=DATE:20281005
+SUMMARY:The day following the Chinese Mid-Autumn Festival
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-10-26-chung-yeung-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281026
+DTEND;VALUE=DATE:20281027
+SUMMARY:Chung Yeung Festival
+DESCRIPTION:Public holiday in Hong Kong.\n\nSet by the moon: the date can m
+ ove by a day. Check locally.\n\nDateObserver has the public holidays of 20
+ 0+ countries\, the long weekends ahead\, reminders and a ready-made post f
+ or every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from
+ =calendar\n\nHoliday data: date-holidays (https://github.com/commenthol/da
+ te-holidays)\, CC BY-SA 4.0. This calendar is shared under the same licenc
+ e: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-12-25-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hk-2028-12-26-the-first-weekday-after-christmas-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:The first weekday after Christmas Day
+DESCRIPTION:Public holiday in Hong Kong.\n\nDateObserver has the public hol
+ idays of 200+ countries\, the long weekends ahead\, reminders and a ready-
+ made post for every day.\n\nGet DateObserver free: https://dateobserver.ap
+ p/get/?from=calendar\n\nHoliday data: date-holidays (https://github.com/co
+ mmenthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the 
+ same licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

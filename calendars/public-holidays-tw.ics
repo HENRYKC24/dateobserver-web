@@ -1,0 +1,723 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DateObserver//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public holidays in Taiwan
+X-WR-CALDESC:Taiwan's public holidays\, 2026–2028. From DateObserver: htt
+ ps://dateobserver.app/get/?from=calendar Holiday data: date-holidays (http
+ s://github.com/commenthol/date-holidays)\, CC BY-SA 4.0. This calendar is 
+ shared under the same licence: https://creativecommons.org/licenses/by-sa/
+ 4.0/
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tw-2026-01-01-founding-of-the-republic-of-china@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Founding of the Republic of China
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-02-16-chinese-new-year-s-eve@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:Chinese New Year’s Eve
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-02-17-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-02-18-the-second-day-of-the-chinese-new-year@henrykc24.github.i
+ o
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:The second day of the Chinese New Year
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-02-19-the-third-day-of-the-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:The third day of the Chinese New Year
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-02-20-the-forth-day-of-the-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:The forth day of the Chinese New Year
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-02-21-chinese-new-year-holiday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+SUMMARY:Chinese New Year Holiday
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-02-28-peace-memorial-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:Peace Memorial Day
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-04-04-children-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:Children’s Day
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-04-05-tomb-sweeping-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Tomb Sweeping Day
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-04-06-tomb-sweeping-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Tomb Sweeping Day (substitute day)
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-06-19-dragon-boat-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:Dragon Boat Festival
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-09-25-mid-autumn-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:Mid-Autumn Festival
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2026-10-10-national-day-double-tenth-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:National Day / Double Tenth Day
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-01-01-founding-of-the-republic-of-china@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Founding of the Republic of China
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-02-05-chinese-new-year-s-eve@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Chinese New Year’s Eve
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-02-06-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-02-07-the-second-day-of-the-chinese-new-year@henrykc24.github.i
+ o
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:The second day of the Chinese New Year
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-02-08-the-third-day-of-the-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:The third day of the Chinese New Year
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-02-09-the-forth-day-of-the-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:The forth day of the Chinese New Year
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-02-10-chinese-new-year-holiday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Chinese New Year Holiday
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-02-28-peace-memorial-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Peace Memorial Day
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-03-01-peace-memorial-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Peace Memorial Day (substitute day)
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-04-04-children-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Children’s Day
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-04-05-children-s-day-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Children’s Day (substitute day)
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-04-05-tomb-sweeping-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Tomb Sweeping Day
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-06-09-dragon-boat-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Dragon Boat Festival
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-09-15-mid-autumn-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Mid-Autumn Festival
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-10-10-national-day-double-tenth-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:National Day / Double Tenth Day
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-10-11-national-day-double-tenth-day-substitute-day@henrykc24.gi
+ thub.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:National Day / Double Tenth Day (substitute day)
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2027-12-31-founding-of-the-republic-of-china-substitute-day@henrykc2
+ 4.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Founding of the Republic of China (substitute day)
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-01-01-founding-of-the-republic-of-china@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Founding of the Republic of China
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-01-25-chinese-new-year-s-eve@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:Chinese New Year’s Eve
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-01-26-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Chinese New Year
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-01-27-the-second-day-of-the-chinese-new-year@henrykc24.github.i
+ o
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:The second day of the Chinese New Year
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-01-28-the-third-day-of-the-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280128
+DTEND;VALUE=DATE:20280129
+SUMMARY:The third day of the Chinese New Year
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-01-29-the-forth-day-of-the-chinese-new-year@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280129
+DTEND;VALUE=DATE:20280130
+SUMMARY:The forth day of the Chinese New Year
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-01-30-chinese-new-year-holiday@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280130
+DTEND;VALUE=DATE:20280131
+SUMMARY:Chinese New Year Holiday
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-02-28-peace-memorial-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280228
+DTEND;VALUE=DATE:20280229
+SUMMARY:Peace Memorial Day
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-04-04-children-s-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280404
+DTEND;VALUE=DATE:20280405
+SUMMARY:Children’s Day
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-04-04-tomb-sweeping-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280404
+DTEND;VALUE=DATE:20280405
+SUMMARY:Tomb Sweeping Day
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-05-28-dragon-boat-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280528
+DTEND;VALUE=DATE:20280529
+SUMMARY:Dragon Boat Festival
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-05-29-dragon-boat-festival-substitute-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20280529
+DTEND;VALUE=DATE:20280530
+SUMMARY:Dragon Boat Festival (substitute day)
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-10-03-mid-autumn-festival@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:Mid-Autumn Festival
+DESCRIPTION:Public holiday in Taiwan.\n\nSet by the moon: the date can move
+  by a day. Check locally.\n\nDateObserver has the public holidays of 200+ 
+ countries\, the long weekends ahead\, reminders and a ready-made post for 
+ every day.\n\nGet DateObserver free: https://dateobserver.app/get/?from=ca
+ lendar\n\nHoliday data: date-holidays (https://github.com/commenthol/date-
+ holidays)\, CC BY-SA 4.0. This calendar is shared under the same licence: 
+ https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tw-2028-10-10-national-day-double-tenth-day@henrykc24.github.io
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20281010
+DTEND;VALUE=DATE:20281011
+SUMMARY:National Day / Double Tenth Day
+DESCRIPTION:Public holiday in Taiwan.\n\nDateObserver has the public holida
+ ys of 200+ countries\, the long weekends ahead\, reminders and a ready-mad
+ e post for every day.\n\nGet DateObserver free: https://dateobserver.app/g
+ et/?from=calendar\n\nHoliday data: date-holidays (https://github.com/comme
+ nthol/date-holidays)\, CC BY-SA 4.0. This calendar is shared under the sam
+ e licence: https://creativecommons.org/licenses/by-sa/4.0/
+URL:https://dateobserver.app/get/?from=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
