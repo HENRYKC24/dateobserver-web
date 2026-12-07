@@ -1459,6 +1459,13 @@ code {
   }
 }
 
+/* Joined scripts (Arabic) come apart when their letters are spaced out. */
+[dir="rtl"] .eyebrow,
+[dir="rtl"] h1,
+[dir="rtl"] h2 {
+  letter-spacing: 0;
+}
+
 /* The user guide in other languages: a link for each one that's ready,
    the rest coming soon (scripts/guide-pages.js in the app's repository). */
 .guide-languages {
