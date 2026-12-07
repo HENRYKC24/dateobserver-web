@@ -22,6 +22,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <script src="../js/store.js"></script>
     <link rel="stylesheet" href="../css/site.css" />
     <style>
       .shared { min-height: calc(100vh - 63px); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.1rem; padding: 2rem 1.25rem; text-align: center; }
@@ -96,9 +97,9 @@
       // A reminder shared from DateObserver (the app's utilities/reminderShare.js):
       // all of it is in the link, after the #, so it never reaches this
       // website. Shown in the reader's own time.
-      var APP_STORE_LIVE = false; // as on ../get/
-      var PLAY = 'https://play.google.com/store/apps/details?id=com.dateobserver';
-      var APP_STORE = 'https://apps.apple.com/app/id6837894632';
+      var APP_STORE_LIVE = STORE.LIVE; // js/store.js
+      var PLAY = STORE.PLAY;
+      var APP_STORE = STORE.APP_STORE;
       var data = location.hash.slice(1);
 
       var B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';

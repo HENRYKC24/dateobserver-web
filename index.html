@@ -6,12 +6,12 @@
     <title>DateObserver · One calendar. The entire world.</title>
     <meta
       name="description"
-      content="DateObserver: public holidays for 200+ countries, observances from every continent and faith, Igbo market days, reminders, alarms and a ready-made post for every day. Free on Google Play."
+      content="DateObserver: public holidays for 200+ countries, observances from every continent and faith, Igbo market days, reminders, alarms and a ready-made post for every day. Free and ad-free, for Android and iPhone."
     />
     <meta property="og:title" content="DateObserver · One calendar. The entire world." />
     <meta
       property="og:description"
-      content="Holidays and observances worldwide, Igbo market days, reminders and a post for every day. Free on Google Play."
+      content="Holidays and observances worldwide, Igbo market days, reminders and a post for every day. Free and ad-free."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://dateobserver.app/" />
@@ -35,6 +35,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/site.css" />
+    <script src="js/store.js"></script>
     <script defer src="js/site.js"></script>
   </head>
   <body>
@@ -73,7 +74,11 @@
         <div class="wrap app-hero">
           <div>
             <img class="app-logo" src="assets/dateobserver/logo.png" alt="DateObserver logo" width="88" height="88" />
-            <span class="eyebrow">Free on Google Play</span>
+            <span class="eyebrow" data-show="android">Free on Google Play</span>
+            <span class="eyebrow" data-show="ios-live" hidden>Free on the App Store</span>
+            <span class="eyebrow" data-show="ios-soon" hidden>Coming soon to the App Store</span>
+            <span class="eyebrow" data-show="desktop-live" hidden>Free on Google Play and the App Store</span>
+            <span class="eyebrow" data-show="desktop-soon" hidden>Free on Google Play · soon on the App Store</span>
             <h1>One calendar. The entire world.</h1>
             <p class="lead">
               Public holidays for 200+ countries, observances from every
@@ -81,10 +86,11 @@
               like an alarm, and a ready-made post for every day.
             </p>
             <div class="buttons">
-              <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.dateobserver">Get it on Google Play</a>
-              <!-- When Apple has approved DateObserver: remove "hidden" here, and
-                   set APP_STORE_LIVE = true in get/index.html. -->
-              <a class="button button-primary" href="https://apps.apple.com/app/id6837894632" hidden>Download on the App Store</a>
+              <!-- Each phone sees its own store (js/store.js; set LIVE there
+                   when Apple has approved DateObserver). -->
+              <a class="button button-primary" data-show="android desktop" href="https://play.google.com/store/apps/details?id=com.dateobserver">Get it on Google Play</a>
+              <a class="button button-primary" data-show="ios-live desktop-live" href="https://apps.apple.com/app/id6837894632" hidden>Download on the App Store</a>
+              <span class="button button-ghost" data-show="ios-soon desktop-soon" aria-disabled="true" hidden>Coming soon to the App Store</span>
               <a class="button button-ghost" href="#features">See what it does</a>
               <a class="button button-ghost" href="#guide">User guide</a>
             </div>
@@ -227,9 +233,9 @@
           <ul class="terms">
             <li>Supporting is voluntary. Everything in DateObserver works without paying, and it stays free.</li>
             <li>Supporter perks, such as taking the DateObserver branding off the days you post, are a thank-you, not something you buy. They may change or end at any time.</li>
-            <li>Subscriptions: the perks last while you're subscribed, on any phone signed in to the same Google account. Manage or cancel anytime in Google Play.</li>
+            <li>Subscriptions: the perks last while you're subscribed, on any phone signed in to the same <span data-store="account">Google account (on iPhone, Apple Account)</span>. Manage or cancel anytime in <span data-store="store">Google Play or the App Store</span>.</li>
             <li>One-time gifts: the perks last 12 months from the gift, on any phone signed in to the same Google account (on iPhone, the same Apple Account, iOS 18 or later), so they come back after reinstalling or changing phones. Gifts given before version 1.6 stay on the phone they were given on.</li>
-            <li>Payments, renewals and refunds are handled by Google Play, under its own policies.</li>
+            <li>Payments, renewals and refunds are handled by <span data-store="store">Google Play or the App Store</span>, under its own policies.</li>
           </ul>
         </div>
       </section>

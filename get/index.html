@@ -21,28 +21,20 @@
     />
     <meta name="theme-color" content="#0b1120" />
     <link rel="icon" href="../assets/dateobserver/favicon.png" />
+    <script src="../js/store.js"></script>
     <script>
       // The link that goes with everything shared from DateObserver: it
       // sends each phone to its own store. "?from=share" is passed on to
-      // Google Play, so Play Console counts installs from sharing.
-      //
-      // When Apple has approved DateObserver, set APP_STORE_LIVE to true:
-      // iPhones then go to the App Store, and its button shows below.
-      var APP_STORE_LIVE = false;
-      var PLAY = 'https://play.google.com/store/apps/details?id=com.dateobserver';
-      var APP_STORE = 'https://apps.apple.com/app/id6837894632';
+      // Google Play, so Play Console counts installs from sharing. iPhones go
+      // to the App Store once it's live (LIVE in js/store.js).
       var from = new URLSearchParams(location.search).get('from');
       var play = from
-        ? PLAY + '&referrer=' + encodeURIComponent('utm_source=' + from)
-        : PLAY;
-      var ua = navigator.userAgent || '';
-      var iPhone =
-        /iPhone|iPad|iPod/.test(ua) ||
-        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-      if (/Android/i.test(ua)) {
+        ? STORE.PLAY + '&referrer=' + encodeURIComponent('utm_source=' + from)
+        : STORE.PLAY;
+      if (STORE.android) {
         location.replace(play);
-      } else if (iPhone && APP_STORE_LIVE) {
-        location.replace(APP_STORE);
+      } else if (STORE.ios && STORE.LIVE) {
+        location.replace(STORE.APP_STORE);
       }
       try {
         if (localStorage.getItem('theme') === 'light') {
@@ -114,16 +106,14 @@
         reminders, and a ready-made post for every day. Free.
       </p>
       <div class="buttons">
-        <a class="button button-primary" id="play" href="https://play.google.com/store/apps/details?id=com.dateobserver">Get it on Google Play</a>
-        <a class="button button-primary" id="appstore" href="https://apps.apple.com/app/id6837894632" hidden>Download on the App Store</a>
+        <a class="button button-primary" id="play" data-show="android desktop" href="https://play.google.com/store/apps/details?id=com.dateobserver">Get it on Google Play</a>
+        <a class="button button-primary" data-show="ios-live desktop-live" href="https://apps.apple.com/app/id6837894632" hidden>Download on the App Store</a>
+        <span class="button button-ghost" data-show="ios-soon desktop-soon" aria-disabled="true" hidden>Coming soon to the App Store</span>
       </div>
       <p><a href="../">What DateObserver does</a></p>
     </main>
     <script>
       document.getElementById('play').href = play;
-      if (APP_STORE_LIVE) {
-        document.getElementById('appstore').hidden = false;
-      }
     </script>
 
     <footer class="site-footer">
