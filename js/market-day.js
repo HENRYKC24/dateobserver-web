@@ -23,11 +23,30 @@
   var $ = function (id) { return document.getElementById(id); };
   var dSel = $('d'), mSel = $('m'), yIn = $('y'), form = $('market-form');
   if (!form) return;
-  for (var i = 1; i <= 31; i++) dSel.add(new Option(i, i));
+  // The browser checks the form itself only through setCustomValidity
+  // below: an old message must never stop a good date.
+  form.noValidate = true;
   MONTHS.forEach(function (name, i) { mSel.add(new Option(name, i)); });
+  // Only the days the month has (29 February in leap years, or while the
+  // year isn't put in yet), keeping the chosen day where it can.
+  var fillDays = function () {
+    var y = parseInt(yIn.value, 10) || 2024;
+    var m = +mSel.value;
+    var count = new Date(2000, m + 1, 0).getDate();
+    if (m === 1) count = new Date(y, 2, 0).getDate();
+    var keep = Math.min(+dSel.value || 1, count);
+    while (dSel.options.length > count) dSel.remove(dSel.options.length - 1);
+    for (var i = dSel.options.length + 1; i <= count; i++) dSel.add(new Option(i, i));
+    dSel.value = keep;
+  };
+  var clear = function () { yIn.setCustomValidity(''); };
   var now = new Date();
-  dSel.value = now.getDate();
   mSel.value = now.getMonth();
+  fillDays();
+  dSel.value = now.getDate();
+  mSel.addEventListener('change', function () { clear(); fillDays(); });
+  dSel.addEventListener('change', clear);
+  yIn.addEventListener('input', function () { clear(); fillDays(); });
 
   var show = function (y, m, d, scroll) {
     var date = new Date(y, m, d);
@@ -38,7 +57,8 @@
     var label = WEEK[date.getDay()] + ' ' + d + ' ' + MONTHS[m] + ' ' + y;
     var box = $('result');
     box.style.background = 'linear-gradient(135deg, ' + COLOUR[k] + ' 0%, ' + COLOUR[k] + 'cc 100%)';
-    $('born').textContent = label + ' was';
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    $('born').textContent = label + (date < today ? ' was' : date > today ? ' will be' : ' is');
     $('big').textContent = IGBO[k];
     $('yoruba').textContent = 'In Yoruba: ' + YORUBA[k];
     $('meaning').textContent = SAYING[k];
@@ -74,11 +94,10 @@
     show(y, +mSel.value, +dSel.value, true);
     try { history.replaceState(null, '', '?d=' + y + '-' + (+mSel.value + 1) + '-' + dSel.value); } catch (e2) {}
   });
-  yIn.addEventListener('input', function () { yIn.setCustomValidity(''); });
 
   var q = /[?&]d=(\d{1,4})-(\d{1,2})-(\d{1,2})/.exec(location.search);
   if (q) {
-    yIn.value = q[1]; mSel.value = q[2] - 1; dSel.value = +q[3];
+    yIn.value = q[1]; mSel.value = q[2] - 1; fillDays(); dSel.value = +q[3];
     show(+q[1], q[2] - 1, +q[3], false);
   }
 })();
