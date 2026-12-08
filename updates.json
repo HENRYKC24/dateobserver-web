@@ -6,7 +6,69 @@
       "title": "DateObserver is on WhatsApp",
       "body": "Follow the channel for new features, coming festivals and market-day news, a few posts a month. Your phone number stays private.",
       "link": "https://whatsapp.com/channel/0029Vb9KSZU4Y9lsDdiaMg24",
-      "action": "Follow on WhatsApp"
+      "action": "Follow on WhatsApp",
+      "in": {
+        "fr": {
+          "title": "DateObserver est sur WhatsApp",
+          "body": "Suivez la chaîne pour les nouveautés, les fêtes à venir et l'actualité des jours de marché, quelques messages par mois. Votre numéro de téléphone reste privé.",
+          "action": "Suivre sur WhatsApp"
+        },
+        "es": {
+          "title": "DateObserver está en WhatsApp",
+          "body": "Sigue el canal para conocer las novedades, las próximas fiestas y noticias de los días de mercado, unas pocas publicaciones al mes. Tu número de teléfono sigue siendo privado.",
+          "action": "Síguenos en WhatsApp"
+        },
+        "pt": {
+          "title": "O DateObserver está no WhatsApp",
+          "body": "Siga o canal para novidades, as próximas festas e notícias dos dias de mercado, algumas publicações por mês. Seu número de telefone continua privado.",
+          "action": "Seguir no WhatsApp"
+        },
+        "de": {
+          "title": "DateObserver ist auf WhatsApp",
+          "body": "Folge dem Kanal für neue Funktionen, kommende Feste und Neues zu den Markttagen, ein paar Beiträge im Monat. Deine Telefonnummer bleibt privat.",
+          "action": "Auf WhatsApp folgen"
+        },
+        "ru": {
+          "title": "DateObserver теперь в WhatsApp",
+          "body": "Подпишитесь на канал: новые функции, ближайшие праздники и новости о базарных днях, несколько постов в месяц. Ваш номер телефона никто не увидит.",
+          "action": "Подписаться в WhatsApp"
+        },
+        "zh": {
+          "title": "DateObserver 已入驻 WhatsApp",
+          "body": "关注频道，获取新功能、即将到来的节日和集市日消息，每月几条。你的电话号码不会公开。",
+          "action": "在 WhatsApp 上关注"
+        },
+        "ar": {
+          "title": "DateObserver على WhatsApp",
+          "body": "تابع القناة لتعرف الميزات الجديدة والأعياد القادمة وأخبار أيام السوق، بضعة منشورات في الشهر. يبقى رقم هاتفك خاصًا.",
+          "action": "تابع على WhatsApp"
+        },
+        "sw": {
+          "title": "DateObserver iko kwenye WhatsApp",
+          "body": "Fuata chaneli upate habari za vipengele vipya, sikukuu zinazokuja na siku za soko, machapisho machache kwa mwezi. Namba yako ya simu inabaki kuwa siri.",
+          "action": "Fuata kwenye WhatsApp"
+        },
+        "pcm": {
+          "title": "DateObserver don dey WhatsApp",
+          "body": "Follow the channel for new features, festivals wey dey come and market-day news, small posts every month. Your phone number go still dey private.",
+          "action": "Follow for WhatsApp"
+        },
+        "ig": {
+          "title": "DateObserver nọ na WhatsApp",
+          "body": "Soro channel WhatsApp anyị maka atụmatụ ọhụrụ, mmemme na-abịa na akụkọ ụbọchị ahịa, ozi ole na ole n'ọnwa. Nọmba ekwentị gị ga-anọ na nzuzo.",
+          "action": "Soro na WhatsApp"
+        },
+        "ha": {
+          "title": "DateObserver yana kan WhatsApp",
+          "body": "Ku bi tasharmu don sababbin abubuwa, bukukuwan da ke tafe da labaran ranar kasuwa, 'yan saƙonni a wata. Lambar wayarku za ta kasance a ɓoye.",
+          "action": "Bi a WhatsApp"
+        },
+        "yo": {
+          "title": "DateObserver wà lórí WhatsApp",
+          "body": "Tẹ̀lé ìkànnì wa fún àwọn ẹ̀yà tuntun, àwọn ọdún tó ń bọ̀ àti ìròyìn ọjọ́ ọjà, ìfiránṣẹ́ díẹ̀ lóṣù. Nọ́ńbà fóònù rẹ yóò wà ní ìkọ̀kọ̀.",
+          "action": "Tẹ̀lé wa lórí WhatsApp"
+        }
+      }
     }
   ]
 }
