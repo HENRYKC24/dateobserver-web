@@ -708,10 +708,19 @@ textarea:focus {
   white-space: nowrap;
 }
 
-/* DateObserver's bar has many links: a little tighter, so they fit on one
-   line until the menu takes them (max-width: 1380px below). */
+/* DateObserver's bar has many links: a little tighter, and a wider bar
+   than the page, so they fit on one line until the menu takes them
+   (max-width: 1200px below). The KC button never shrinks. */
 .topbar.many .nav a {
   padding: 8px 10px;
+}
+
+.topbar.many .wrap {
+  max-width: 1180px;
+}
+
+.app-cta {
+  flex-shrink: 0;
 }
 
 .nav .cta {
@@ -1350,7 +1359,7 @@ code {
 
 /* The DateObserver pages have more links than fit beside the name below
    desktop width, so they fold into the menu sooner. */
-@media (max-width: 1380px) {
+@media (max-width: 1200px) {
   .topbar.many .menu-button {
     display: block;
   }
