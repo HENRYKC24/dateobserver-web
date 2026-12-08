@@ -35,6 +35,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/tools.css" />
     <script src="js/store.js"></script>
     <script defer src="js/site.js"></script>
   </head>
@@ -49,6 +50,8 @@
         <nav class="nav" aria-label="Main">
           <a href="#features">Features</a>
           <a href="./days/">Every day</a>
+          <a href="./holidays/">Holidays</a>
+          <a href="./market-day/">Market day</a>
           <a href="./calendars/">Calendars</a>
           <a href="#guide">User guide</a>
           <a href="#supporting">Supporting</a>
@@ -102,6 +105,54 @@
         </div>
       </section>
 
+
+      <section class="page-section alt" id="today">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="eyebrow">Live, right now</span>
+            <h2>What DateObserver knows about today</h2>
+            <p class="lead">The app shows this on your home screen every morning, without you opening anything.</p>
+          </div>
+          <div class="live-grid">
+            <article class="live-card" id="today-card">
+              <span class="eyebrow">Today</span>
+              <h3 id="today-date">What day is today?</h3>
+              <p class="meta" id="today-market"></p>
+              <ul id="today-list"></ul>
+              <a class="more" id="today-more" href="./days/today/">See all of today ›</a>
+            </article>
+            <article class="live-card next-card" id="next">
+              <span class="eyebrow" id="next-where">Next day off</span>
+              <h2 id="next-name">&nbsp;</h2>
+              <p id="next-date"></p>
+              <div class="count" id="next-count" aria-live="polite"></div>
+              <p class="moon-note" id="next-moon" hidden>🌙 Muslim days are calculated. Each country confirms them by sighting the new moon nearer the time, so they may move by a day.</p>
+              <a class="more" id="next-more" href="./holidays/">Every holiday this year ›</a>
+            </article>
+            <article class="live-card">
+              <span class="eyebrow">Try it</span>
+              <h3>What market day were you born on?</h3>
+              <p>Eke, Orie, Afọ or Nkwọ? Put in your birthday and find out, then send it to the family WhatsApp group.</p>
+              <a class="button button-primary" href="./market-day/">Find my market day</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="wrap">
+          <div class="numbers-band">
+            <div><b>11,000+</b><span>observances a year</span></div>
+            <div><b>200+</b><span>countries' public holidays</span></div>
+            <div><b>13</b><span>languages</span></div>
+            <div><b>0</b><span>ads, accounts or tracking</span></div>
+          </div>
+          <div class="langs" aria-label="Languages">
+            <span>English</span><span>Pidgin</span><span lang="ig">Igbo</span><span lang="ha">Hausa</span><span lang="yo">Yoruba</span><span lang="fr">Français</span><span lang="es">Español</span><span lang="pt">Português</span><span lang="de">Deutsch</span><span lang="ru">Русский</span><span lang="zh">中文</span><span lang="sw">Kiswahili</span><span lang="ar" dir="rtl">العربية</span>
+          </div>
+        </div>
+      </section>
+
       <section class="page-section alt" id="features">
         <div class="wrap">
           <div class="section-head">
@@ -149,6 +200,11 @@
               <h3>A daily note, picked for you</h3>
               <p>Each morning, what the world observes today, led by the world, your country and your interests.</p>
             </div>
+            <div class="feature-item">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+              <h3>Widgets and countdowns</h3>
+              <p>Today's market day, the next holiday and your own countdowns (a wedding, exams, a trip home) on your home screen, without opening the app.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -168,6 +224,22 @@
             <figure><img src="assets/dateobserver/calculator.webp" alt="The date calculator answering izu anọ, four Igbo market weeks from today" loading="lazy" width="230" height="511" /><figcaption>Ask in Igbo, Hausa or Yoruba</figcaption></figure>
             <figure><img src="assets/dateobserver/finddays.webp" alt="The calendar search listing the next Eke days" loading="lazy" width="230" height="511" /><figcaption>Find the next Eke</figcaption></figure>
             <figure><img src="assets/dateobserver/alarm.webp" alt="An alarm with Snooze, minus, plus and Dismiss" loading="lazy" width="230" height="511" /><figcaption>Alarms you can't miss</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="page-section alt" id="tools">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="eyebrow">Free on this site</span>
+            <h2>Try a little of the app here</h2>
+          </div>
+          <div class="tools-row">
+            <a class="tool-link" href="./market-day/"><span class="emoji">🗓️</span><strong>Your market day</strong>Eke, Orie, Afọ or Nkwọ: the day you were born on, in Igbo and Yoruba.</a>
+            <a class="tool-link" href="./holidays/"><span class="emoji">🏖️</span><strong>Public holidays</strong>Every country, this year and next, with the long weekends and a countdown.</a>
+            <a class="tool-link" href="./days/"><span class="emoji">🌍</span><strong>What day is it?</strong>Every day of the year and what the world observes on it.</a>
+            <a class="tool-link" href="./calendars/"><span class="emoji">📅</span><strong>Market days in your calendar</strong>Add them to Google Calendar or your iPhone, free.</a>
           </div>
         </div>
       </section>
@@ -262,6 +334,37 @@
           </div>
         </div>
       </section>
+
+      <section class="page-section alt" id="questions">
+        <div class="wrap narrow">
+          <div class="section-head">
+            <span class="eyebrow">Questions</span>
+            <h2>Before you download</h2>
+          </div>
+          <div class="faq">
+            <details><summary>Is it really free?</summary><p>Yes. Everything works without paying, with no ads. Supporting it is welcome but never needed.</p></details>
+            <details><summary>Does it work without internet?</summary><p>Yes. The calendar, holidays, market days, reminders and alarms are all on your phone. Names in some languages are downloaded once.</p></details>
+            <details><summary>Do I need an account?</summary><p>No. Nothing to sign up for and nothing collected: your reminders and settings stay on your phone.</p></details>
+            <details><summary>Will it work on my phone?</summary><p>It's on Google Play for Android phones<span data-show="ios-live desktop-live android-live" hidden>, and on the App Store for iPhone</span><span data-show="ios-soon desktop-soon android-soon" hidden>, and it's coming soon to the App Store for iPhone</span>.</p></details>
+            <details><summary>Can I use it in Igbo, Hausa, Yoruba or Pidgin?</summary><p>Yes, and in 8 more languages. You can ask the date calculator questions in them too, and choose Igbo or Yoruba market-day names.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="wrap">
+          <div class="final-cta">
+            <img src="assets/dateobserver/logo.png" alt="" width="72" height="72" />
+            <h2>Never miss a day that matters</h2>
+            <p>Holidays, market days, birthdays and every day the world observes, with a ready-made post for each. Free, in 13 languages.</p>
+            <div class="buttons">
+              <a class="button button-primary" data-show="android desktop" href="https://play.google.com/store/apps/details?id=com.dateobserver">Get it on Google Play</a>
+              <a class="button button-primary" data-show="ios-live desktop-live" href="https://apps.apple.com/app/id6837894632" hidden>Download on the App Store</a>
+              <span class="button button-ghost" data-show="ios-soon desktop-soon" aria-disabled="true" hidden>Coming soon to the App Store</span>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
@@ -272,6 +375,8 @@
             <a href="./">About the app</a>
             <a href="./days/today/">What day is today?</a>
             <a href="./days/">Every day of the year</a>
+            <a href="./holidays/">Public holidays in every country</a>
+            <a href="./market-day/">What market day were you born on?</a>
             <a href="./calendars/">Calendars to subscribe to</a>
             <a href="#guide">User guide</a>
             <a href="#supporting">Supporting</a>
@@ -291,5 +396,8 @@
         <span>© <span data-year>2026</span> Henry KC Eze</span>
       </div>
     </footer>
+    <script src="js/country.js"></script>
+    <script src="js/countdown.js"></script>
+    <script src="js/home.js"></script>
   </body>
 </html>

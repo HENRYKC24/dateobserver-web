@@ -704,6 +704,16 @@ textarea:focus {
   color: var(--ink);
 }
 
+.nav a {
+  white-space: nowrap;
+}
+
+/* DateObserver's bar has many links: a little tighter, so they fit on one
+   line until the menu takes them (max-width: 1380px below). */
+.topbar.many .nav a {
+  padding: 8px 10px;
+}
+
 .nav .cta {
   background: var(--accent-strong);
   color: #fff;
@@ -1340,7 +1350,7 @@ code {
 
 /* The DateObserver pages have more links than fit beside the name below
    desktop width, so they fold into the menu sooner. */
-@media (max-width: 1180px) {
+@media (max-width: 1380px) {
   .topbar.many .menu-button {
     display: block;
   }

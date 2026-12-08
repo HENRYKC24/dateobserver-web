@@ -1,0 +1,134 @@
+/* The website's tools (holidays/, market-day/) and the home page's live
+   parts. Built on site.css's colours; pages are written by the app repo's
+   scripts/site-tools.js. */
+.tool { padding: 2rem 0 3.5rem; }
+.wrap.narrow { max-width: 46rem; }
+.tool .crumbs { margin: 0 0 1rem; font-weight: 600; font-size: 0.92rem; }
+.tool .crumbs a { text-decoration: none; }
+.tool h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.15; margin: 0.3rem 0 0.5rem; color: var(--ink); }
+.tool .sub { margin: 0 0 1.5rem; font-weight: 600; color: var(--ink-3); }
+.tool .flag { font-size: 1.1em; }
+.tool .note { font-size: 0.85rem; color: var(--ink-3); margin-top: 2rem; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* The next day off, counting down */
+.next-card {
+  position: relative; overflow: hidden;
+  padding: 1.4rem 1.4rem 1.2rem; border-radius: 22px; margin: 0 0 2rem;
+  background: linear-gradient(135deg, #2f6fe0 0%, #3472e1 45%, #6a4fd8 100%);
+  color: #fff; box-shadow: 0 14px 40px rgba(47, 111, 224, 0.35);
+}
+.next-card .eyebrow { color: rgba(255, 255, 255, 0.85); }
+.next-card h2 { margin: 0.6rem 0 0.1rem; font-size: clamp(1.4rem, 4vw, 1.9rem); line-height: 1.2; color: #fff; }
+.next-card p { margin: 0; color: rgba(255, 255, 255, 0.9); font-weight: 600; }
+.next-card a { color: #fff; }
+.count { display: flex; gap: 0.6rem; margin: 1rem 0 0.4rem; flex-wrap: wrap; }
+.count div { min-width: 4.4rem; padding: 0.55rem 0.4rem; border-radius: 14px; text-align: center; background: rgba(255, 255, 255, 0.16); }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.count span { font-size: 0.78rem; font-weight: 600; opacity: 0.85; }
+.count .today-is { font-size: 1.3rem; font-weight: 800; padding: 0.6rem 1rem; }
+.next-card .moon-note { margin-top: 0.8rem; font-size: 0.85rem; font-weight: 500; opacity: 0.9; }
+.moon-note { font-size: 0.88rem; color: var(--ink-3); }
+
+/* The year's days off */
+.year { margin: 0 0 2rem; }
+.year h2 { font-size: 1.5rem; margin: 0 0 0.8rem; color: var(--ink); }
+.year h2 small { font-size: 0.95rem; color: var(--ink-3); font-weight: 600; margin-left: 0.4rem; }
+.year h3 { font-size: 1.05rem; margin: 1.4rem 0 0.6rem; color: var(--ink); }
+.hols { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+.hols li { display: flex; gap: 0.9rem; align-items: center; padding: 0.7rem 0.9rem; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
+.hols li.past { opacity: 0.5; }
+.hols li.is-next { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.hols .when { flex: 0 0 3.6rem; text-align: center; line-height: 1.1; font-weight: 600; color: #d64545; font-size: 0.85rem; }
+.hols .when b { display: block; font-size: 1.5rem; }
+.hols .when i { display: block; font-style: normal; color: var(--ink-3); font-size: 0.75rem; margin-top: 0.15rem; }
+.hols .what strong { display: block; color: var(--ink); }
+.hols .what span { display: inline-block; margin: 0.25rem 0.4rem 0 0; font-size: 0.8rem; font-weight: 600; padding: 0.1rem 0.5rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.hols .what span.moon { background: rgba(185, 138, 14, 0.14); color: #b98a0e; }
+.weekends { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
+.weekends li { padding: 0.55rem 0.8rem; border-radius: 12px; background: var(--accent-soft); color: var(--ink-2); }
+.weekends b { color: var(--accent); margin-right: 0.4rem; }
+
+/* What the app adds */
+.tool-app {
+  display: flex; gap: 1.1rem; align-items: flex-start;
+  margin: 2.5rem 0 1rem; padding: 1.4rem; border-radius: 22px;
+  background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow);
+}
+.tool-app > img { flex: 0 0 56px; border-radius: 14px; }
+.tool-app h2 { margin: 0 0 0.6rem; font-size: 1.3rem; line-height: 1.25; color: var(--ink); }
+.tool-app ul { margin: 0 0 0.8rem; padding-left: 1.1rem; }
+.tool-app li { margin: 0.3rem 0; }
+.tool-app .free { margin: 0 0 0.9rem; font-weight: 700; color: var(--accent); }
+@media (max-width: 520px) {
+  .tool-app { flex-direction: column; }
+}
+
+/* Holidays index */
+.search input { width: 100%; font: inherit; font-size: 1.05rem; padding: 0.85rem 1rem; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+.search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.mine { display: inline-block; margin: 0 0 1rem; padding: 0.7rem 1.1rem; border-radius: 999px; background: var(--accent-strong); color: #fff; font-weight: 700; text-decoration: none; }
+.mine:hover { text-decoration: none; filter: brightness(1.08); }
+.countries { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 0.4rem; }
+.countries a { display: block; padding: 0.55rem 0.75rem; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 600; }
+.countries a:hover { border-color: var(--accent); }
+.countries li[hidden] { display: none; }
+
+/* Market day */
+.market-form { display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: flex-end; padding: 1.2rem; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); }
+.market-form label { display: flex; flex-direction: column; gap: 0.3rem; font-weight: 700; font-size: 0.85rem; color: var(--ink-3); }
+.market-form select, .market-form input { font: inherit; font-size: 1.05rem; min-height: 48px; padding: 0 0.8rem; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+.market-form input { width: 7rem; }
+.market-form .button { min-height: 48px; }
+.market-result { margin: 1.5rem 0; padding: 1.6rem 1.4rem; border-radius: 22px; text-align: center; color: #fff; box-shadow: 0 14px 40px rgba(0, 0, 0, 0.25); }
+.market-result.pop { animation: pop 0.45s cubic-bezier(0.2, 1.4, 0.4, 1); }
+@keyframes pop { from { transform: scale(0.92); opacity: 0; } }
+.market-result p { margin: 0; }
+.market-result .born { font-weight: 600; opacity: 0.92; }
+.market-result .big { font-size: clamp(2.8rem, 12vw, 4.5rem); font-weight: 800; line-height: 1.05; margin: 0.3rem 0; }
+.market-result .yoruba { font-weight: 700; font-size: 1.1rem; }
+.market-result .meaning { margin-top: 0.7rem; opacity: 0.92; }
+.market-result .next { margin-top: 1rem; font-size: 0.92rem; opacity: 0.9; }
+.market-result .share { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; margin-top: 1.2rem; }
+.market-result .button-primary { background: #fff; color: #0f172a; }
+.market-result .button-ghost { color: #fff; border-color: rgba(255, 255, 255, 0.6); background: transparent; }
+.explain { margin-top: 2rem; }
+.explain h2 { color: var(--ink); font-size: 1.3rem; }
+
+/* Home page: today, countdown, try-it */
+.live-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.2rem; }
+.live-card { padding: 1.4rem; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); display: flex; flex-direction: column; }
+.live-card h3 { margin: 0.5rem 0 0.3rem; color: var(--ink); font-size: 1.25rem; line-height: 1.25; }
+.live-card .meta { margin: 0 0 0.8rem; font-weight: 600; color: var(--ink-3); }
+.live-card ul { margin: 0 0 1rem; padding-left: 1.1rem; }
+.live-card .more { margin-top: auto; font-weight: 700; text-decoration: none; }
+.live-card.next-card { margin: 0; color: #fff; border: 0; background: linear-gradient(135deg, #2f6fe0 0%, #3472e1 45%, #6a4fd8 100%); box-shadow: 0 14px 40px rgba(47, 111, 224, 0.35); }
+.live-card.next-card .more { color: #fff; }
+.live-card .count { flex-wrap: nowrap; gap: 0.4rem; }
+.live-card .count div { min-width: 0; flex: 1; }
+.live-card .count b { font-size: 1.6rem; }
+.market-chip { display: inline-block; padding: 0.15rem 0.65rem; border-radius: 999px; color: #fff; font-weight: 700; font-size: 0.85rem; }
+.numbers-band { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 1rem; text-align: center; }
+.numbers-band b { display: block; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.1; color: var(--ink); font-weight: 800; }
+.numbers-band span { font-weight: 600; color: var(--ink-3); font-size: 0.92rem; }
+.langs { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-top: 1.6rem; }
+.langs span { padding: 0.35rem 0.85rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 0.92rem; }
+.tools-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; }
+.tool-link { display: block; padding: 1.2rem; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); text-decoration: none; color: var(--ink-2); transition: transform 0.15s ease, border-color 0.15s ease; }
+.tool-link:hover { transform: translateY(-2px); border-color: var(--accent); text-decoration: none; }
+.tool-link strong { display: block; color: var(--ink); font-size: 1.1rem; margin: 0.4rem 0 0.2rem; }
+.tool-link .emoji { font-size: 1.6rem; }
+.faq details { padding: 0.9rem 1.1rem; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); margin-bottom: 0.6rem; }
+.faq summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+.faq details p { margin: 0.6rem 0 0; }
+.final-cta { text-align: center; padding: 2.4rem 1.4rem; border-radius: 28px; background: linear-gradient(135deg, #2f6fe0 0%, #3472e1 45%, #6a4fd8 100%); color: #fff; }
+.final-cta h2 { color: #fff; margin: 0.6rem 0 0.4rem; font-size: clamp(1.6rem, 4.5vw, 2.3rem); }
+.final-cta p { color: rgba(255, 255, 255, 0.9); max-width: 36rem; margin: 0 auto 1.2rem; }
+.final-cta .buttons { justify-content: center; }
+.final-cta .button-primary { background: #fff; color: #0f172a; }
+.final-cta .button-ghost { color: #fff; border-color: rgba(255, 255, 255, 0.6); }
+.final-cta img { border-radius: 18px; }
+@media (prefers-reduced-motion: reduce) {
+  .market-result.pop { animation: none; }
+  .tool-link:hover { transform: none; }
+}
