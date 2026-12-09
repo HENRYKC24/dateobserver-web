@@ -59,24 +59,45 @@
             <span class="eyebrow">Português</span>
             <h1>O guia do usuário do DateObserver</h1>
             <p class="lead">Cada tela explicada, com imagens numeradas e dicas. Grátis, em duas versões.</p>
-            <p>Por enquanto, as imagens mostram o app em inglês.</p>
+            <p>As imagens mostram o app em português, como você o verá no seu telefone.</p>
           </div>
-          <div class="guide-downloads">
-            <a class="download-card" href="./DateObserver-User-Guide-Phone-pt.pdf" download>
+          <div class="edition-switch" role="group" aria-label="Android / iPhone">
+            <button type="button" data-edition="android" aria-pressed="true">Android</button>
+            <button type="button" data-edition="iphone" aria-pressed="false">iPhone</button>
+          </div>
+          <div class="guide-downloads" data-for="android">
+            <a class="download-card" href="../pt/DateObserver-User-Guide-Phone-pt.pdf" download>
               <span class="download-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
               <span>
                 <strong>Para o seu celular</strong>
-                <span>Páginas estreitas e letras maiores, para ler no celular · PDF, 8.9 MB</span>
+                <span>Páginas estreitas e letras maiores, para ler no celular · PDF, 9.6 MB</span>
               </span>
             </a>
-            <a class="download-card" href="./DateObserver-User-Guide-pt.pdf" download>
+            <a class="download-card" href="../pt/DateObserver-User-Guide-pt.pdf" download>
               <span class="download-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
               <span>
                 <strong>Para o computador ou para imprimir</strong>
-                <span>Páginas A4 · PDF, 7.8 MB</span>
+                <span>Páginas A4 · PDF, 8.3 MB</span>
               </span>
             </a>
           </div>
+          <div class="guide-downloads" data-for="iphone" hidden>
+            <a class="download-card" href="../pt-iphone/DateObserver-User-Guide-Phone-pt-iphone.pdf" download>
+              <span class="download-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
+              <span>
+                <strong>Para o seu celular</strong>
+                <span>Páginas estreitas e letras maiores, para ler no celular · PDF, 9.2 MB</span>
+              </span>
+            </a>
+            <a class="download-card" href="../pt-iphone/DateObserver-User-Guide-pt-iphone.pdf" download>
+              <span class="download-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
+              <span>
+                <strong>Para o computador ou para imprimir</strong>
+                <span>Páginas A4 · PDF, 8.0 MB</span>
+              </span>
+            </a>
+          </div>
+          <script src="../../js/guide-edition.js"></script>
           <div class="guide-languages">
             <h3>O guia do usuário em outros idiomas</h3>
             <ul>

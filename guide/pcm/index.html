@@ -61,15 +61,19 @@
             <p class="lead">E explain every screen, with pictures wey get number and small tips. Na free to download, and e get two kind.</p>
             <p>Di pictures dey show di app for Pidgin, as you go see am for your phone.</p>
           </div>
-          <div class="guide-downloads">
-            <a class="download-card" href="./DateObserver-User-Guide-Phone-pcm.pdf" download>
+          <div class="edition-switch" role="group" aria-label="Android / iPhone">
+            <button type="button" data-edition="android" aria-pressed="true">Android</button>
+            <button type="button" data-edition="iphone" aria-pressed="false">iPhone</button>
+          </div>
+          <div class="guide-downloads" data-for="android">
+            <a class="download-card" href="../pcm/DateObserver-User-Guide-Phone-pcm.pdf" download>
               <span class="download-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
               <span>
                 <strong>For your phone</strong>
                 <span>Narrow pages and big letters, to read for phone · PDF, 9.6 MB</span>
               </span>
             </a>
-            <a class="download-card" href="./DateObserver-User-Guide-pcm.pdf" download>
+            <a class="download-card" href="../pcm/DateObserver-User-Guide-pcm.pdf" download>
               <span class="download-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
               <span>
                 <strong>For computer or to print</strong>
@@ -77,6 +81,23 @@
               </span>
             </a>
           </div>
+          <div class="guide-downloads" data-for="iphone" hidden>
+            <a class="download-card" href="../pcm-iphone/DateObserver-User-Guide-Phone-pcm-iphone.pdf" download>
+              <span class="download-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
+              <span>
+                <strong>For your phone</strong>
+                <span>Narrow pages and big letters, to read for phone · PDF, 9.1 MB</span>
+              </span>
+            </a>
+            <a class="download-card" href="../pcm-iphone/DateObserver-User-Guide-pcm-iphone.pdf" download>
+              <span class="download-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
+              <span>
+                <strong>For computer or to print</strong>
+                <span>A4 pages · PDF, 7.9 MB</span>
+              </span>
+            </a>
+          </div>
+          <script src="../../js/guide-edition.js"></script>
           <div class="guide-languages">
             <h3>User guide for oda languages</h3>
             <ul>
